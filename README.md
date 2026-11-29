@@ -36,6 +36,9 @@ engine/
                                (face-tracked layouts full/card/pip/blur, spotlight, glitch, zoom blur, shake, glass shatter,
                                frosted glass), planlib.py (author in source time), synth.py (+toggle swoosh glass glitch
                                type clock boom shutter), mix.py, speed.sh
+  v7-wedding-ads/              Gopi Photography Meta ads (29 Nov 2026): footage-only ads from wedding films.
+                               build.py (shot-snapped clips, face-aware 9:16 crop, beat cuts, BGM + SFX, export), engine.html
+                               (hook title cap card counter compare calendar steps package offer viewfinder endcard), render.js
 videos/                        One folder per video (see videos/README.md)
 ```
 

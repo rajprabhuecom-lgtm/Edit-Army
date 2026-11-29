@@ -49,7 +49,7 @@ def audio(ad, d, cuts):
     run(f'ffmpeg -v error -y -i {d}/pre.wav -af "loudnorm=I=-14:TP=-1.5:LRA=11,alimiter=limit=0.9" -ar 48000 -ac 2 {d}/mix.wav')
 def build(ad, prev=False):
     d = f"{G}/{ad['id']}"; os.makedirs(f'{d}/ov', exist_ok=True)
-    cuts = make_base(ad, d) if not (prev and os.path.exists(f'{d}/base.mp4')) else json.load(open(f'{d}/cuts.json'))
+    cuts = make_base(ad, d) if not os.path.exists(f'{d}/cuts.json') else json.load(open(f'{d}/cuts.json'))
     json.dump(cuts, open(f'{d}/cuts.json', 'w'))
     items = [{'k': 'base', 'a': 0, 'b': 38.6}] + ad['items'] + [{'k': 'flash', 'a': c, 'b': c + 0.2, 'o': .35} for c in cuts[1:] if c < 38.3]
     items.append({'k': 'wipe', 'a': 38.4 - .18, 'b': 38.4 + .22}); items.append({'k': 'endcard', 'a': 38.4, 'b': 45.1, 'logo': f'file://{G}/logo_gold.png', **ad.get('end', {})})

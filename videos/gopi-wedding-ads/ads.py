@@ -25,7 +25,7 @@ def days(a, b, sub='*Written guarantee* ✓'):
 SFX_END = [(31.2, 'swoosh'), (31.6, 'pop'), (36.85, 'riser'), (38.4, 'boom'), (38.9, 'pop'), (39.2, 'pop'), (39.7, 'ding'), (40.1, 'pop')]
 
 ADS = [
- {'id': 'ad1_15day_delivery', 'clips': one('dinesh', 16), 'end': {'foot': FOOT},
+ {'id': 'ad1_15day_delivery', 'clips': one('dinesh', 55), 'end': {'foot': FOOT},
   'items': [{'k': 'hook', 'a': 0.1, 'b': 3.0, 'lines': ['கல்யாண photos-க்கு', '*2 மாசம்* காத்திருக்கணுமா?'], 'y': 1010},
             {'k': 'title', 'a': 3.0, 'b': 7.7, 'eb': 'GOPI PHOTOGRAPHY', 'lines': ['Wedding Films', '*Delivered in 15 Days*'], 'y': 270, 'fs': 84},
             {'k': 'cap', 'a': 3.3, 'b': 7.7, 'v': '*15 நாள்ல* உங்க கையில ✓', 'y': 1330},
@@ -46,7 +46,7 @@ ADS = [
             *days(25.2, 31.1, '15 நாள்ல உங்க கையில — *written guarantee*'), *offer()],
   'sfx': [(0.05, 'hit'), (3.0, 'whoosh'), (6.0, 'whoosh'), (9.0, 'whoosh'), (12.6, 'swoosh'), (18.6, 'swoosh'), (19.3, 'pop'), (20.5, 'pop'), (21.7, 'pop'), (25.2, 'whoosh'), (26.5, 'ding')] + SFX_END},
 
- {'id': 'ad3_love_story_movie', 'clips': one('naveen', 64), 'end': {'foot': FOOT}, 'mood': 'pulse',
+ {'id': 'ad3_love_story_movie', 'clips': one('naveen', 40), 'end': {'foot': FOOT}, 'mood': 'pulse',
   'items': [{'k': 'viewfinder', 'a': 3.0, 'b': 25.1, 'bar': 150},
             {'k': 'hook', 'a': 0.1, 'b': 3.0, 'lines': ['இது wedding video இல்ல —', 'உங்க *love story*-யோட movie'], 'y': 1010, 'fs': 80},
             {'k': 'title', 'a': 3.2, 'b': 8.9, 'eb': 'A GOPI PHOTOGRAPHY FILM', 'lines': ['Your', '*Love Story*'], 'y': 1080, 'fs': 130},
@@ -77,12 +77,12 @@ ADS = [
   'items': [{'k': 'hook', 'a': 0.1, 'b': 3.0, 'lines': ['மாசத்துக்கு *10 premium*', 'weddings மட்டும்'], 'y': 1010},
             {'k': 'title', 'a': 3.0, 'b': 7.7, 'eb': 'GOPI PHOTOGRAPHY', 'lines': ['Only 10 Premium', '*Weddings a Month*'], 'y': 270, 'fs': 84},
             {'k': 'cap', 'a': 3.3, 'b': 7.7, 'v': 'உங்க date *free-ஆ* இருக்கா?', 'y': 1330, 'fs': 58},
-            {'k': 'calendar', 'a': 7.8, 'b': 17.9, 'y': 800, 'eb': 'PREMIUM WEDDINGS · PER MONTH', 'foot': 'Dates *fill fast* — உங்க date check பண்ணுங்க'},
-            {'k': 'card', 'a': 18.0, 'b': 25.1, 'y': 990, 'eb': 'WHY ONLY 10?', 'title': 'ஒவ்வொரு wedding-க்கும் *full attention*', 'tfs': 48, 'rows': [['✂️', '*Own* editing & album team'], ['🚁', 'Licensed *drone* + cinema cameras']], 'step': 1.8},
+            {'k': 'calendar', 'a': 7.8, 'b': 17.9, 'y': 800, 'eb': 'PREMIUM WEDDINGS · PER MONTH', 'foot': 'உங்க *date* check பண்ணுங்க'},
+            {'k': 'card', 'a': 18.0, 'b': 25.1, 'y': 990, 'eb': 'ONLY 10 A MONTH', 'title': 'Premium weddings மட்டும் — மாசத்துக்கு *10*', 'tfs': 48, 'rows': [['✂️', '*Own* editing & album team'], ['🚁', 'Licensed *drone* + cinema cameras']], 'step': 1.8},
             *days(25.2, 31.1), *offer(foot='உங்க date *free-ஆ* னு check பண்ணுவோம்', eb='CHECK YOUR DATE')],
   'sfx': [(0.05, 'hit'), (3.0, 'swoosh'), (7.8, 'swoosh')] + [(8.4 + i * .28, 'tick') for i in range(10)] + [(11.3, 'ding'), (18.0, 'swoosh'), (19.0, 'pop'), (20.8, 'pop'), (25.2, 'whoosh'), (26.5, 'ding')] + SFX_END},
 
- {'id': 'ad7_three_steps', 'clips': mix([('dinesh', 16)], 2.4), 'end': {'foot': FOOT},
+ {'id': 'ad7_three_steps', 'clips': mix([('dinesh', 85)], 2.4), 'end': {'foot': FOOT},
   'items': [{'k': 'hook', 'a': 0.1, 'b': 3.0, 'lines': ['உங்க கல்யாணம், *film* மாதிரி —', 'வெறும் *3 steps*-ல'], 'y': 1010, 'fs': 82},
             {'k': 'title', 'a': 3.0, 'b': 7.7, 'eb': 'GOPI PHOTOGRAPHY', 'lines': ['From First Call', '*To Film in Hand*'], 'y': 270, 'fs': 84},
             {'k': 'steps', 'a': 7.8, 'b': 19.1, 'y': 880, 'step': 3.0, 'v': [['Free Wedding Story Consultation', 'date check · events · written quote'], ['We film your wedding', 'photo, video & licensed drone crew'], ['Delivered in 15 days', 'photos · highlight film · album proof']]},
