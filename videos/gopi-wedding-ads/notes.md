@@ -36,3 +36,5 @@ Engine: `engine/v7-wedding-ads` (`build.py`, `engine.html`, `render.js`); script
 - Music is generated in code (no licence needed); the films' original songs were removed. Swap in a licensed track if wanted.
 - Tamil lines: hooks are from the brief; the short supporting lines were written for the ads and should be proofread once.
 - The brief suggested 20–30 s cuts; these are 45 s as requested.
+
+Final MP4s (45-83 MB each, ~430 MB total) are not committed; they were delivered in the session and should live in Drive.
