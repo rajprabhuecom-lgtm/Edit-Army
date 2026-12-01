@@ -1,5 +1,5 @@
 // node render.js <worker> <nworkers> [frames.json]  -> /home/user/w/ov/NNNNN.png + ov/blur_<w>.json
-const {chromium}=require('playwright');const fs=require('fs');const W='/home/user/w';
+const {chromium}=require('playwright');const fs=require('fs');const W=process.env.EDIT_W||'/home/user/w';
 const [w,n,only]=[+process.argv[2],+process.argv[3],process.argv[4]];
 (async()=>{const tl=JSON.parse(fs.readFileSync(`${W}/gfx/timeline.json`));const FPS=tl.fps;const nfr=tl.lay.length;
  let idx=only?JSON.parse(fs.readFileSync(only)):[];if(!only)for(let i=w;i<nfr;i+=n)idx.push(i);

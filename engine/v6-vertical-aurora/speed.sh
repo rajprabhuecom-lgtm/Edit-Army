@@ -1,7 +1,7 @@
 #!/bin/bash
 # 1.3x speed + two-pass loudnorm -14 LUFS -> (1) 1080x1920 high-bitrate master, (2) 2160x3840 upload version (lanczos upscale + light sharpen)
 set -e
-cd /home/user/w; S=1.3; OUT=pradheesh_blueprint_for_success
+cd ${EDIT_W:-/home/user/w}; S=${SPEED:-1.3}; OUT=${OUT:-pradheesh_blueprint_for_success}
 ffmpeg -v error -y -i comp_1x.mkv -vn -af atempo=$S -ar 48000 a12.wav
 J=$(ffmpeg -i a12.wav -af loudnorm=I=-14:TP=-1.5:LRA=11:print_format=json -f null - 2>&1 | sed -n '/^{/,/^}/p')
 g(){ echo "$J" | python3 -c "import json,sys;print(json.load(sys.stdin)['$1'])"; }

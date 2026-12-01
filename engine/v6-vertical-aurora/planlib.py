@@ -9,7 +9,7 @@ Layout modes (LAY entries: (s0, s1, mode, opts)):
   'blur'  blurred A-roll background + face card (offer / testimonial look)
 """
 import json, os, numpy as np
-W = '/home/user/w'; FPS = 25
+W = os.environ.get('EDIT_W', '/home/user/w'); FPS = 25
 TIMEKEYS = {'a', 'b', 'at', 'on', 'strike', 'sat', 'ra', 'xat'}
 BOX = {'card': (90, 880, 900, 960, 46), 'cardhi': (90, 1000, 900, 840, 46), 'pip': (650, 1330, 380, 520, 40), 'blur': (140, 760, 800, 1060, 46)}
 

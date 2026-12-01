@@ -1,11 +1,11 @@
-import json, subprocess, numpy as np, soundfile as sf, re, sys
+import json, os, subprocess, numpy as np, soundfile as sf, re, sys
 sys.path.insert(0, '/home/user/Edit-Army/engine/v6-vertical-aurora')
 from synth import build_bgm, sfx, SR, add
-D = '/home/user/w/audio/'
+W = os.environ.get('EDIT_W', '/home/user/w'); D = W + '/audio/'
 cues = json.load(open(D + 'cues.json')); total = cues['total']
 run = lambda c: subprocess.run(c, shell=True, check=True, capture_output=True, text=True)
 # 1. voice: jump cuts with 6 ms crossfades
-run(f'ffmpeg -v error -y -i /home/user/w/raw.mp4 -vn -ac 1 -ar {SR} {D}src48.wav')
+run(f'ffmpeg -v error -y -i {W}/raw.mp4 -vn -ac 1 -ar {SR} {D}src48.wav')
 a, _ = sf.read(D + 'src48.wav', dtype='float32')
 xf = int(0.006 * SR); out = np.zeros(int((total + 1) * SR), np.float32); pos = 0
 for s, e in cues['keep']:

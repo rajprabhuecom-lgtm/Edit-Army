@@ -5,7 +5,7 @@ Reads   W/cut.mkv      (A-roll already jump-cut, upright, 1440x2560, 25 fps, cut
 Per frame: grade -> place A-roll in layout rect (affine from view) over stage -> fx -> frost glass rects -> overlay.
 """
 import json, glob, os, subprocess, sys, numpy as np, cv2
-W = '/home/user/w'
+W = os.environ.get('EDIT_W', '/home/user/w')
 TL = json.load(open(f'{W}/gfx/timeline.json')); FPS = TL['fps']; N = len(TL['lay'])
 SW, SH = 1440, 2560; F = SW / 1080
 blur = {}
