@@ -35,3 +35,5 @@ All 14 lessons uploaded 5 Dec 2026 (public links):
 - L12: https://myappz-v2.b-cdn.net/agency/64764574-3014-44ca-b24c-92f2d41894e2/sub/2d7ed384-20e3-4556-9fb3-bf8fcca9c262/vault/01c219a4-ccde-41da-85df-7d51de954a0a.mp4
 - L13: https://myappz-v2.b-cdn.net/agency/64764574-3014-44ca-b24c-92f2d41894e2/sub/2d7ed384-20e3-4556-9fb3-bf8fcca9c262/vault/91e9b2ad-2e7a-4c15-905e-8ff0dba9fce6.mp4
 - L14: https://myappz-v2.b-cdn.net/agency/64764574-3014-44ca-b24c-92f2d41894e2/sub/2d7ed384-20e3-4556-9fb3-bf8fcca9c262/vault/a2ced67a-6fff-4e4f-a3df-4a812a70ae2a.mp4
+
+Lesson guide PDF (Vault): https://myappz-v2.b-cdn.net/agency/64764574-3014-44ca-b24c-92f2d41894e2/sub/2d7ed384-20e3-4556-9fb3-bf8fcca9c262/vault/51e5c843-19e4-44de-8671-f223a1724b18.pdf
