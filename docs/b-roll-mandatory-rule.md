@@ -54,11 +54,18 @@ Built so far in the overlay engine (see the doc **B-ROLL ANIMATION ENGINE**):
 | `mappin` (v5) | Centre location: road draws, pin drops, landmark appears |
 | `days` (v5) | Family Health Reset 3-Day cards (Zoom, Zoom, centre) |
 | `endcard` (v5) | Client end card: Family Health Reset + Send WhatsApp message |
+| `intro` (v7) | Tamil AI Powerhouse 3.2 s brand sting: hex draws, bolt slams, wordmark wipe, Tamil tagline (pre-rendered in `brand/tamil-ai-powerhouse/intro_sting.mp4`) |
+| `title` (v7) | LMS lesson title card: LESSON NN / total, title, subtitle, date + length chips |
+| `topbar` (v7) | Persistent lesson bar: community logo, lesson number + title, date (with live progress bar) |
+| `callout` (v7) | Key-point card at the bottom: QUESTION / ANSWER / STEP / TIP / KEY / DEMO |
+| `outro` (v7) | "Lesson NN complete" + "Up next" card |
  
 On-face graphics: `text` slam, `badge`, `price` (strike-through anchor + count-up), `stamp` (guarantee), `cta` (pulsing button, arrow and guarantee badge), `endcard`.
  
 When a new video has a beat no scene covers, build a new scene function in `engine.html`, add it to this table and save the updated engine doc.
  
+**Long recordings (live Q&A, webinars) → LMS lessons:** use `engine/v7-lms-lessons/` (`build.py` + a `plan.json`). Lessons are landscape screen-share content, so the "B-roll" is the title card, top bar, progress bar and key-point callouts rather than cutaways over the speaker: covering a screen demo would hurt the lesson.
+
 ## 4. Workflow in every new chat
  
 1. Transcribe. Use Whisper large-v3 via sherpa-onnx, load one recognizer at a time, and translate per phrase for meaning.

@@ -1,0 +1,1065 @@
+{
+ "src": "/tmp/claude-0/s/767102065207/scratchpad/src/session.mp4",
+ "src16k": "/tmp/claude-0/s/767102065207/scratchpad/src/audio16k.wav",
+ "drive_source": "https://drive.google.com/file/d/13HNPNhveFkHrIzq4cY7C6k5hWV1J1c91/view",
+ "date_label": "Live Q&A · 5 Dec 2026",
+ "course": "Tamil AI Powerhouse · Live Q&A (5 Dec 2026)",
+ "layout": [
+  [
+   0,
+   400,
+   2,
+   0,
+   2700,
+   1516
+  ],
+  [
+   400,
+   450,
+   2,
+   374,
+   2700,
+   768
+  ],
+  [
+   450,
+   460,
+   0,
+   0,
+   2704,
+   1516
+  ],
+  [
+   460,
+   466,
+   0,
+   0,
+   2704,
+   1516
+  ],
+  [
+   466,
+   507,
+   0,
+   0,
+   2704,
+   1516
+  ],
+  [
+   507,
+   869,
+   0,
+   174,
+   2704,
+   1168
+  ],
+  [
+   869,
+   916,
+   2,
+   374,
+   2700,
+   768
+  ],
+  [
+   916,
+   956,
+   2,
+   0,
+   2700,
+   1516
+  ],
+  [
+   956,
+   1017,
+   2,
+   374,
+   2702,
+   768
+  ],
+  [
+   1017,
+   1094,
+   0,
+   174,
+   2704,
+   1168
+  ],
+  [
+   1094,
+   1629,
+   2,
+   374,
+   2700,
+   768
+  ],
+  [
+   1629,
+   1634,
+   2,
+   0,
+   2700,
+   1516
+  ],
+  [
+   1634,
+   1664,
+   2,
+   302,
+   2702,
+   912
+  ],
+  [
+   1664,
+   1829,
+   0,
+   202,
+   2704,
+   1112
+  ],
+  [
+   1829,
+   1846,
+   2,
+   374,
+   2702,
+   768
+  ],
+  [
+   1846,
+   1999,
+   0,
+   174,
+   2704,
+   1168
+  ],
+  [
+   1999,
+   2075,
+   2,
+   374,
+   2700,
+   768
+  ],
+  [
+   2075,
+   2083,
+   2,
+   0,
+   2700,
+   1516
+  ],
+  [
+   2083,
+   2102,
+   2,
+   374,
+   2702,
+   768
+  ],
+  [
+   2102,
+   2408,
+   0,
+   174,
+   2704,
+   1168
+  ],
+  [
+   2408,
+   2873,
+   0,
+   218,
+   2704,
+   1080
+  ],
+  [
+   2873,
+   2881,
+   2,
+   0,
+   2700,
+   1516
+  ],
+  [
+   2881,
+   2944,
+   2,
+   374,
+   2700,
+   768
+  ],
+  [
+   2944,
+   2949,
+   2,
+   0,
+   2700,
+   1516
+  ],
+  [
+   2949,
+   2965,
+   2,
+   374,
+   2700,
+   768
+  ],
+  [
+   2965,
+   2970,
+   0,
+   0,
+   2704,
+   1516
+  ],
+  [
+   2970,
+   3804,
+   0,
+   218,
+   2704,
+   1080
+  ],
+  [
+   3804,
+   3809,
+   2,
+   0,
+   2700,
+   1516
+  ],
+  [
+   3809,
+   3884,
+   2,
+   0,
+   2702,
+   1148
+  ],
+  [
+   3884,
+   3952,
+   0,
+   0,
+   2704,
+   1464
+  ],
+  [
+   3952,
+   4054,
+   2,
+   374,
+   2700,
+   768
+  ],
+  [
+   4054,
+   4063,
+   2,
+   0,
+   2700,
+   1516
+  ],
+  [
+   4063,
+   4098,
+   2,
+   302,
+   2702,
+   912
+  ],
+  [
+   4098,
+   4113,
+   0,
+   158,
+   2704,
+   1200
+  ],
+  [
+   4113,
+   4128,
+   2,
+   374,
+   2700,
+   768
+  ],
+  [
+   4128,
+   4424,
+   0,
+   158,
+   2704,
+   1200
+  ],
+  [
+   4424,
+   4616,
+   2,
+   374,
+   2700,
+   768
+  ],
+  [
+   4616,
+   4711,
+   2,
+   0,
+   2700,
+   1516
+  ],
+  [
+   4711,
+   4717,
+   0,
+   0,
+   2704,
+   1516
+  ],
+  [
+   4717,
+   4730,
+   0,
+   0,
+   2704,
+   1464
+  ],
+  [
+   4730,
+   4758,
+   0,
+   0,
+   2704,
+   1464
+  ],
+  [
+   4758,
+   5163,
+   0,
+   0,
+   2704,
+   1464
+  ],
+  [
+   5163,
+   5346,
+   2,
+   0,
+   2700,
+   1516
+  ],
+  [
+   5346,
+   5385,
+   2,
+   374,
+   2700,
+   768
+  ],
+  [
+   5385,
+   5514.6,
+   2,
+   0,
+   2700,
+   1516
+  ]
+ ],
+ "silence": {
+  "db": -38,
+  "min": 1.0,
+  "pad": 0.3
+ },
+ "lessons": [
+  {
+   "n": 1,
+   "title": "How this Q&A works: challenges, mindset & the success formula",
+   "sub": "Session opening · read this before everything else",
+   "start": 0,
+   "end": 340,
+   "cuts": [],
+   "desc": "Rules for joining the Q&A, this month's bonus challenges and the core business mindset.",
+   "callouts": [
+    {
+     "t": 10,
+     "kind": "KEY",
+     "text": "Join the Q&A with 2 things: camera ON + your implementation",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 55,
+     "kind": "KEY",
+     "text": "Monthly bonus challenges",
+     "small": "Instagram 1K → 10K · Amazon KDP e-books · YouTube",
+     "dur": 5.0
+    },
+    {
+     "t": 130,
+     "kind": "KEY",
+     "text": "Today: live implementation reviews + connecting your domain",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 197,
+     "kind": "KEY",
+     "text": "Yesterday's efforts = today's revenue",
+     "small": "Today's efforts = future revenue",
+     "dur": 6
+    },
+    {
+     "t": 231,
+     "kind": "TIP",
+     "text": "Money never settles a business. A settled business brings the money.",
+     "small": "",
+     "dur": 5.0
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Member showcase: build & publish a VimanaOS website from Claude",
+   "sub": "Kamaraj sir's website · connector, publish, preview link",
+   "start": 366,
+   "end": 912,
+   "cuts": [
+    [
+     449,
+     549
+    ]
+   ],
+   "desc": "A member uploads his site from Claude to VimanaOS using his own connector, publishes it and shares the preview link.",
+   "callouts": [
+    {
+     "t": 595,
+     "kind": "STEP",
+     "text": "In Claude, say: “Use <your name>_primary connector and upload this website”",
+     "small": "",
+     "dur": 6
+    },
+    {
+     "t": 655,
+     "kind": "STEP",
+     "text": "Publish → share the preview link → then connect your domain",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 820,
+     "kind": "TIP",
+     "text": "Build small landing pages too, and share them as your WhatsApp status",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 862,
+     "kind": "QUESTION",
+     "text": "Do I need to buy a new domain?",
+     "small": "No. If you already own one, we connect it.",
+     "dur": 5.0
+    },
+    {
+     "t": 901,
+     "kind": "KEY",
+     "text": "Next session: WhatsApp automations",
+     "small": "",
+     "dur": 5.0
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "WordPress vs Claude + VimanaOS: which should you build websites on?",
+   "sub": "Community question · Replica Makesh sir",
+   "start": 1097,
+   "end": 1442,
+   "cuts": [
+    [
+     1201,
+     1276
+    ],
+    [
+     1379,
+     1442
+    ]
+   ],
+   "desc": "Why the community builds with Claude and VimanaOS instead of WordPress plus paid plugins.",
+   "callouts": [
+    {
+     "t": 1100,
+     "kind": "QUESTION",
+     "text": "WordPress or Claude: which is better for websites?",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 1113,
+     "kind": "KEY",
+     "text": "WordPress = many plugins, and each one is an extra cost",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 1140,
+     "kind": "KEY",
+     "text": "One platform: landing pages, e-com, WhatsApp, calendar, email & reminder automations, chatflows",
+     "small": "",
+     "dur": 6
+    },
+    {
+     "t": 1310,
+     "kind": "KEY",
+     "text": "Claude builds professional, responsive websites",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 1345,
+     "kind": "TIP",
+     "text": "Professionalism wins: a polished site is what you showcase to clients",
+     "small": "",
+     "dur": 5.0
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "From phone contacts to first clients: Claude + CRM + WhatsApp",
+   "sub": "The first level of income flow",
+   "start": 1442,
+   "end": 1626,
+   "cuts": [],
+   "desc": "Turn the contacts already on your phone into personalised WhatsApp outreach that points to your landing page.",
+   "callouts": [
+    {
+     "t": 1488,
+     "kind": "STEP",
+     "text": "1. Export your phone contacts and give them to Claude",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 1515,
+     "kind": "STEP",
+     "text": "2. Claude groups them: professional, friends, family",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 1535,
+     "kind": "STEP",
+     "text": "3. Load them into the CRM and send personalised WhatsApp messages",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 1558,
+     "kind": "STEP",
+     "text": "4. Every message points to your ready landing page",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 1585,
+     "kind": "KEY",
+     "text": "This is your first level of income flow",
+     "small": "",
+     "dur": 5.0
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Portfolio website review: brand colours, inspiration & client apps with logins",
+   "sub": "Balaji Saravanan sir's portfolio",
+   "start": 1626,
+   "end": 2074,
+   "cuts": [],
+   "desc": "Review of a member's portfolio site: using your own connector, brand colours, Pinterest inspiration and building login-based apps for clients.",
+   "callouts": [
+    {
+     "t": 1690,
+     "kind": "STEP",
+     "text": "Use your own connector: “Use <your name>_primary connector and upload this website”",
+     "small": "",
+     "dur": 6
+    },
+    {
+     "t": 1745,
+     "kind": "TIP",
+     "text": "Themes are not your UI: use your own brand colours so your site looks unique",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 1842,
+     "kind": "TIP",
+     "text": "Stuck on design? Take inspiration from Pinterest",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 1905,
+     "kind": "KEY",
+     "text": "App building: give staff or clients their own login credentials",
+     "small": "",
+     "dur": 5.0
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Jewellery website review: adding testimonials & a live rate card",
+   "sub": "Imzumam sir · AH Jewellers",
+   "start": 2074,
+   "end": 2290,
+   "cuts": [],
+   "desc": "How to add testimonials to an existing website and show gold and silver rates at the top.",
+   "callouts": [
+    {
+     "t": 2182,
+     "kind": "QUESTION",
+     "text": "How do I add testimonials to my website?",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 2210,
+     "kind": "ANSWER",
+     "text": "Give Claude your client messages, screenshots and video or image testimonials",
+     "small": "Ask it to build a testimonials section with that proof",
+     "dur": 6
+    },
+    {
+     "t": 2257,
+     "kind": "TIP",
+     "text": "Prompt idea: “Show live gold and silver rates at the top of my site”",
+     "small": "",
+     "dur": 5.0
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "AI hack: check your Claude usage and use 100% every week",
+   "sub": "Get full value from your Claude plan",
+   "start": 2290,
+   "end": 2591,
+   "cuts": [],
+   "desc": "Where to see your Claude session and weekly usage, and two ways to put unused capacity to work.",
+   "callouts": [
+    {
+     "t": 2296,
+     "kind": "KEY",
+     "text": "AI hack: track your Claude usage",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 2350,
+     "kind": "STEP",
+     "text": "Quick check: click the usage circle in the chat",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 2405,
+     "kind": "STEP",
+     "text": "Or open Settings → Usage: session % and weekly %",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 2430,
+     "kind": "TIP",
+     "text": "The weekly limit resets, so unused % is wasted. Plan work to use all of it.",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 2449,
+     "kind": "STEP",
+     "text": "Example: have Claude research India's top 100 jewellers and pull the 10 best ideas",
+     "small": "",
+     "dur": 6
+    },
+    {
+     "t": 2495,
+     "kind": "STEP",
+     "text": "Ask Claude how many landing pages your business needs, then build them one by one",
+     "small": "",
+     "dur": 6
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "Train your website's AI chat agent with 50+ FAQs",
+   "sub": "A copy-ready prompt for VimanaOS",
+   "start": 2591,
+   "end": 2862,
+   "cuts": [],
+   "desc": "Make the website AI agent answer better by generating 50+ Q&As from your old and new site and approving them yes/no.",
+   "callouts": [
+    {
+     "t": 2596,
+     "kind": "QUESTION",
+     "text": "How do I make my website AI chat agent answer better?",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 2645,
+     "kind": "STEP",
+     "text": "Prompt: “Add 50+ Q&As by analysing my past and current website”",
+     "small": "“Then ask me yes/no questions to add into my website AI agent in VimanaOS”",
+     "dur": 8
+    },
+    {
+     "t": 2792,
+     "kind": "TIP",
+     "text": "Answer yes or no to each, and the agent's quality check passes automatically",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 2840,
+     "kind": "QUESTION",
+     "text": "Can I add image sliders?",
+     "small": "Yes: give Claude your images and ask for an animated slider",
+     "dur": 5.0
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title": "Claude scheduled tasks, part 1: keep your website updated every day",
+   "sub": "Live gold & silver rates · AH Jewellers",
+   "start": 2877,
+   "end": 3324,
+   "cuts": [],
+   "desc": "Why rates on the site do not change by themselves, and how Claude's scheduled tasks replace a manual daily update.",
+   "callouts": [
+    {
+     "t": 3005,
+     "kind": "QUESTION",
+     "text": "Rates change twice a day. Who updates the website?",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 3020,
+     "kind": "ANSWER",
+     "text": "Don't give it to an employee: tell Claude “schedule this daily”",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 3080,
+     "kind": "TIP",
+     "text": "Scheduled tasks run at the time you set: find them on the left in Claude",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 3130,
+     "kind": "STEP",
+     "text": "Ask: “Make the gold & silver rates on my VimanaOS site update with the market”",
+     "small": "",
+     "dur": 6
+    },
+    {
+     "t": 3185,
+     "kind": "KEY",
+     "text": "Right now the rate comes from a small data file that is updated by hand",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 3275,
+     "kind": "STEP",
+     "text": "Pick a trusted site that publishes daily rates, copy its link and paste it into Claude",
+     "small": "",
+     "dur": 6
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "title": "Claude scheduled tasks, part 2: the exact prompt for twice-daily updates",
+   "sub": "Fetch → update → QA → schedule",
+   "start": 3324,
+   "end": 3792,
+   "cuts": [],
+   "desc": "The full prompt, step by step, and the schedule it creates.",
+   "callouts": [
+    {
+     "t": 3365,
+     "kind": "STEP",
+     "text": "Task 1: go to the website I provided and get the gold & silver rate",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 3385,
+     "kind": "STEP",
+     "text": "Task 2: update the gold & silver rate on my VimanaOS website",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 3400,
+     "kind": "STEP",
+     "text": "Then QA: check the rate on my site exactly matches the source",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 3420,
+     "kind": "STEP",
+     "text": "Schedule it: every day, two times, at the times I give",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 3445,
+     "kind": "TIP",
+     "text": "Community tip (Vimal sir): show both 22 carat and 24 carat rates",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 3705,
+     "kind": "KEY",
+     "text": "Result: runs daily at 9:45 and 4:45, reads the rate twice, checks a third time, then publishes",
+     "small": "",
+     "dur": 7
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "title": "Make your website unique: brand colours, your own videos & a safe logo swap",
+   "sub": "Kamaraj sir's published borewell website",
+   "start": 3864,
+   "end": 4057,
+   "cuts": [],
+   "desc": "Polishing a published site: brand colours, reusing your social videos and replacing the logo without breaking the layout.",
+   "callouts": [
+    {
+     "t": 3875,
+     "kind": "TIP",
+     "text": "Post your published website link in the community",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 3930,
+     "kind": "TIP",
+     "text": "Use your brand colours, not the default theme",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 3970,
+     "kind": "TIP",
+     "text": "Reuse your LinkedIn or Instagram videos on your site",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 4005,
+     "kind": "STEP",
+     "text": "Prompt: “Replace this logo on my website. Make sure it does not misalign the website.”",
+     "small": "",
+     "dur": 6
+    },
+    {
+     "t": 4025,
+     "kind": "STEP",
+     "text": "Then ask Claude to QA the alignment: pass or fail",
+     "small": "",
+     "dur": 5.0
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "title": "Coaching institute pages: fee calculator, LMS & Razorpay payments",
+   "sub": "Member showcase · course landing pages",
+   "start": 4136,
+   "end": 4612,
+   "cuts": [],
+   "desc": "Review of a coaching institute's site and course landing pages, with ideas for a fee calculator, an LMS and online payments.",
+   "callouts": [
+    {
+     "t": 4150,
+     "kind": "DEMO",
+     "text": "Member showcase: a coaching institute website and course pages",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 4272,
+     "kind": "TIP",
+     "text": "Add an interactive fee calculator to your course page",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 4375,
+     "kind": "QUESTION",
+     "text": "Do I need a separate LMS for my students?",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 4440,
+     "kind": "ANSWER",
+     "text": "The community platform is an LMS: unlimited courses, videos and students",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 4482,
+     "kind": "QUESTION",
+     "text": "How do I collect payments from my landing page?",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 4525,
+     "kind": "ANSWER",
+     "text": "Connect Razorpay to VimanaOS, create a payment page and link it on your site",
+     "small": "",
+     "dur": 6
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "title": "How to connect your GoDaddy domain to your VimanaOS website",
+   "sub": "Step-by-step screen walkthrough",
+   "start": 4612,
+   "end": 5197,
+   "cuts": [
+    [
+     4655,
+     4705
+    ]
+   ],
+   "desc": "The full domain connection flow: VimanaOS domains, GoDaddy DNS, the A record, and verify.",
+   "callouts": [
+    {
+     "t": 4735,
+     "kind": "STEP",
+     "text": "Step 1: VimanaOS → Settings (left side) → Domains",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 4780,
+     "kind": "STEP",
+     "text": "Step 2: Add New Domain and type your domain name",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 4810,
+     "kind": "STEP",
+     "text": "Step 3: In GoDaddy, open your profile → My Products → your domain",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 4890,
+     "kind": "STEP",
+     "text": "Step 4: Open the DNS records for that domain",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 4975,
+     "kind": "STEP",
+     "text": "Step 5: Copy the A record value shown in VimanaOS",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 5030,
+     "kind": "TIP",
+     "text": "Already an A record for the root? Delete or edit it first",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 5075,
+     "kind": "STEP",
+     "text": "Step 6: Add record → Type A · Name @ · paste the value → Save",
+     "small": "",
+     "dur": 6
+    },
+    {
+     "t": 5118,
+     "kind": "STEP",
+     "text": "Step 7: Back in VimanaOS, click Verify (allow about 2 minutes)",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 5182,
+     "kind": "TIP",
+     "text": "Stuck? Bring it to the next Q&A and we'll fix it together",
+     "small": "",
+     "dur": 5.0
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "title": "Wrap-up: how lessons are shared & what's next",
+   "sub": "Next session: WhatsApp automations",
+   "start": 5197,
+   "end": 5471,
+   "cuts": [
+    [
+     5338,
+     5383
+    ]
+   ],
+   "desc": "How recordings and lesson clips are shared, the community goal, and the next session's topic.",
+   "callouts": [
+    {
+     "t": 5215,
+     "kind": "KEY",
+     "text": "Every session is uploaded: full recording + short lesson clips",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 5310,
+     "kind": "KEY",
+     "text": "Next week's goal: 50 community members",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 5398,
+     "kind": "KEY",
+     "text": "Next session: WhatsApp automations for consistent revenue",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 5432,
+     "kind": "TIP",
+     "text": "Happy with the community? Record a short video testimonial",
+     "small": "",
+     "dur": 5.0
+    }
+   ]
+  }
+ ]
+}

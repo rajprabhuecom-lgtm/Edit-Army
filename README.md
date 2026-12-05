@@ -30,6 +30,9 @@ engine/
                                alarm sleepback twocountry indiacities sleepcurve care + client endcard
   v5-family-health/            Coach Muthu (31 Oct 2026): engine.html (v3 + Tamil font) + render.js (Node Playwright)
                                + comp.py with video B-roll support. New: vid questions checkup mappin days client endcard
+  v7-lms-lessons/              Tamil AI Powerhouse live Q&A (5 Dec 2026): long recording -> LMS lessons (landscape 1080p)
+                               lesson.html (intro title topbar callout outro), render.js, sounds.py (sonic logo), build.py
+brand/tamil-ai-powerhouse/     Community logo (SVG + PNG), fonts, 3.2 s intro sting MP4
 videos/                        One folder per video (see videos/README.md)
 ```
 
