@@ -136,7 +136,7 @@ def build_lesson(P, L, W, total_lessons, sil, preview=None):
 if __name__ == '__main__':
     av = sys.argv[1:]; pv = None
     if '--preview' in av: i = av.index('--preview'); pv = float(av[i + 1]); del av[i:i + 2]
-    args = [a for a in av if not a.startswith('--')]; P = json.load(open(args[0])); W = args[1]
+    args = [a for a in av if not a.startswith('--')]; P = json.load(open(args[0])); W = os.path.abspath(args[1])
     only = [int(x) for x in args[2:]]; sil = silences(P, W); N = len(P['lessons'])
     if '--gfx-only' in sys.argv:
         for L in P['lessons']:
