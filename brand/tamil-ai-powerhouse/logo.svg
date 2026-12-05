@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 360" width="1240" height="360">
+  <!-- Tamil AI Powerhouse logo. Icon is pure paths; the wordmark uses Montserrat 900 / Anton / Noto Sans Tamil (see brand.css). -->
+  <defs>
+    <linearGradient id="tap-g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#22D3EE"/><stop offset="1" stop-color="#00C896"/>
+    </linearGradient>
+    <linearGradient id="tap-b" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFE85A"/><stop offset="1" stop-color="#FFB800"/>
+    </linearGradient>
+  </defs>
+  <g id="tap-icon" transform="translate(20 20)">
+    <!-- rounded hexagon -->
+    <path id="tap-hex" d="M160 8 L291 84 Q300 89 300 100 L300 220 Q300 231 291 236 L160 312 Q150 318 140 312 L9 236 Q0 231 0 220 L0 100 Q0 89 9 84 L140 8 Q150 2 160 8 Z"
+          transform="translate(0 0) scale(1)" fill="#0E1318" stroke="url(#tap-g)" stroke-width="16" stroke-linejoin="round"/>
+    <!-- circuit traces -->
+    <g id="tap-circuit" stroke="url(#tap-g)" stroke-width="9" stroke-linecap="round" fill="none">
+      <path d="M48 118 H96 L118 140"/><path d="M48 202 H92"/><path d="M252 118 H210"/><path d="M252 202 H204 L184 182"/>
+    </g>
+    <g id="tap-nodes" fill="#00C896">
+      <circle cx="44" cy="118" r="13"/><circle cx="44" cy="202" r="13"/><circle cx="256" cy="118" r="13"/><circle cx="256" cy="202" r="13"/>
+    </g>
+    <!-- lightning bolt -->
+    <path id="tap-bolt" d="M172 44 L96 176 H146 L124 276 L210 132 H158 L184 44 Z" fill="url(#tap-b)" stroke="#080A0D" stroke-width="6" stroke-linejoin="round"/>
+  </g>
+  <g id="tap-word" font-family="Mont, Montserrat, sans-serif">
+    <text x="370" y="150" font-weight="900" font-size="118" fill="#F5F7FA" letter-spacing="2">TAMIL <tspan fill="#00C896">AI</tspan></text>
+    <text x="372" y="262" font-family="Anton, Impact, sans-serif" font-size="112" fill="#FFD60A" letter-spacing="9">POWERHOUSE</text>
+    <text x="376" y="326" font-weight="700" font-size="40" fill="#8A97A6" letter-spacing="1">தமிழ் AI சமூகம் · COMMUNITY</text>
+  </g>
+</svg>

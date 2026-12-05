@@ -1,0 +1,140 @@
+<!doctype html>
+<!-- v7 LMS lesson engine (Tamil AI Powerhouse). Landscape 1920x1080.
+     init({mode, ...}) then setT(seconds) draws one deterministic frame.
+     Modes: intro | title | outro | topbar | callout -->
+<html><head><meta charset="utf-8">
+<link rel="stylesheet" href="../../brand/tamil-ai-powerhouse/brand.css">
+<style>
+html,body{margin:0;width:1920px;height:1080px;overflow:hidden;background:transparent;font-family:Mont,sans-serif;color:var(--wh)}
+#stage{position:absolute;inset:0}
+.full{position:absolute;inset:0;background:radial-gradient(1200px 700px at 50% 45%,#10201c 0%,#0b1013 45%,#080A0D 100%)}
+.grid{position:absolute;inset:0;background-image:linear-gradient(rgba(0,200,150,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(0,200,150,.06) 1px,transparent 1px);background-size:64px 64px}
+.abs{position:absolute}
+.dot{position:absolute;width:6px;height:6px;border-radius:50%;background:var(--em);box-shadow:0 0 12px var(--em)}
+.word1{font-weight:900;font-size:150px;letter-spacing:3px;line-height:1}
+.word2{font-family:Anton;font-size:142px;letter-spacing:12px;color:var(--ye);line-height:1.05}
+.tag{font-weight:900;font-size:46px;color:var(--wh);letter-spacing:1px}
+.chip{display:inline-block;padding:12px 26px;border-radius:999px;font-weight:900;font-size:30px;letter-spacing:3px}
+.ttl{font-weight:900;font-size:86px;line-height:1.08;letter-spacing:-.5px}
+.sub{font-weight:700;font-size:40px;color:#C9D3DD;line-height:1.3}
+.bar{position:absolute;left:0;top:0;width:1920px;height:60px;background:linear-gradient(90deg,#0a0f12,#0d1518);border-bottom:1px solid rgba(0,200,150,.35);display:flex;align-items:center}
+.callout{position:absolute;left:50%;bottom:48px;transform:translateX(-50%);display:flex;align-items:stretch;max-width:1640px;border-radius:22px;overflow:hidden;
+ box-shadow:0 18px 50px rgba(0,0,0,.55),0 0 0 2px rgba(255,255,255,.08);background:rgba(8,10,13,.92)}
+.callout .k{display:flex;align-items:center;gap:12px;padding:0 28px;font-weight:900;font-size:28px;letter-spacing:3px;color:#080A0D}
+.callout .tx{padding:22px 34px;width:max-content;max-width:1280px;font-weight:900;font-size:44px;line-height:1.2}
+.callout .tx small{display:block;font-weight:700;font-size:30px;color:#AAB6C2;margin-top:6px}
+</style></head><body><div id="stage"></div>
+<script>
+const $=s=>document.querySelector(s); const st=$('#stage');
+const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x));
+const ease=x=>{x=cl(x);return 1-Math.pow(1-x,3)}; const easeIO=x=>{x=cl(x);return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2};
+const back=x=>{x=cl(x);const c1=1.70158,c3=c1+1;return 1+c3*Math.pow(x-1,3)+c1*Math.pow(x-1,2)};
+const seg=(t,a,b)=>cl((t-a)/(b-a));
+let C={}, ICON='';
+async function loadIcon(){const r=await fetch('../../brand/tamil-ai-powerhouse/logo.svg');const s=await r.text();
+ const d=new DOMParser().parseFromString(s,'image/svg+xml');const defs=d.querySelector('defs').outerHTML;const g=d.querySelector('#tap-icon');g.removeAttribute('transform');
+ ICON=`<svg viewBox="-10 -10 320 340" xmlns="http://www.w3.org/2000/svg">${defs}${g.outerHTML}</svg>`;}
+function icon(cls,style){return `<div class="${cls}" style="${style}">${ICON}</div>`}
+const KIND={QUESTION:['#FFD60A','?'],ANSWER:['#00C896','✓'],STEP:['#00C896','→'],TIP:['#22D3EE','★'],KEY:['#FFD60A','!'],DEMO:['#22D3EE','▶']};
+
+async function init(cfg){C=cfg;await loadIcon();st.innerHTML='';
+ if(C.mode==='intro'){
+  // deterministic particles
+  let s=7,r=()=>(s=(s*16807)%2147483647)/2147483647; C.p=[...Array(70)].map(()=>({a:r()*6.283,d:500+r()*700,z:.4+r()*1.2,o:r()}));
+  st.innerHTML=`<div class=full></div><div class=grid id=gr></div><div id=ps></div>
+  <div class=abs id=ic style="left:810px;top:290px;width:300px;height:320px"></div>
+  <div class=abs id=wm style="left:640px;top:300px;width:1200px">
+    <div class=word1 id=w1>TAMIL <span style="color:var(--em)">AI</span></div><div class=word2 id=w2>POWERHOUSE</div></div>
+  <div class=abs id=tg style="left:0;width:1920px;top:820px;text-align:center"><span class=tag>தமிழில் AI கற்போம் <span style="color:var(--mu);font-weight:700">· Community</span></span></div>
+  <div class=abs id=sw style="left:0;top:0;width:260px;height:1080px;background:linear-gradient(90deg,transparent,rgba(255,255,255,.22),transparent);transform:skewX(-18deg)"></div>
+  <div class=abs id=fl style="inset:0;background:radial-gradient(circle at 50% 45%,#fff,rgba(255,240,170,.6) 25%,transparent 60%)"></div>
+  <div class=abs id=bk style="inset:0;background:#000"></div>`;
+  $('#ic').innerHTML=ICON;$('#ps').innerHTML=C.p.map((p,i)=>`<div class=dot id=p${i}></div>`).join('');
+  const hex=$('#ic #tap-hex');C.hl=hex.getTotalLength();hex.style.strokeDasharray=C.hl;
+  [...document.querySelectorAll('#ic #tap-circuit path')].forEach(p=>{p.dataset.l=p.getTotalLength();p.style.strokeDasharray=p.dataset.l});
+ }
+ if(C.mode==='title'||C.mode==='outro'){
+  st.innerHTML=`<div class=full></div><div class=grid></div>
+  <div class=abs id=lg style="left:120px;top:90px;display:flex;align-items:center;gap:22px">${icon('',"width:86px;height:92px")}
+    <div style="font-weight:900;font-size:30px;letter-spacing:2px">TAMIL <span style="color:var(--em)">AI</span> <span style="font-family:Anton;color:var(--ye);letter-spacing:4px;font-weight:400">POWERHOUSE</span></div></div>
+  <div class=abs id=a1 style="left:120px;top:330px"></div>
+  <div class=abs id=a2 style="left:120px;top:420px;width:1580px"></div>
+  <div class=abs id=a3 style="left:120px;top:0;width:1580px"></div>
+  <div class=abs id=ln style="left:120px;top:296px;height:8px;border-radius:4px;background:linear-gradient(90deg,var(--em),var(--cy))"></div>
+  <div class=abs id=a4 style="left:120px;top:930px;display:flex;gap:18px"></div>`;
+  if(C.mode==='title'){
+   $('#a1').innerHTML=`<span class=chip style="background:var(--ye);color:#080A0D">LESSON ${String(C.n).padStart(2,'0')} <span style="opacity:.55">/ ${String(C.of).padStart(2,'0')}</span></span>`;
+   $('#a2').innerHTML=`<div class=ttl>${C.title}</div>`;
+   $('#a3').innerHTML=C.sub?`<div class=sub>${C.sub}</div>`:'';
+   $('#a4').innerHTML=(C.chips||[]).map(c=>`<span class=chip style="background:rgba(0,200,150,.14);border:2px solid rgba(0,200,150,.5);color:var(--em);font-size:26px">${c}</span>`).join('');
+  } else {
+   $('#a1').innerHTML=`<span class=chip style="background:var(--em);color:#080A0D">✓ LESSON ${String(C.n).padStart(2,'0')} COMPLETE</span>`;
+   $('#a2').innerHTML=C.next?`<div class=sub style="color:var(--mu);font-size:34px;letter-spacing:3px;font-weight:900">UP NEXT · LESSON ${String(C.n+1).padStart(2,'0')}</div><div class=ttl style="font-size:76px;margin-top:14px">${C.next}</div>`
+     :`<div class=ttl style="font-size:80px">That's the full session.</div><div class=sub style="margin-top:18px">Keep building. Post your questions in the community.</div>`;
+   $('#a4').innerHTML=`<span class=chip style="background:rgba(255,214,10,.14);border:2px solid rgba(255,214,10,.5);color:var(--ye);font-size:26px">தமிழில் AI கற்போம்</span>`;
+  }
+  C.h2=$('#a2').getBoundingClientRect().height; $('#a3').style.top=(450+C.h2)+'px';
+ }
+ if(C.mode==='topbar'){
+  st.innerHTML=`<div class=bar><div style="display:flex;align-items:center;gap:14px;padding-left:22px">${icon('',"width:40px;height:43px")}
+   <div style="font-weight:900;font-size:22px;letter-spacing:1.5px;white-space:nowrap">TAMIL <span style="color:var(--em)">AI</span> <span style="font-family:Anton;font-weight:400;color:var(--ye);letter-spacing:3px">POWERHOUSE</span></div></div>
+   <div style="width:2px;height:30px;background:rgba(255,255,255,.15);margin:0 22px"></div>
+   <div style="font-weight:900;font-size:22px;color:var(--ye);letter-spacing:2px;white-space:nowrap">LESSON ${String(C.n).padStart(2,'0')}</div>
+   <div style="font-weight:700;font-size:24px;margin-left:16px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:1060px">${C.title}</div>
+   <div style="margin-left:auto;padding-right:26px;font-weight:700;font-size:20px;color:var(--mu);white-space:nowrap">${C.right||''}</div></div>`;
+ }
+ if(C.mode==='callout'){
+  const [col,sym]=KIND[C.kind]||KIND.KEY;
+  st.innerHTML=`<div class=callout id=co><div class=k style="background:${col}"><span style="font-size:34px">${sym}</span>${C.kind==='KEY'?'KEY POINT':C.kind}</div>
+   <div class=tx>${C.text}${C.small?`<small>${C.small}</small>`:''}</div></div>`;
+ }
+ await document.fonts.ready;
+}
+
+function setT(t){
+ if(C.mode==='intro'){
+  const D=3.2;
+  $('#gr').style.opacity=.5+.5*ease(seg(t,0,.6));
+  C.p.forEach((p,i)=>{const k=easeIO(seg(t,0,1.0)),d=p.d*(1-k)+30,x=960+Math.cos(p.a)*d*1.6,y=450+Math.sin(p.a)*d;
+   const e=$('#p'+i);e.style.left=x+'px';e.style.top=y+'px';e.style.opacity=(t<1.0?(.3+.7*p.o)*ease(seg(t,0,.3)):Math.max(0,1-(t-1.0)*3));e.style.transform=`scale(${p.z})`});
+  // icon: draw hex, slam bolt, move left
+  $('#ic #tap-hex').style.strokeDashoffset=C.hl*(1-easeIO(seg(t,.1,.85)));
+  $('#ic #tap-hex').style.fillOpacity=ease(seg(t,.6,.9));
+  document.querySelectorAll('#ic #tap-circuit path').forEach((p,i)=>p.style.strokeDashoffset=p.dataset.l*(1-ease(seg(t,.95+i*.05,1.3+i*.05))));
+  document.querySelectorAll('#ic #tap-nodes circle').forEach((c,i)=>{const k=back(seg(t,1.0+i*.05,1.3+i*.05));c.style.transformOrigin=`${c.getAttribute('cx')}px ${c.getAttribute('cy')}px`;c.style.transform=`scale(${k})`});
+  const bk=seg(t,.82,.98),bolt=$('#ic #tap-bolt');bolt.style.transformOrigin='150px 160px';
+  bolt.style.transform=`scale(${t<.82?0:2.6-1.6*ease(bk)}) rotate(${-14*(1-ease(bk))}deg)`;bolt.style.opacity=t<.82?0:1;
+  const mv=easeIO(seg(t,1.2,1.75)),sh=t>.98&&t<1.18?Math.sin(t*90)*10*(1-seg(t,.98,1.18)):0;
+  const icx=810-430*mv+sh, sc=1+0.06*Math.sin(Math.PI*seg(t,.95,1.2));
+  $('#ic').style.left=icx+'px';$('#ic').style.transform=`scale(${sc})`;
+  $('#ic').style.filter=`drop-shadow(0 0 ${30*seg(t,.9,1.4)}px rgba(0,200,150,.55))`;
+  // wordmark wipe
+  const w=easeIO(seg(t,1.35,1.95)),w2=easeIO(seg(t,1.5,2.1));
+  $('#w1').style.clipPath=`inset(0 ${100-100*w}% 0 0)`;$('#w2').style.clipPath=`inset(0 ${100-100*w2}% 0 0)`;
+  $('#w1').style.transform=`translateX(${40*(1-w)}px)`;$('#w2').style.transform=`translateX(${60*(1-w2)}px)`;
+  $('#wm').style.left='740px';
+  const tg=ease(seg(t,2.0,2.4));$('#tg').style.opacity=tg;$('#tg').style.transform=`translateY(${30*(1-tg)}px)`;
+  $('#sw').style.left=(-300+2500*seg(t,2.15,2.75))+'px';$('#sw').style.opacity=t>2.15&&t<2.75?1:0;
+  $('#fl').style.opacity=t<.9?0:Math.max(0,1-(t-.9)/.32)*.9;
+  const out=seg(t,2.85,D);$('#stage').style.transform=`scale(${1+.08*easeIO(out)})`;$('#bk').style.opacity=easeIO(out);
+  return true;
+ }
+ if(C.mode==='title'||C.mode==='outro'){
+  const D=C.dur||3;
+  const lg=ease(seg(t,0,.5));$('#lg').style.opacity=lg;$('#lg').style.transform=`translateY(${-20*(1-lg)}px)`;
+  $('#ln').style.width=(320*easeIO(seg(t,.1,.6)))+'px';
+  const a1=back(seg(t,.15,.55));$('#a1').style.transform=`translateX(${-60*(1-a1)}px)`;$('#a1').style.opacity=cl(a1);
+  const a2=ease(seg(t,.3,.85));$('#a2').style.opacity=a2;$('#a2').style.transform=`translateY(${50*(1-a2)}px)`;$('#a2').style.clipPath=`inset(0 0 ${100-100*a2}% 0)`;
+  const a3=ease(seg(t,.6,1.1));$('#a3').style.opacity=a3;$('#a3').style.transform=`translateY(${24*(1-a3)}px)`;
+  const a4=ease(seg(t,.8,1.3));$('#a4').style.opacity=a4;$('#a4').style.transform=`translateY(${24*(1-a4)}px)`;
+  const out=seg(t,D-.35,D);$('#stage').style.opacity=1-out;
+  return true;
+ }
+ if(C.mode==='topbar') return true;
+ if(C.mode==='callout'){
+  const D=C.dur,i=back(seg(t,0,.45)),o=easeIO(seg(t,D-.35,D));
+  const co=$('#co');co.style.transform=`translateX(-50%) translateY(${(1-cl(i))*160+o*160}px) scale(${.92+.08*cl(i)})`;co.style.opacity=cl(i*1.4)*(1-o);
+  return true;
+ }
+}
+</script></body></html>
