@@ -1,0 +1,277 @@
+{
+ "course": "Tamil AI Powerhouse · Live Q&A (5 Dec 2026)",
+ "source_video": "https://drive.google.com/file/d/13HNPNhveFkHrIzq4cY7C6k5hWV1J1c91/view",
+ "lesson_count": 14,
+ "total_duration": "74:18",
+ "lessons": [
+  {
+   "lesson": 1,
+   "title": "How this Q&A works: challenges, mindset & the success formula",
+   "subtitle": "Session opening · read this before everything else",
+   "description": "Rules for joining the Q&A, this month's bonus challenges and the core business mindset.",
+   "file": "L01_how-this-q-a-works-challenges-mindset-the-succes.mp4",
+   "thumbnail": "L01_thumb.jpg",
+   "duration": "5:46",
+   "duration_s": 345.8,
+   "source_in": "0:00",
+   "source_out": "5:40",
+   "key_points": [
+    "Join the Q&A with 2 things: camera ON + your implementation",
+    "Monthly bonus challenges",
+    "Today: live implementation reviews + connecting your domain",
+    "Yesterday's efforts = today's revenue",
+    "Money never settles a business. A settled business brings the money."
+   ]
+  },
+  {
+   "lesson": 2,
+   "title": "Member showcase: build & publish a VimanaOS website from Claude",
+   "subtitle": "Kamaraj sir's website · connector, publish, preview link",
+   "description": "A member uploads his site from Claude to VimanaOS using his own connector, publishes it and shares the preview link.",
+   "file": "L02_member-showcase-build-publish-a-vimanaos-website.mp4",
+   "thumbnail": "L02_thumb.jpg",
+   "duration": "6:11",
+   "duration_s": 371.3,
+   "source_in": "6:06",
+   "source_out": "15:12",
+   "key_points": [
+    "In Claude, say: “Use <your name>_primary connector and upload this website”",
+    "Publish → share the preview link → then connect your domain",
+    "Build small landing pages too, and share them as your WhatsApp status",
+    "Do I need to buy a new domain?",
+    "Next session: WhatsApp automations"
+   ]
+  },
+  {
+   "lesson": 3,
+   "title": "WordPress vs Claude + VimanaOS: which should you build websites on?",
+   "subtitle": "Community question · Replica Makesh sir",
+   "description": "Why the community builds with Claude and VimanaOS instead of WordPress plus paid plugins.",
+   "file": "L03_wordpress-vs-claude-vimanaos-which-should-you-bu.mp4",
+   "thumbnail": "L03_thumb.jpg",
+   "duration": "3:36",
+   "duration_s": 215.7,
+   "source_in": "18:17",
+   "source_out": "24:02",
+   "key_points": [
+    "WordPress or Claude: which is better for websites?",
+    "WordPress = many plugins, and each one is an extra cost",
+    "One platform: landing pages, e-com, WhatsApp, calendar, email & reminder automations, chatflows",
+    "Claude builds professional, responsive websites",
+    "Professionalism wins: a polished site is what you showcase to clients"
+   ]
+  },
+  {
+   "lesson": 4,
+   "title": "From phone contacts to first clients: Claude + CRM + WhatsApp",
+   "subtitle": "The first level of income flow",
+   "description": "Turn the contacts already on your phone into personalised WhatsApp outreach that points to your landing page.",
+   "file": "L04_from-phone-contacts-to-first-clients-claude-crm-.mp4",
+   "thumbnail": "L04_thumb.jpg",
+   "duration": "3:12",
+   "duration_s": 192.0,
+   "source_in": "24:02",
+   "source_out": "27:06",
+   "key_points": [
+    "1. Export your phone contacts and give them to Claude",
+    "2. Claude groups them: professional, friends, family",
+    "3. Load them into the CRM and send personalised WhatsApp messages",
+    "4. Every message points to your ready landing page",
+    "This is your first level of income flow"
+   ]
+  },
+  {
+   "lesson": 5,
+   "title": "Portfolio website review: brand colours, inspiration & client apps with logins",
+   "subtitle": "Balaji Saravanan sir's portfolio",
+   "description": "Review of a member's portfolio site: using your own connector, brand colours, Pinterest inspiration and building login-based apps for clients.",
+   "file": "L05_portfolio-website-review-brand-colours-inspirati.mp4",
+   "thumbnail": "L05_thumb.jpg",
+   "duration": "6:53",
+   "duration_s": 412.7,
+   "source_in": "27:06",
+   "source_out": "34:34",
+   "key_points": [
+    "Use your own connector: “Use <your name>_primary connector and upload this website”",
+    "Themes are not your UI: use your own brand colours so your site looks unique",
+    "Stuck on design? Take inspiration from Pinterest",
+    "App building: give staff or clients their own login credentials"
+   ]
+  },
+  {
+   "lesson": 6,
+   "title": "Jewellery website review: adding testimonials & a live rate card",
+   "subtitle": "Imzumam sir · AH Jewellers",
+   "description": "How to add testimonials to an existing website and show gold and silver rates at the top.",
+   "file": "L06_jewellery-website-review-adding-testimonials-a-l.mp4",
+   "thumbnail": "L06_thumb.jpg",
+   "duration": "3:35",
+   "duration_s": 214.8,
+   "source_in": "34:34",
+   "source_out": "38:10",
+   "key_points": [
+    "How do I add testimonials to my website?",
+    "Give Claude your client messages, screenshots and video or image testimonials",
+    "Prompt idea: “Show live gold and silver rates at the top of my site”"
+   ]
+  },
+  {
+   "lesson": 7,
+   "title": "AI hack: check your Claude usage and use 100% every week",
+   "subtitle": "Get full value from your Claude plan",
+   "description": "Where to see your Claude session and weekly usage, and two ways to put unused capacity to work.",
+   "file": "L07_ai-hack-check-your-claude-usage-and-use-100-ever.mp4",
+   "thumbnail": "L07_thumb.jpg",
+   "duration": "5:01",
+   "duration_s": 300.7,
+   "source_in": "38:10",
+   "source_out": "43:11",
+   "key_points": [
+    "AI hack: track your Claude usage",
+    "Quick check: click the usage circle in the chat",
+    "Or open Settings → Usage: session % and weekly %",
+    "The weekly limit resets, so unused % is wasted. Plan work to use all of it.",
+    "Example: have Claude research India's top 100 jewellers and pull the 10 best ideas",
+    "Ask Claude how many landing pages your business needs, then build them one by one"
+   ]
+  },
+  {
+   "lesson": 8,
+   "title": "Train your website's AI chat agent with 50+ FAQs",
+   "subtitle": "A copy-ready prompt for VimanaOS",
+   "description": "Make the website AI agent answer better by generating 50+ Q&As from your old and new site and approving them yes/no.",
+   "file": "L08_train-your-website-s-ai-chat-agent-with-50-faqs.mp4",
+   "thumbnail": "L08_thumb.jpg",
+   "duration": "3:41",
+   "duration_s": 220.9,
+   "source_in": "43:11",
+   "source_out": "47:42",
+   "key_points": [
+    "How do I make my website AI chat agent answer better?",
+    "Prompt: “Add 50+ Q&As by analysing my past and current website”",
+    "Answer yes or no to each, and the agent's quality check passes automatically",
+    "Can I add image sliders?"
+   ]
+  },
+  {
+   "lesson": 9,
+   "title": "Claude scheduled tasks, part 1: keep your website updated every day",
+   "subtitle": "Live gold & silver rates · AH Jewellers",
+   "description": "Why rates on the site do not change by themselves, and how Claude's scheduled tasks replace a manual daily update.",
+   "file": "L09_claude-scheduled-tasks-part-1-keep-your-website-.mp4",
+   "thumbnail": "L09_thumb.jpg",
+   "duration": "6:42",
+   "duration_s": 401.5,
+   "source_in": "47:57",
+   "source_out": "55:24",
+   "key_points": [
+    "Rates change twice a day. Who updates the website?",
+    "Don't give it to an employee: tell Claude “schedule this daily”",
+    "Scheduled tasks run at the time you set: find them on the left in Claude",
+    "Ask: “Make the gold & silver rates on my VimanaOS site update with the market”",
+    "Right now the rate comes from a small data file that is updated by hand",
+    "Pick a trusted site that publishes daily rates, copy its link and paste it into Claude"
+   ]
+  },
+  {
+   "lesson": 10,
+   "title": "Claude scheduled tasks, part 2: the exact prompt for twice-daily updates",
+   "subtitle": "Fetch → update → QA → schedule",
+   "description": "The full prompt, step by step, and the schedule it creates.",
+   "file": "L10_claude-scheduled-tasks-part-2-the-exact-prompt-f.mp4",
+   "thumbnail": "L10_thumb.jpg",
+   "duration": "6:14",
+   "duration_s": 373.5,
+   "source_in": "55:24",
+   "source_out": "63:12",
+   "key_points": [
+    "Task 1: go to the website I provided and get the gold & silver rate",
+    "Task 2: update the gold & silver rate on my VimanaOS website",
+    "Then QA: check the rate on my site exactly matches the source",
+    "Schedule it: every day, two times, at the times I give",
+    "Community tip (Vimal sir): show both 22 carat and 24 carat rates",
+    "Result: runs daily at 9:45 and 4:45, reads the rate twice, checks a third time, then publishes"
+   ]
+  },
+  {
+   "lesson": 11,
+   "title": "Make your website unique: brand colours, your own videos & a safe logo swap",
+   "subtitle": "Kamaraj sir's published borewell website",
+   "description": "Polishing a published site: brand colours, reusing your social videos and replacing the logo without breaking the layout.",
+   "file": "L11_make-your-website-unique-brand-colours-your-own-.mp4",
+   "thumbnail": "L11_thumb.jpg",
+   "duration": "2:54",
+   "duration_s": 173.7,
+   "source_in": "64:24",
+   "source_out": "67:37",
+   "key_points": [
+    "Post your published website link in the community",
+    "Use your brand colours, not the default theme",
+    "Reuse your LinkedIn or Instagram videos on your site",
+    "Prompt: “Replace this logo on my website. Make sure it does not misalign the website.”",
+    "Then ask Claude to QA the alignment: pass or fail"
+   ]
+  },
+  {
+   "lesson": 12,
+   "title": "Coaching institute pages: fee calculator, LMS & Razorpay payments",
+   "subtitle": "Member showcase · course landing pages",
+   "description": "Review of a coaching institute's site and course landing pages, with ideas for a fee calculator, an LMS and online payments.",
+   "file": "L12_coaching-institute-pages-fee-calculator-lms-razo.mp4",
+   "thumbnail": "L12_thumb.jpg",
+   "duration": "7:46",
+   "duration_s": 465.5,
+   "source_in": "68:56",
+   "source_out": "76:52",
+   "key_points": [
+    "Member showcase: a coaching institute website and course pages",
+    "Add an interactive fee calculator to your course page",
+    "Do I need a separate LMS for my students?",
+    "The community platform is an LMS: unlimited courses, videos and students",
+    "How do I collect payments from my landing page?",
+    "Connect Razorpay to VimanaOS, create a payment page and link it on your site"
+   ]
+  },
+  {
+   "lesson": 13,
+   "title": "How to connect your GoDaddy domain to your VimanaOS website",
+   "subtitle": "Step-by-step screen walkthrough",
+   "description": "The full domain connection flow: VimanaOS domains, GoDaddy DNS, the A record, and verify.",
+   "file": "L13_how-to-connect-your-godaddy-domain-to-your-viman.mp4",
+   "thumbnail": "L13_thumb.jpg",
+   "duration": "8:51",
+   "duration_s": 530.7,
+   "source_in": "76:52",
+   "source_out": "86:37",
+   "key_points": [
+    "Step 1: VimanaOS → Settings (left side) → Domains",
+    "Step 2: Add New Domain and type your domain name",
+    "Step 3: In GoDaddy, open your profile → My Products → your domain",
+    "Step 4: Open the DNS records for that domain",
+    "Step 5: Copy the A record value shown in VimanaOS",
+    "Already an A record for the root? Delete or edit it first",
+    "Step 6: Add record → Type A · Name @ · paste the value → Save",
+    "Step 7: Back in VimanaOS, click Verify (allow about 2 minutes)",
+    "Stuck? Bring it to the next Q&A and we'll fix it together"
+   ]
+  },
+  {
+   "lesson": 14,
+   "title": "Wrap-up: how lessons are shared & what's next",
+   "subtitle": "Next session: WhatsApp automations",
+   "description": "How recordings and lesson clips are shared, the community goal, and the next session's topic.",
+   "file": "L14_wrap-up-how-lessons-are-shared-what-s-next.mp4",
+   "thumbnail": "L14_thumb.jpg",
+   "duration": "3:59",
+   "duration_s": 238.7,
+   "source_in": "86:37",
+   "source_out": "91:11",
+   "key_points": [
+    "Every session is uploaded: full recording + short lesson clips",
+    "Next week's goal: 50 community members",
+    "Next session: WhatsApp automations for consistent revenue",
+    "Happy with the community? Record a short video testimonial"
+   ]
+  }
+ ]
+}
