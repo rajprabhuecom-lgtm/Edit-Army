@@ -2,7 +2,7 @@
 
 python3 build.py <plan.json> <workdir> [lesson numbers...] [--gfx-only] [--preview SECONDS]
 
-plan.json (see videos/tap-qa-2026-12-05/plan.json):
+plan.json (see videos/tamil-ai-powerhouse-sessions/session-2-live-qa-2026-12-05/plan.json):
   src, src16k (mono 16 kHz wav for silence detection), date_label, course,
   layout: [[start, end, x, y, w, h], ...]   source-pixel crop of the real content per span (black margins removed)
   silence: {db, min, pad}                    silences longer than `min` s are cut down to 2*pad

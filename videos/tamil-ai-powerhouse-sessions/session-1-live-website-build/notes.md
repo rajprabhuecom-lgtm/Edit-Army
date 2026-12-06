@@ -12,11 +12,12 @@ Result: 16 lessons, 112:31 total. Same v7 engine as Session 2 (intro sting, logo
 - Pricing talk (Claude plan, VimanaOS package) got no callouts.
 
 ## Rebuild
-    python3 engine/v7-lms-lessons/build.py videos/tap-session1-live-build/plan.json <workdir>
-    python3 engine/v7-lms-lessons/export.py videos/tap-session1-live-build/plan.json <workdir>
-    python3 engine/v7-lms-lessons/guide_pdf.py videos/tap-session1-live-build/course.json Session1_Lesson_Guide.pdf vault_links.json
+    python3 engine/v7-lms-lessons/build.py videos/tamil-ai-powerhouse-sessions/session-1-live-website-build/plan.json <workdir>
+    python3 engine/v7-lms-lessons/export.py videos/tamil-ai-powerhouse-sessions/session-1-live-website-build/plan.json <workdir>
+    python3 engine/v7-lms-lessons/session_plan_pdf.py videos/tamil-ai-powerhouse-sessions/session-1-live-website-build Session1_Session_Plan.pdf
 L13 was re-encoded at CRF 25 to stay under the 100 MB Vault/GitHub limit.
 
 ## Vault (Prabhuraj Primary)
+Folder: TAMIL AI POWERHOUSE → Tamil AI Powerhouse Sessions → Session 1 · Live Website Build (16 videos + session plan PDF).
 All 16 lesson links: vault_links.json.
-Lesson guide PDF: https://myappz-v2.b-cdn.net/agency/64764574-3014-44ca-b24c-92f2d41894e2/sub/2d7ed384-20e3-4556-9fb3-bf8fcca9c262/vault/1e7b373b-6f92-49f3-94cd-b2e8f3a27dfb.pdf
+Session plan PDF: https://myappz-v2.b-cdn.net/agency/64764574-3014-44ca-b24c-92f2d41894e2/sub/2d7ed384-20e3-4556-9fb3-bf8fcca9c262/vault/1610d1ea-280d-4a45-b06a-686766d71e96.pdf

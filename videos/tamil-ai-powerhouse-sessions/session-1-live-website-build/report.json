@@ -1,0 +1,21 @@
+{
+ "session": "Session 1",
+ "recording": "Zoom recording of the Tamil AI Powerhouse Session 1 live build night (2:17:40, 2200×1080). Prabhuraj teaches the community's core values, website vs landing page, then builds live: VimanaOS connector → Claude → 2 skills → Claude Project → a website and a member's wedding photo frame landing page, a VimanaOS tour, publishing, the 24-hour challenge and member Q&A.",
+ "cuts": [
+  "0:00–0:52 note-taker setup before the session starts.",
+  "23:38–34:07 log-in and PIN-reset troubleshooting and Claude plan purchase talk — logistics, not teaching.",
+  "35:55–37:20 network drop and re-login.",
+  "43:56–48:12 one member's guided screen-share (the same steps are taught in L05–L06).",
+  "53:59–55:31 roll call while members downloaded the skills; 69:20–70:14 side conversation; 73:20–74:00 roll call.",
+  "76:58–78:03 'is my screen visible' check.",
+  "Silences longer than 1 second inside every lesson."
+ ],
+ "privacy": [
+  "35:10–35:28 removed: the screen showed the list of members' accounts with their names.",
+  "96:21–96:40 removed: a participant read out his personal WhatsApp number during the landing-page build (L12)."
+ ],
+ "notes": [
+  "Prices mentioned in the session (Claude plan, VimanaOS package) are left as spoken, with no callouts on them.",
+  "No word-for-word subtitles: the speech is mixed Tamil and English, and machine transcripts of it are too unreliable to put on screen. Callouts carry the key points instead."
+ ]
+}

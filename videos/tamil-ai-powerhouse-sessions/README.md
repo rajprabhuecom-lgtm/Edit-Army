@@ -1,0 +1,15 @@
+# Tamil AI Powerhouse Sessions
+
+Every recorded community session has its own folder here. The layout mirrors the Vault (Prabhuraj Primary → TAMIL AI POWERHOUSE → Tamil AI Powerhouse Sessions → Session N):
+
+| Folder | Session | Lessons | Vault folder |
+|---|---|---|---|
+| `session-1-live-website-build/` | Session 1 · Live Website Build | 16 · 112:31 | Session 1 · Live Website Build |
+| `session-2-live-qa-2026-12-05/` | Session 2 · Live Q&A (5 Dec 2026) | 14 · 74:18 | Session 2 · Live Q&A (5 Dec 2026) |
+
+Each session folder holds: `plan.json` (lesson cuts, titles, callouts), `report.json` (what was removed and why), `final/` (lesson MP4s + thumbnails), `course.json/csv`, `COURSE.md`, `vault_links.json`, `SessionN_Session_Plan.pdf` and `notes.md`.
+
+## Organising rule for every new session
+1. Repo: `videos/tamil-ai-powerhouse-sessions/session-<n>-<short-name>/`.
+2. Vault: a `Session <n> · <name>` folder inside **Tamil AI Powerhouse Sessions**, holding only that session's lesson videos and its session plan PDF.
+3. File names: `Session <n> · L<NN> · <lesson title>.mp4` and `Session <n> · 00 · Session Plan (...).pdf`, built with `engine/v7-lms-lessons/session_plan_pdf.py <session folder> <out.pdf>`.
