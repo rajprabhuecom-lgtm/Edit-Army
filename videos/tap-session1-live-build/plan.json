@@ -1,0 +1,1021 @@
+{
+ "src": "/tmp/claude-0/s/767102065207/scratchpad/s1/src/session.mp4",
+ "src16k": "/tmp/claude-0/s/767102065207/scratchpad/s1/src/audio16k.wav",
+ "drive_source": "https://drive.google.com/file/d/1u-sIBvHTVbbcgeZoxnQJOqS6iEmJ4q4-/view",
+ "date_label": "Session 1 · Live Build Night",
+ "course": "Tamil AI Powerhouse · Session 1 · Live Website Build",
+ "silence": {
+  "db": -38,
+  "min": 1.0,
+  "pad": 0.3
+ },
+ "layout": [
+  [
+   0,
+   1,
+   614,
+   0,
+   1452,
+   820
+  ],
+  [
+   1,
+   80,
+   134,
+   0,
+   1932,
+   1080
+  ],
+  [
+   80,
+   360,
+   0,
+   0,
+   2200,
+   1080
+  ],
+  [
+   360,
+   427,
+   14,
+   50,
+   2172,
+   980
+  ],
+  [
+   427,
+   1448,
+   0,
+   0,
+   2200,
+   1080
+  ],
+  [
+   1448,
+   2017,
+   14,
+   50,
+   2172,
+   980
+  ],
+  [
+   2017,
+   2024,
+   134,
+   0,
+   1932,
+   1080
+  ],
+  [
+   2024,
+   2114,
+   14,
+   0,
+   2186,
+   1036
+  ],
+  [
+   2114,
+   2200,
+   0,
+   0,
+   2200,
+   1080
+  ],
+  [
+   2200,
+   2241,
+   14,
+   0,
+   2186,
+   1036
+  ],
+  [
+   2241,
+   2646,
+   0,
+   0,
+   2200,
+   1080
+  ],
+  [
+   2646,
+   2665,
+   14,
+   50,
+   2186,
+   980
+  ],
+  [
+   2665,
+   2669,
+   54,
+   0,
+   2146,
+   1080
+  ],
+  [
+   2669,
+   2790,
+   0,
+   0,
+   2200,
+   1080
+  ],
+  [
+   2790,
+   3234,
+   0,
+   6,
+   2200,
+   1064
+  ],
+  [
+   3234,
+   3331,
+   134,
+   0,
+   2066,
+   1080
+  ],
+  [
+   3331,
+   5238,
+   0,
+   0,
+   2200,
+   1080
+  ],
+  [
+   5238,
+   5284,
+   134,
+   0,
+   1932,
+   1080
+  ],
+  [
+   5284,
+   5290,
+   882,
+   0,
+   1318,
+   804
+  ],
+  [
+   5290,
+   5639,
+   0,
+   0,
+   2200,
+   1080
+  ],
+  [
+   5639,
+   6183,
+   134,
+   0,
+   1932,
+   1080
+  ],
+  [
+   6183,
+   6202,
+   0,
+   0,
+   2200,
+   1080
+  ],
+  [
+   6202,
+   6434,
+   22,
+   0,
+   2178,
+   1080
+  ],
+  [
+   6434,
+   6438,
+   134,
+   0,
+   1932,
+   1080
+  ],
+  [
+   6438,
+   7702,
+   22,
+   0,
+   2178,
+   1080
+  ],
+  [
+   7702,
+   7707,
+   174,
+   0,
+   2026,
+   1080
+  ],
+  [
+   7707,
+   7714,
+   22,
+   0,
+   2178,
+   1080
+  ],
+  [
+   7714,
+   7718,
+   134,
+   0,
+   1932,
+   1080
+  ],
+  [
+   7718,
+   7789,
+   14,
+   50,
+   2172,
+   980
+  ],
+  [
+   7789,
+   7841,
+   6,
+   226,
+   2188,
+   628
+  ],
+  [
+   7841,
+   7847,
+   134,
+   0,
+   1932,
+   1080
+  ],
+  [
+   7847,
+   7910,
+   6,
+   0,
+   2188,
+   1080
+  ],
+  [
+   7910,
+   7995,
+   6,
+   226,
+   2188,
+   628
+  ],
+  [
+   7995,
+   8006,
+   134,
+   0,
+   1932,
+   1080
+  ],
+  [
+   8006,
+   8072,
+   6,
+   226,
+   2188,
+   628
+  ],
+  [
+   8072,
+   8079,
+   134,
+   0,
+   1932,
+   1080
+  ],
+  [
+   8079,
+   8133,
+   6,
+   226,
+   2188,
+   628
+  ],
+  [
+   8133,
+   8139,
+   134,
+   0,
+   1932,
+   1080
+  ],
+  [
+   8139,
+   8209,
+   6,
+   226,
+   2188,
+   628
+  ],
+  [
+   8209,
+   8223,
+   134,
+   0,
+   1932,
+   1080
+  ],
+  [
+   8223,
+   8260.36,
+   6,
+   74,
+   2188,
+   932
+  ]
+ ],
+ "lessons": [
+  {
+   "n": 1,
+   "title": "Welcome: tonight you build your website live",
+   "sub": "Session 1 opening · how tonight works",
+   "start": 52.5,
+   "end": 420,
+   "cuts": [],
+   "desc": "What tonight's live build covers, how to join, and why AI needs a body.",
+   "callouts": [
+    {
+     "t": 176,
+     "kind": "KEY",
+     "text": "Tonight: set up your AI agent, connect Claude, build your website",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 143,
+     "kind": "TIP",
+     "text": "Keep your camera ON: treat it like a face-to-face class",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 316,
+     "kind": "KEY",
+     "text": "AI is the super brain. VimanaOS is its body.",
+     "small": "",
+     "dur": 5.0
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "The 5 core values of the Tamil AI Powerhouse community",
+   "sub": "How we survive and lead in the AI world",
+   "start": 420,
+   "end": 786,
+   "cuts": [],
+   "desc": "The five habits every member works by: learn daily, think long-term, implement fast, stay feedback-driven, design your habits.",
+   "callouts": [
+    {
+     "t": 481,
+     "kind": "KEY",
+     "text": "Core value 1: Lifelong learner",
+     "small": "AI changes every day",
+     "dur": 5.0
+    },
+    {
+     "t": 547,
+     "kind": "KEY",
+     "text": "Core value 2: Long-term thinking",
+     "small": "A roadmap, systems and process",
+     "dur": 5.0
+    },
+    {
+     "t": 584,
+     "kind": "KEY",
+     "text": "Core value 3: Fast implementer",
+     "small": "Ideas are useless. Implementation is everything.",
+     "dur": 5.0
+    },
+    {
+     "t": 644,
+     "kind": "KEY",
+     "text": "Core value 4: Feedback driven",
+     "small": "Let client feedback update your business",
+     "dur": 5.0
+    },
+    {
+     "t": 703,
+     "kind": "KEY",
+     "text": "Core value 5: Design your habits",
+     "small": "Track · monitor · feedback · implement",
+     "dur": 5.0
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Website or landing page? Raja's story + real business examples",
+   "sub": "One shop vs one shop window",
+   "start": 786,
+   "end": 1183,
+   "cuts": [],
+   "desc": "Why a business owner like Raja waited weeks for no leads, and when to build a website vs a landing page, with examples.",
+   "callouts": [
+    {
+     "t": 792,
+     "kind": "KEY",
+     "text": "Meet Raja: he waited weeks, paid a big bill, got no leads",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 933,
+     "kind": "KEY",
+     "text": "Landing page = 1 product · 1 offer · 1 target audience",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 992,
+     "kind": "TIP",
+     "text": "Website = the whole shop. Landing page = one shop window.",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 1060,
+     "kind": "DEMO",
+     "text": "Example: a landing page for wedding photo gifts",
+     "small": "Share it as your WhatsApp status",
+     "dur": 5.0
+    },
+    {
+     "t": 1100,
+     "kind": "DEMO",
+     "text": "Example: a monthly cleaning-products combo on one landing page",
+     "small": "",
+     "dur": 5.0
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "The old way vs the AI way: 6 steps to a live business",
+   "sub": "Tonight's roadmap",
+   "start": 1183,
+   "end": 1418,
+   "cuts": [],
+   "desc": "Why the agency way is slow, how skills change building with AI, and the 6 steps we follow tonight.",
+   "callouts": [
+    {
+     "t": 1186,
+     "kind": "KEY",
+     "text": "Old way: agency, designer, developer, weeks of waiting",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 1221,
+     "kind": "KEY",
+     "text": "New way: build AI agents with skills",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 1293,
+     "kind": "STEP",
+     "text": "Open software → connect Claude → project + 2 skills",
+     "small": "→ build website → landing page + AI agent → publish on your domain",
+     "dur": 7
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Step 1: Create your VimanaOS connector key",
+   "sub": "Settings → App Store → MCP Connections",
+   "start": 2047,
+   "end": 2636,
+   "cuts": [
+    [
+     2110,
+     2128
+    ],
+    [
+     2155,
+     2240
+    ]
+   ],
+   "desc": "Create the MCP connection in VimanaOS that lets Claude work inside your account, and save its URL safely.",
+   "callouts": [
+    {
+     "t": 2063,
+     "kind": "TIP",
+     "text": "Use the Claude desktop app, not just the browser",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 2252,
+     "kind": "STEP",
+     "text": "VimanaOS → Settings → App Store",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 2298,
+     "kind": "STEP",
+     "text": "Scroll to MCP Connections → Setup → Create key",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 2421,
+     "kind": "STEP",
+     "text": "Connection name: yourname_primary",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 2497,
+     "kind": "STEP",
+     "text": "Access: Read & Write · Expiry: Never",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 2580,
+     "kind": "STEP",
+     "text": "Create connection → Copy connection URL",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 2590,
+     "kind": "KEY",
+     "text": "Paste the URL in a Google Doc and save it",
+     "small": "It is shown only once",
+     "dur": 6
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Step 2: Add the VimanaOS connector inside Claude",
+   "sub": "Plugins → Add → Custom connector",
+   "start": 2892,
+   "end": 3125,
+   "cuts": [],
+   "desc": "Paste your connection URL into Claude as a custom connector so Claude can build and publish in VimanaOS.",
+   "callouts": [
+    {
+     "t": 2901,
+     "kind": "STEP",
+     "text": "Claude → left side → Plugins",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 2915,
+     "kind": "STEP",
+     "text": "Add → Add custom connector → paste the URL",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 2960,
+     "kind": "STEP",
+     "text": "Give it a name → Connect",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 2997,
+     "kind": "KEY",
+     "text": "Your VimanaOS account is now connected to Claude",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 3033,
+     "kind": "QUESTION",
+     "text": "Can I switch to another Claude account later?",
+     "small": "Yes, but stay on one account so its memory keeps growing",
+     "dur": 6
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Step 3: Install the 2 skills: Website Builder Pro & Landing Page Builder Pro",
+   "sub": "Upload plugins in Claude",
+   "start": 3125,
+   "end": 3596,
+   "cuts": [
+    [
+     3239,
+     3331
+    ]
+   ],
+   "desc": "Download the two skills and upload them into Claude as plugins.",
+   "callouts": [
+    {
+     "t": 3168,
+     "kind": "KEY",
+     "text": "Two skills: Website Builder Pro + Landing Page Builder Pro",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 3384,
+     "kind": "STEP",
+     "text": "Claude → Plugins → Add → Upload plugin",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 3402,
+     "kind": "STEP",
+     "text": "Drag & drop both skill files → Upload",
+     "small": "",
+     "dur": 5.0
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "Step 4: Create a Claude Project: instructions, context, memory, schedule",
+   "sub": "Give your AI staff a home",
+   "start": 3596,
+   "end": 4160,
+   "cuts": [],
+   "desc": "Set up a Claude Project for your business and what each of its four parts is for.",
+   "callouts": [
+    {
+     "t": 3607,
+     "kind": "STEP",
+     "text": "Projects → New project",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 3642,
+     "kind": "STEP",
+     "text": "Name it: <My Business> – Website & Landing Page Builder",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 3862,
+     "kind": "KEY",
+     "text": "Instructions: tell Claude how your business works",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 3902,
+     "kind": "KEY",
+     "text": "Context: files Claude always refers to",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 4002,
+     "kind": "KEY",
+     "text": "Memory: your documents, collections and past work",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 4111,
+     "kind": "KEY",
+     "text": "Schedule: tasks Claude runs for you every day",
+     "small": "",
+     "dur": 5.0
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title": "How the skill works: a web agency in 7 stages",
+   "sub": "It asks before it builds",
+   "start": 4214,
+   "end": 4400,
+   "cuts": [],
+   "desc": "The seven stages the website skill follows, and why nothing goes live without your yes.",
+   "callouts": [
+    {
+     "t": 4242,
+     "kind": "KEY",
+     "text": "Discover → Style → Plan → Build → Capture → Publish → Domain",
+     "small": "",
+     "dur": 6
+    },
+    {
+     "t": 4272,
+     "kind": "TIP",
+     "text": "Nothing goes live without your yes",
+     "small": "",
+     "dur": 5.0
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "title": "Live build 1: brief Claude with your site, competitor and goal",
+   "sub": "website-builder-pro in action",
+   "start": 4440,
+   "end": 4913,
+   "cuts": [
+    [
+     4618,
+     4683
+    ]
+   ],
+   "desc": "Start the website skill and give Claude your business, your current site and a competitor site you like.",
+   "callouts": [
+    {
+     "t": 4446,
+     "kind": "STEP",
+     "text": "Type / and pick website-builder-pro",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 4530,
+     "kind": "STEP",
+     "text": "Prompt: Create website for <your business>",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 4562,
+     "kind": "STEP",
+     "text": "Add your previous website + a competitor website you like",
+     "small": "",
+     "dur": 5.0
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "title": "Live build 2: answer Claude's questions and start the build",
+   "sub": "Weak spots, style, photo and logo",
+   "start": 4913,
+   "end": 5402,
+   "cuts": [],
+   "desc": "Claude reviews weak spots, asks about style and details, takes your photo and logo, then plans and builds the pages.",
+   "callouts": [
+    {
+     "t": 4921,
+     "kind": "KEY",
+     "text": "Claude finds your current site's weak spots first",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 5045,
+     "kind": "TIP",
+     "text": "Talk instead of typing with a voice-typing app",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 5285,
+     "kind": "STEP",
+     "text": "Attach your photo and logo: + → Add files",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 5378,
+     "kind": "KEY",
+     "text": "Claude plans the pages, drafts them, then runs its own QA check",
+     "small": "",
+     "dur": 6
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "title": "Live build 3: a landing page for a wedding photo frame business",
+   "sub": "landing-page-builder-pro in action",
+   "start": 5402,
+   "end": 6099,
+   "cuts": [
+    [
+     5781.6,
+     5800.4
+    ]
+   ],
+   "desc": "A member's real business becomes a landing page: action, audience, brand details and a build, live.",
+   "callouts": [
+    {
+     "t": 5410,
+     "kind": "STEP",
+     "text": "Same project → new chat → landing-page-builder-pro",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 5440,
+     "kind": "STEP",
+     "text": "Prompt: Create landing page for photo frames for wedding gifts",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 5590,
+     "kind": "KEY",
+     "text": "Pick the action: inquiry form + WhatsApp",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 5720,
+     "kind": "KEY",
+     "text": "Round 2: brand, location, products, what makes you different",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 5880,
+     "kind": "TIP",
+     "text": "Speak in Tamil or English: Claude understands both",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 5915,
+     "kind": "KEY",
+     "text": "No invented prices: 'Price on WhatsApp'",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 6000,
+     "kind": "STEP",
+     "text": "Happy with the plan? Say: Yes, build it",
+     "small": "",
+     "dur": 5.0
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "title": "Tour of VimanaOS: leads, pipelines, automations, AI suite, payments",
+   "sub": "Your full business engine",
+   "start": 6099,
+   "end": 6988,
+   "cuts": [],
+   "desc": "A walkthrough of what VimanaOS runs for your business once your site is live.",
+   "callouts": [
+    {
+     "t": 6285,
+     "kind": "KEY",
+     "text": "Lead generation: forms, chat widget, funnels",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 6365,
+     "kind": "KEY",
+     "text": "Lead management: separate pipelines per business",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 6585,
+     "kind": "KEY",
+     "text": "Automations: WhatsApp, chat flows, Instagram",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 6825,
+     "kind": "KEY",
+     "text": "AI suite: your business brain + AI staff",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 6922,
+     "kind": "KEY",
+     "text": "Finance: connect Razorpay for online payments",
+     "small": "",
+     "dur": 5.0
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "title": "Test, publish and check your landing page + AI chat agent",
+   "sub": "QA before you share",
+   "start": 6988,
+   "end": 7488,
+   "cuts": [],
+   "desc": "Let Claude test the buttons and form, fix errors, publish, and check the result on every device.",
+   "callouts": [
+    {
+     "t": 7015,
+     "kind": "STEP",
+     "text": "Ask Claude to run Q&A: test the form and buttons",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 7090,
+     "kind": "TIP",
+     "text": "Hit an error? Tell Claude. It fixes and re-tests.",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 7330,
+     "kind": "STEP",
+     "text": "Publish → open the preview link",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 7400,
+     "kind": "DEMO",
+     "text": "The AI chat agent answers visitors on your site",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 7478,
+     "kind": "STEP",
+     "text": "Check it on mobile, laptop and the AI agent",
+     "small": "",
+     "dur": 5.0
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "title": "Ideas are useless: your 24-hour challenge & what's next",
+   "sub": "Implementation is everything",
+   "start": 7488,
+   "end": 7708,
+   "cuts": [],
+   "desc": "One product, one landing page; the three things to do within 24 hours; and what the next session covers.",
+   "callouts": [
+    {
+     "t": 7492,
+     "kind": "KEY",
+     "text": "Ideas are useless. Implementation is everything.",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 7522,
+     "kind": "TIP",
+     "text": "One product → one landing page → share on WhatsApp status & Instagram",
+     "small": "",
+     "dur": 6
+    },
+    {
+     "t": 7570,
+     "kind": "STEP",
+     "text": "Within 24 hours: publish both · share your link · feed the brain",
+     "small": "",
+     "dur": 6
+    },
+    {
+     "t": 7600,
+     "kind": "KEY",
+     "text": "Next session: your leads come in, and AI follows them up",
+     "small": "",
+     "dur": 5.0
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "title": "Member Q&A: feedback, competitors & getting started",
+   "sub": "Open floor",
+   "start": 7708,
+   "end": 8258,
+   "cuts": [],
+   "desc": "Members share how the session went and ask how to go further.",
+   "callouts": [
+    {
+     "t": 7962,
+     "kind": "QUESTION",
+     "text": "How do I study my competitors?",
+     "small": "Give Claude the list. It can browse and search them.",
+     "dur": 6
+    }
+   ]
+  }
+ ],
+ "src_duration": 8260.36
+}
