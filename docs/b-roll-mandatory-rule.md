@@ -61,6 +61,13 @@ Built so far in the overlay engine (see the doc **B-ROLL ANIMATION ENGINE**):
 | `nameplate` (v6) | Lower-third name + qualifications + years-of-experience count-up |
 | `offer` (v6) | Value stack rows tick in + stamp (e.g. full body evaluation / consultation / free trial) |
 | `leak` (v6) | Warm light-leak sweep for transitions |
+| `vs` (v7) | Full card: WEIGHT LOSS vs HEALTHY BODY, cards slam in, spinning VS badge, "big difference" chip |
+| `ticks` (v7) | Checklist rows slide in over real footage and tick ✓ on cue (e.g. stairs / morning / favourite dress) |
+| `stats` (v7) | Credibility counters count up over footage (numbers only from the client's script) |
+| `guarantee` (v7) | Money-back shield (N DAYS) + "FULL REFUND" stamp, for guarantee lines with no face on screen |
+| `seats` (v7) | "First N members": seats light up one by one + free-trial stamp |
+| `end2` (v7) | Generic end card (all lines as params) |
+| voiceover base (v7) | `engine/v7-voiceover-ad/base.py`: builds the picture track from real clips/photos on the VO timeline when there is no talking head |
 | comp FX (v6) | `spot` spotlight hook, `shake`, `glitch`, `whip` pan, `grid` grid-dive (in `engine/v6-weight-loss/comp.py`) |
  
 On-face graphics: `text` slam, `badge`, `price` (strike-through anchor + count-up), `stamp` (guarantee), `cta` (pulsing button, arrow and guarantee badge), `endcard`.

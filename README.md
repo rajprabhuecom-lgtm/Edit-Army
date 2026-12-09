@@ -32,6 +32,7 @@ engine/
                                + comp.py with video B-roll support. New: vid questions checkup mappin days client endcard
   v6-weight-loss/              Dr. Mathan Muthu (21 Nov 2026): v5 + new scenes stuck calflip journey beforeafter nameplate
                                offer leak + client endcard; comp.py FX: spotlight shake glitch whip grid-dive
+  v7-voiceover-ad/             Go Natural, Erode Bhavani (9 Dec 2026): voiceover + real centre clips (base.py), new scenes vs ticks stats guarantee seats end2
 videos/                        One folder per video (see videos/README.md)
 ```
 
