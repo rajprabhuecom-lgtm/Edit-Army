@@ -5,7 +5,7 @@
 - the "Balaji Manickam Script" doc
 - the "Balaji manickam bahavani centre assets" subfolder: 12 phone clips of the centre, 9 before/after photos and 4 photos of a coach in a suit
 
-**Output:** `final/balaji_bhavani_meta_ad.mp4`. 1080x1920, 30 fps, 45.8 s, loudness −13.9 LUFS, peak −4.3 dBFS.
+**Output:** `final/balaji_bhavani_meta_ad.mp4` (v2, with before/after photos). v1 without the photos is `final/balaji_bhavani_meta_ad_v1_no_before_after.mp4`. 1080x1920, 30 fps, 45.8 s, loudness −13.9 LUFS, peak −4.3 dBFS.
 
 ## Build
 
@@ -28,7 +28,10 @@ To rebuild, run these from `/home/user/b`:
 
 ## Compliance choices
 
-- **No before/after photos.** Meta's personal-health ad policy rejects weight-loss before/after images. The client sent 9 of them, and none are used. They are fine for an organic Reel.
+- **Before/after photos (v2, 10 Dec, at the client's request).** 8 of the client's 9 photos are used, each with its own "not typical, results may vary" line plus a "Real clients • individual results may vary" footer. They appear in two places:
+  - "Idhu dhaan real transformation" (~18.5 s): Lokesh G 96→71 kg and the 91.6→71.3 kg card.
+  - "1000+ members transformation support" (~26.2–28.9 s): Ravi Kiran, Beema, Sashikala, Priya, a sixth card and the Herbalife-disclaimer card stack up under a 1000+ counter.
+  - Meta's personal-health ad policy usually rejects weight-loss before/after images. If the ad is rejected, upload `final/balaji_bhavani_meta_ad_v1_no_before_after.mp4` instead.
 - **No B-roll over the money-back guarantee, the "first 10 members" offer or the CTA.** Those lines sit on a blurred centre shot under the guarantee shield, seats graphic and CTA button.
 - **No invented numbers.** "5+ years", "1000+ members", "30 days" and "first 10 members" all come from the client's script and voiceover.
 

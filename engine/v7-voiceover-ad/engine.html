@@ -464,6 +464,20 @@ S.seats=(it)=>{const n=it.n||10;let s='';for(let i=0;i<n;i++)s+=`<div class="se"
    x.style.borderColor=on?'#FFD60A':'#2b3a35';x.style.background=on?'rgba(255,214,10,.18)':'#0f1713'});
   const f=q(el,'.fr');const t=dt-(it.sc||1.9);f.style.opacity=clamp(t/.05);f.style.transform=`scale(${t<0?0:lerp(2.4,1,ease(t/.18))}) rotate(-4deg)`}}};
 
+
+/* full: real client before/after photos slam in and stack (photos supplied by client, keep their disclaimers) */
+S.bastack=(it)=>{const I=it.imgs||[];let c='';
+ I.forEach((x,i)=>c+=`<div class="bc" style="position:absolute;left:0;right:0;top:${it.cy||300}px;height:${it.ch||1150}px;display:flex;align-items:center;justify-content:center">
+  <img src="${x}" style="max-width:960px;max-height:${it.ch||1150}px;border:10px solid #fff;border-radius:26px;box-shadow:0 30px 70px rgba(0,0,0,.7);background:#fff"></div>`);
+ const el=mk(stage(it,`<div class="ttl stroke t1" style="top:${it.ty||70}px;font-size:${it.ts||84}px">${it.title||''}</div>
+  ${it.count?`<div class="cn" style="position:absolute;left:0;right:0;top:${(it.ty||70)+(it.ts||84)+20}px;text-align:center"><span class="chip" style="background:var(--yl);color:#000;font-size:54px"><span class="n">0</span>${it.count[1]}</span></div>`:''}
+  ${c}<div class="ds" style="position:absolute;left:0;right:0;top:${(it.cy||300)+(it.ch||1150)+20}px;text-align:center;font-weight:800;font-size:28px;color:var(--pl)">${it.disc||'Real clients • individual results may vary'}</div>`));
+ const cu=it.cues||I.map((_,i)=>.15+i*.5);
+ return {el,upd(dt){popIn(q(el,'.t1'),dt);const cn=q(el,'.cn');if(cn){popIn(cn,dt-.1);q(el,'.n').textContent=Math.round(it.count[0]*easeIO(clamp((dt-.15)/1.6)))}
+  q(el,'.ds').style.opacity=clamp((dt-.3)/.2);
+  qa(el,'.bc').forEach((x,i)=>{const t=dt-cu[i];const nx=cu[i+1];const old=nx!=null&&dt>nx;x.style.opacity=t<0?0:1;x.style.zIndex=i;
+   const r=((i*37)%11-5)*1.2;const sc=t<0?0:lerp(1.7,1,ease(t/.2));x.style.transform=`scale(${old?.9:sc}) rotate(${old?r:(1-ease(t/.2))*-10}deg) translateY(${old?-20:0}px)`;x.style.filter=old?'brightness(.45)':'none'})}}};
+
 /* generic end card */
 S.end2=(it)=>{const el=mk(`<div class="stage full" style="display:flex;flex-direction:column;align-items:center;justify-content:center"><div class="grid"></div><div class="glow" style="top:300px"></div>
   <div class="e1" style="position:relative;font-size:150px">${it.icon||'💪'}</div>

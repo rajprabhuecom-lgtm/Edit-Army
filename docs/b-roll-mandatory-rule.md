@@ -66,6 +66,7 @@ Built so far in the overlay engine (see the doc **B-ROLL ANIMATION ENGINE**):
 | `stats` (v7) | Credibility counters count up over footage (numbers only from the client's script) |
 | `guarantee` (v7) | Money-back shield (N DAYS) + "FULL REFUND" stamp, for guarantee lines with no face on screen |
 | `seats` (v7) | "First N members": seats light up one by one + free-trial stamp |
+| `bastack` (v7) | Full card: real client before/after photos slam in and stack on cue, optional count-up chip, results-vary footer |
 | `end2` (v7) | Generic end card (all lines as params) |
 | voiceover base (v7) | `engine/v7-voiceover-ad/base.py`: builds the picture track from real clips/photos on the VO timeline when there is no talking head |
 | comp FX (v6) | `spot` spotlight hook, `shake`, `glitch`, `whip` pan, `grid` grid-dive (in `engine/v6-weight-loss/comp.py`) |

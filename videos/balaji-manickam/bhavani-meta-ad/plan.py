@@ -2,8 +2,8 @@
 Inputs: client voiceover (WhatsApp audio, 52.7 s) + client script + real centre footage (phone clips 478x850) and photos.
 No talking head: the picture track is built from the real centre clips on the VO timeline (base.py), then the v7 engine
 adds captions, animated scenes, signature effects, SFX, ducked BGM, end card; final = output / SPD (1.15x).
-All times below are VO (source) time. Before/after photos are NOT used: Meta's personal-health policy rejects
-weight-loss before/after imagery."""
+All times below are VO (source) time. v2 (10 Dec): client asked for the before/after photos on the transformation lines (21.3 s, 30.1 s VO time).
+Note: Meta's personal-health policy usually rejects weight-loss before/after imagery - v1 without them is kept in final/."""
 import json, bisect, csv
 W = '/home/user/b/'
 SIL = [(0.0, 0.98), (8.35, 8.56), (10.18, 10.42), (15.95, 16.19), (19.40, 19.78), (22.76, 23.06), (25.13, 25.39),
@@ -75,12 +75,15 @@ SCN = [
  ('badge', 13.00, 15.95, {'html': '❌ NOT JUST A NUMBER', 'y': 260, 'size': 62}, 'healthy body-na number kammi aagaradhu mattum illa'),
  ('ticks', 16.19, 21.30, {'y': 220, 'rows': [['🪜', 'EASY-ஆ STAIRS CLIMB'], ['🌅', 'MORNING TIRED இல்லாம'], ['👗', 'FAVOURITE DRESS CONFIDENT-ஆ', 44]],
   'tcues': [16.25, 17.62, 19.82]}, 'stairs / morning / favourite dress'),
- ('text', 21.30, 22.76, {'html': 'REAL<br><span class="g">TRANSFORMATION</span> ✨', 'size': 100, 'y': 280}, 'idhu dhaan real transformation'),
+ ('bastack', 21.30, 22.76, {'layout': 'full', 'title': 'REAL <span class="g">TRANSFORMATION</span> ✨', 'ts': 62, 'imgs': ['ba/c_4551.jpeg', 'ba/c_4710.jpeg'],
+  'bcues': [21.35, 22.0]}, 'idhu dhaan real transformation - REAL client before/after photos (client Drive)'),
  ('badge', 23.06, 25.13, {'html': '❌ BODY-ஐ கஷ்டப்படுத்துறது இல்ல', 'y': 260, 'size': 44}, 'weight loss-na body-ah kashtapaduthuradhu illa'),
  ('badge', 25.39, 27.20, {'html': '✅ HEALTHY LIFESTYLE', 'y': 260, 'bg': 'var(--em)', 'fg': '#04110c', 'size': 64}, 'healthy lifestyle build panradhu'),
  ('nameplate', 27.20, 30.09, {'name': 'COACH PRABHA', 'quals': 'GO NATURAL NUTRITION CENTRE', 'years': 5, 'xp': '+ YEARS EXPERIENCE', 'xc': 28.55, 'y': 230},
   'ivungadhan Coach Prabha, 5+ years experience'),
- ('stats', 30.09, 33.15, {'y': 250, 'rows': [[1000, '+', 'MEMBERS • TRANSFORMATION SUPPORT']], 'scues': [30.12]}, '1000+ members transformation support'),
+ ('bastack', 30.09, 33.15, {'layout': 'full', 'title': 'MEMBERS <span class="g">TRANSFORMED</span>', 'ts': 70, 'count': [1000, '+'], 'cy': 330, 'ch': 1110,
+  'imgs': ['ba/c_4638.jpeg', 'ba/c_4729.jpeg', 'ba/c_4746.jpeg', 'ba/c_4817.jpeg', 'ba/c_4613.jpeg', 'ba/c_4443.jpeg'],
+  'bcues': [30.12, 30.6, 31.08, 31.56, 32.04, 32.5]}, '1000+ members transformation support - REAL client before/after photos (client Drive)'),
  ('flash', 33.15, 33.27, {}, ''),
  ('badge', 33.15, 34.60, {'html': '🔥 EXCLUSIVE OFFER', 'y': 300, 'bg': 'var(--yl)', 'fg': '#000', 'size': 76}, 'ippo exclusive offer ennana'),
  ('guarantee', 34.66, 41.30, {'y': 200, 'days': 30, 'l1': '💯 FULL REFUND', 'l2': '30 DAYS-ல TRANSFORM ஆகலைன்னா', 'c1': 38.05},
@@ -123,7 +126,7 @@ FX = dict(spot=(-1, -1), shake=[(0.98, 1.35), (10.42, 10.75)], glitch=[(10.42, 1
           whip=[2.45, 13.0, 21.3, 33.15, 41.53], grid=(27.20, 27.95))
 MUSIC = [(0.0, 8.5, 'pulse'), (8.5, 16.1, 'tech'), (16.1, 33.1, 'warm'), (33.1, END + TAIL, 'uplift')]
 SFX = [(0.98, 'hit'), (2.45, 'swipe'), (13.0, 'swipe'), (21.3, 'swipe'), (33.15, 'hit'), (41.53, 'swipe'), (10.42, 'thud'),
-       (21.3, 'ding'), (27.2, 'whoosh'), (28.55, 'ding'), (38.05, 'hit'), (46.55, 'hit'), (49.02, 'hit'), (49.02, 'riser'), (49.4, 'click'), (END, 'hit')]
+       (21.3, 'hit'), (27.2, 'whoosh'), (28.55, 'ding'), (38.05, 'hit'), (46.55, 'hit'), (49.02, 'hit'), (49.02, 'riser'), (49.4, 'click'), (END, 'hit')]
 
 def build():
     json.dump([[a, b, k, f, i, m] for a, b, k, f, i, m, _ in BASE], open(W + 'seq.json', 'w'))
@@ -133,6 +136,7 @@ def build():
         o0, o1 = s2o(s0), s2o(s1); d = dict(type=ty, t0=o0, t1=o1); ex = dict(ex)
         rel = lambda ts: [round(s2o(x) - o0, 3) for x in ts]
         if 'ccues' in ex: c = ex.pop('ccues'); d['ct'] = rel(c); sfx += [(x, 'pop') for x in c]
+        if 'bcues' in ex: c = ex.pop('bcues'); d['cues'] = rel(c); sfx += [(x, 'whoosh' if i == 0 else 'thud') for i, x in enumerate(c)]
         for k in ('vcues', 'tcues', 'scues'):
             if k in ex: c = ex.pop(k); d['cues'] = rel(c); sfx += [(x, 'swipe' if k != 'scues' else 'pop') for x in c] + ([(x + .35, 'tick') for x in c] if k == 'tcues' else [])
         for k in ('xc', 'c1'):
@@ -160,6 +164,7 @@ def build():
             if it['t0'] <= mid < it['t1']:
                 if it['type'] == 'cta': c['pos'] = 'lo'
                 if it['type'] == 'end2': c['pos'] = 'none'
+                if it['type'] == 'bastack': c['pos'] = 'lo'
     json.dump(dict(items=items, captions=captions, total=TOTAL), open(W + 'gfx/timeline.json', 'w'), ensure_ascii=False)
     fps = 30; frames = []
     for i in range(int(round(TOTAL * fps))):
