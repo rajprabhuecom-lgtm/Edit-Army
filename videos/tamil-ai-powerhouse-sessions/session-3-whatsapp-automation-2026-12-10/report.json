@@ -1,0 +1,23 @@
+{
+ "session": "Session 3",
+ "recording": "Zoom recording of the Tamil AI Powerhouse WhatsApp automation session on 10 Dec 2026 (1:40:23, 2328×1280). Prabhuraj opens with a short business affirmation, explains on a whiteboard how a Facebook profile, business page, Instagram, WhatsApp business number, business portfolio, Ads Manager and WhatsApp Account Manager connect, then members share their screens and connect WhatsApp to VimanaOS live, fixing real errors on the way, and finish by connecting Claude to VimanaOS.",
+ "cuts": [
+  "3:19–3:40 audio set-up before the affirmation.",
+  "19:32–21:16 thank-yous and spotlight set-up before the live part.",
+  "22:10–26:40 members logging in to Facebook (logistics, not teaching).",
+  "29:20–30:36 Zoom screen-control fumbling.",
+  "Silences longer than 1 second inside every lesson, shortened so the pace never drags."
+ ],
+ "privacy": [
+  "46:40–47:42 removed: a member's WhatsApp number and its SMS verification code being typed (L08).",
+  "48:45–51:40 removed: a member's VimanaOS login email and PIN-reset code (L09).",
+  "71:20–73:40 removed: a member's Facebook login email and two-step verification screen (L12).",
+  "83:50–84:56 removed: a business address form (L15).",
+  "Blurred: every phone number and email still visible on screen (members' WhatsApp numbers while the setup errors were fixed, the connected-profile cards, the QR/test-message page and a Claude reply). They were found with an OCR scan of every 2 seconds of the recording, and the finished lessons were scanned again to check that none is readable."
+ ],
+ "notes": [
+  "The speaker calls this 'session 2' in the recording; it is filed as Session 3 because it is the third recorded session in this course.",
+  "Message charges and set-up prices mentioned in the session are left as spoken, with no callouts on them.",
+  "No word-for-word subtitles: the speech is mixed Tamil and English, and machine transcripts of it are too unreliable to put on screen. Callouts carry the key points instead."
+ ]
+}
