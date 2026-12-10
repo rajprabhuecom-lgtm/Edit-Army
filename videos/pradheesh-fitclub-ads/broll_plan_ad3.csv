@@ -1,10 +1,15 @@
-ID,Clip,Clip time (s),Final time (s),Keyword spoken (meaning),Visual,Source,Layout,"On-screen (s, final)",Status,Licence
-B01,C0076,33.16-37.22,0.9-4.0,"""paid gym fees, couldn't go even a month""","animated ""receipt"" scene (engine v7)",P5 motion graphics,split screen,3.1,rendered,original - no licence needed
-B02,C0076,38.92-43.00,4.1-7.0,"""no problem - Trichy Fit Club is for you""","animated ""together"" scene (engine v7)",P5 motion graphics,split screen,2.9,rendered,original - no licence needed
-B03,C0076,53.48-61.70,7.1-12.8,"""problem isn't fees: traffic, time, not knowing what to do""","animated ""blockers"" scene (engine v7)",P5 motion graphics,split screen,5.7,rendered,original - no licence needed
-B04,C0076,113.12-115.90,12.9-14.9,"""so we brought the gym to your home""","animated ""homegym"" scene (engine v7)",P5 motion graphics,split screen,2.0,rendered,original - no licence needed
-B05,C0076,144.90-159.26,15.0-21.4,"""5 days, evening 6-7, live fitness on Zoom""","animated ""days5"" scene (engine v7)",P5 motion graphics,split screen,6.4,rendered,original - no licence needed
-B06,C0076,173.14-176.24,21.5-23.4,"""no equipment, body weight is enough""","animated ""bodyweight"" scene (engine v7)",P5 motion graphics,split screen,2.0,rendered,original - no licence needed
-B07,C0074,246.60-253.40,23.5-28.1,"""I'll be live with you, my team and I correct every move"" (illustration of the format)","animated ""zoomgrid"" scene (engine v7)",P5 motion graphics,split screen,4.6,"rendered - illustration, not real members",original - no licence needed
-B08,C0074,324.30-332.16,30.8-36.1,"""Day 5: come to the centre with family, Real Age vs Body Age""","animated ""bodyage"" scene (engine v7)",P5 motion graphics,split screen,5.2,rendered,original - no licence needed
-B09,C0074,371.00-376.54,36.1-38.7,"""no gym, no travel, beginners OK""","animated ""nosac"" scene (engine v7)",P5 motion graphics,full cutaway,2.6,rendered,original - no licence needed
+ID,Clip,Clip time (s),Final time (s),Line spoken,Visual,Source,Layout,"On-screen (s, final)",Status,Licence
+B01,C0076,35.00-37.30,2.3-4.1,திருச்சில / GYM FEES கட்டிட்டு / ஒரு மாசம் கூட / CORRECT-ஆ போக முடியலைன்னு / FEEL பண்றீங்களா?,"animated ""receipt"" scene (engine v7)",P5 motion graphics,full cutaway,1.8,rendered,original - no licence needed
+B02,C0074,75.02-80.06,4.1-7.4,நீங்க தனியா இல்ல / உங்களுக்காகவே / திருச்சி FIT CLUB / START பண்ணியிருக்கோம்,"animated ""together"" scene (engine v7)",P5 motion graphics,split screen,3.3,rendered,original - no licence needed
+B03,C0076,86.50-94.60,8.9-12.1,GYM-ல பிரச்சனை / FEES கிடையாது / TRAFFIC,"animated ""blockers"" scene (engine v7)",P5 motion graphics,full cutaway,3.2,rendered,original - no licence needed
+B04,C0076,113.12-115.95,12.2-14.2,அதனாலதான் GYM-ஐ / உங்க வீட்டுக்கே / கொண்டு வந்தோம்,"animated ""homegym"" scene (engine v7)",P5 motion graphics,split screen,2.0,rendered,original - no licence needed
+B05,C0076,145.00-148.70,14.3-16.8,இந்த திருச்சி FIT CLUB-ல / 5 DAYS EVENING 6 TO 7,"animated ""days5"" scene (engine v7)",P5 motion graphics,full cutaway,2.5,rendered,original - no licence needed
+B06,C0076,173.12-176.30,20.9-22.9,உங்களுக்கு EQUIPMENT-ஏ வேண்டாம் / BODY WEIGHT-ஏ போதும்,"animated ""bodyweight"" scene (engine v7)",P5 motion graphics,split screen,2.0,rendered,original - no licence needed
+B07,C0074,285.86-289.95,24.8-27.1,உங்க EVERY MOVE-யும் / NOTICE பண்ணி / CORRECTION பண்ணுவோம்,"animated ""zoomgrid"" scene (engine v7)",P5 motion graphics,full cutaway,2.3,"rendered - illustration, not real members",original - no licence needed
+B08,C0074,311.40-315.00,27.2-29.8,உங்கள மாதிரியே / நிறைய திருச்சில இருக்குற / PEOPLE-உம் அங்க இருப்பாங்க,"animated ""together"" scene (engine v7)",P5 motion graphics,full cutaway,2.6,rendered,original - no licence needed
+B09,C0074,338.90-346.10,32.2-36.6,5-வது நாள் நீங்களும் / உங்க FAMILY-யோட / FITNESS CENTRE-க்கு வாங்க,"animated ""bodyage"" scene (engine v7)",P5 motion graphics,full cutaway,4.5,rendered,original - no licence needed
+B10,C0074,371.00-376.60,36.7-39.3,GYM வேண்டாம் / TRAVEL வேண்டாம் / BEGINNER-ஆ இருந்தாலும் / பரவாயில்ல,"animated ""nosac"" scene (engine v7)",P5 motion graphics,full cutaway,2.7,rendered,original - no licence needed
+B11,C0074,401.00-402.28,39.4-40.3,5 DAYS FITNESS SESSION / JUST ₹99 மட்டும்தான்,"animated ""card"" scene (engine v7)",P5 motion graphics,full cutaway,0.9,rendered,original - no licence needed
+B12,C0074,417.94-419.85,43.5-44.3,கீழ இருக்குற LINK-ஐ / CLICK பண்ணி / இப்பவே SLOT-ஐ BOOK பண்ணுங்க,"animated ""card"" scene (engine v7)",P5 motion graphics,full cutaway,0.8,rendered,original - no licence needed
+B13,C0074,455.00-456.50,48.9-49.9,FITNESS ZOOM LINK / WHATSAPP GROUP-ல / SEND பண்ணிடுவோம்,"animated ""wagroup"" scene (engine v7)",P5 motion graphics,full cutaway,1.0,rendered,original - no licence needed
+B14,C0074,489.92-491.35,51.3-52.4,2027 நம்ம எல்லாருமே / FIT-ஆ START பண்ணுவோம்!,"animated ""card"" scene (engine v7)",P5 motion graphics,full cutaway,1.1,rendered,original - no licence needed

@@ -461,6 +461,20 @@ S.fitend=(it)=>{const el=mk(`<div class="stage full" style="display:flex;flex-di
  return {el,upd(dt){['.e1','.e2','.e3','.e4','.e5','.e6','.e7'].forEach((k,i)=>popIn(q(el,k),dt-.1-i*.16));const b=q(el,'.e5');const pl=(dt*1.3)%1;
   b.style.transform=`scale(${pop(dt-1.06)*(1+.04*Math.sin(dt*7))})`;b.style.boxShadow=`0 0 0 ${pl*40}px rgba(255,194,26,${.6*(1-pl)}),0 20px 50px rgba(120,80,0,.3)`}}};
 
+/* Full-screen kinetic card (also used to cover a speaker's glance at notes): it.lines = [[html, size, color?], ...], it.emoji */
+S.card=(it)=>{let c='';(it.lines||[]).forEach((l,i)=>c+=`<div class="cl${i} ttl" style="position:relative;font-size:${l[1]||96}px;color:${l[2]||'#0b1f17'};margin:14px 0;line-height:1.08">${l[0]}</div>`);
+ const el=mk(stage(it,`<div style="position:absolute;left:40px;right:40px;top:${it.top||330}px;display:flex;flex-direction:column;align-items:center;text-align:center">
+  ${it.emoji?`<div class="em" style="font-size:${it.esz||200}px;line-height:1.1">${it.emoji}</div>`:''}${c}
+  ${it.btn?`<div class="bt" style="margin-top:40px;padding:30px 70px;border-radius:999px;background:#FFC21A;color:#1a1200;font-weight:900;font-size:72px">${it.btn}</div>`:''}</div>`));
+ return {el,upd(dt){popIn(q(el,'.em'),dt,.4);(it.lines||[]).forEach((l,i)=>{const x=q(el,'.cl'+i);const t=dt-OFF(it,i,.12+i*.3);x.style.opacity=clamp(t/.06);x.style.transform=`translateY(${(1-ease(t/.3))*80}px) scale(${.9+.1*ease(t/.3)})`});
+  const b=q(el,'.bt');if(b){const t=dt-OFF(it,9,.6);const pl=(dt*1.3)%1;b.style.transform=`scale(${pop(t)*(1+.04*Math.sin(dt*7))})`;b.style.boxShadow=`0 0 0 ${pl*36}px rgba(255,194,26,${.55*(1-pl)}),0 20px 50px rgba(120,80,0,.3)`}}}};
+/* WhatsApp group: Zoom link arrives */
+S.wagroup=(it)=>{const body=BUB('in','📹 <b>Fitness Zoom link</b><br><span style="color:#53bdeb">zoom.us/j/••••••</span>')+BUB('in','🕕 Today 6–7 PM · camera on 💪');
+ const el=mk(stage(it,`<div class="ttl stroke t1" style="top:${SP(it)?40:250}px;font-size:${SP(it)?78:92}px">ZOOM LINK → <span class="g">WHATSAPP</span></div>
+  <div class="ph" style="position:absolute;left:190px;top:${SP(it)?190:480}px">${PHONE(700,430,['🏃','Trichy Fit Club'],body)}</div>`));
+ return {el,upd(dt){popIn(q(el,'.t1'),dt);slideUp(q(el,'.ph'),dt-.05,600);
+  qa(el,'.msg').forEach((m,i)=>{const t=dt-OFF(it,i,.45+i*.6);m.style.opacity=clamp(t/.06);m.style.transform=`scale(${t<0?0:pop(t,.3)})`;m.style.transformOrigin='left bottom'})}}};
+
 function drawCap(t){let c=null;for(const x of TL.captions){if(t>=x.t0&&t<x.t1){c=x;break}}
  if(!c||c.pos=='none'){capEl.style.display='none';curCap=null;return}
  capEl.style.display='flex';capEl.className='stroke'+(c.pos?' '+c.pos:'');

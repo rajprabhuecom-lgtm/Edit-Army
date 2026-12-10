@@ -1,7 +1,14 @@
-ID,Clip,Clip time (s),Final time (s),Keyword spoken (meaning),Visual,Source,Layout,"On-screen (s, final)",Status,Licence
-B01,C0074,70.10-73.60,0.7-3.4,"""every January gym join, stop in February""","animated ""calendar"" scene (engine v7)",P5 motion graphics,split screen,2.7,rendered,original - no licence needed
-B02,C0074,75.02-80.00,3.4-6.7,"""நீங்க தனியா இல்ல - Trichy Fit Club""","animated ""together"" scene (engine v7)",P5 motion graphics,split screen,3.2,rendered,original - no licence needed
-B05,C0074,222.10-228.28,14.6-18.2,"""5 days, evening 6-7, live on Zoom""","animated ""days5"" scene (engine v7)",P5 motion graphics,split screen,3.6,rendered,original - no licence needed
-B07,C0074,246.60-253.40,20.4-25.0,"""I'll be live with you, my team and I correct every move"" (illustration of the format)","animated ""zoomgrid"" scene (engine v7)",P5 motion graphics,split screen,4.6,"rendered - illustration, not real members",original - no licence needed
-B08,C0074,324.30-332.16,27.8-33.0,"""Day 5: come to the centre with family, Real Age vs Body Age""","animated ""bodyage"" scene (engine v7)",P5 motion graphics,split screen,5.2,rendered,original - no licence needed
-B09,C0074,371.00-376.54,33.0-35.6,"""no gym, no travel, beginners OK""","animated ""nosac"" scene (engine v7)",P5 motion graphics,full cutaway,2.6,rendered,original - no licence needed
+ID,Clip,Clip time (s),Final time (s),Line spoken,Visual,Source,Layout,"On-screen (s, final)",Status,Licence
+B01,C0074,68.62-69.62,0.0-0.3,திருச்சில / ஒவ்வொரு JANUARY-யும் / GYM JOIN பண்ணி / FEBRUARY-ல நிறுத்துறோம்னு / FEEL பண்றீங்களா?,"animated ""card"" scene (engine v7)",P5 motion graphics,full cutaway,0.3,rendered,original - no licence needed
+B02,C0074,71.40-73.60,1.7-3.4,திருச்சில / ஒவ்வொரு JANUARY-யும் / GYM JOIN பண்ணி / FEBRUARY-ல நிறுத்துறோம்னு / FEEL பண்றீங்களா?,"animated ""calendar"" scene (engine v7)",P5 motion graphics,full cutaway,1.7,rendered,original - no licence needed
+B03,C0074,75.02-80.06,3.4-6.7,நீங்க தனியா இல்ல / உங்களுக்காகவே / திருச்சி FIT CLUB / START பண்ணியிருக்கோம்,"animated ""together"" scene (engine v7)",P5 motion graphics,split screen,3.3,rendered,original - no licence needed
+B04,C0074,123.40-127.30,6.7-9.3,நீங்க FAIL ஆனதுக்கு காரணம் / CONSISTENCY இல்லாததால இல்ல,"animated ""card"" scene (engine v7)",P5 motion graphics,full cutaway,2.6,rendered,original - no licence needed
+B05,C0074,196.38-202.02,15.3-18.8,5 DAYS EVENING 6 TO 7 / ZOOM-ல LIVE SESSION / CONDUCT பண்றோம்,"animated ""days5"" scene (engine v7)",P5 motion graphics,full cutaway,3.5,rendered,original - no licence needed
+B06,C0074,285.86-289.95,22.2-24.5,உங்க EVERY MOVE-யும் / NOTICE பண்ணி / CORRECTION பண்ணுவோம்,"animated ""zoomgrid"" scene (engine v7)",P5 motion graphics,full cutaway,2.3,"rendered - illustration, not real members",original - no licence needed
+B07,C0074,311.40-315.00,24.6-27.2,உங்கள மாதிரியே / நிறைய திருச்சில இருக்குற / PEOPLE-உம் அங்க இருப்பாங்க,"animated ""together"" scene (engine v7)",P5 motion graphics,full cutaway,2.6,rendered,original - no licence needed
+B08,C0074,338.90-346.10,29.6-34.1,5-வது நாள் நீங்களும் / உங்க FAMILY-யோட / FITNESS CENTRE-க்கு வாங்க,"animated ""bodyage"" scene (engine v7)",P5 motion graphics,full cutaway,4.5,rendered,original - no licence needed
+B09,C0074,371.00-376.60,34.1-36.8,GYM வேண்டாம் / TRAVEL வேண்டாம் / BEGINNER-ஆ இருந்தாலும் / பரவாயில்ல,"animated ""nosac"" scene (engine v7)",P5 motion graphics,full cutaway,2.7,rendered,original - no licence needed
+B10,C0074,401.00-402.28,36.9-37.8,5 DAYS FITNESS SESSION / JUST ₹99 மட்டும்தான்,"animated ""card"" scene (engine v7)",P5 motion graphics,full cutaway,0.9,rendered,original - no licence needed
+B11,C0074,417.94-419.85,40.9-41.8,கீழ இருக்குற LINK-ஐ / CLICK பண்ணி / இப்பவே SLOT-ஐ BOOK பண்ணுங்க,"animated ""card"" scene (engine v7)",P5 motion graphics,full cutaway,0.8,rendered,original - no licence needed
+B12,C0074,455.00-456.50,46.4-47.3,FITNESS ZOOM LINK / WHATSAPP GROUP-ல / SEND பண்ணிடுவோம்,"animated ""wagroup"" scene (engine v7)",P5 motion graphics,full cutaway,1.0,rendered,original - no licence needed
+B13,C0074,489.92-491.35,48.8-49.9,2027 நம்ம எல்லாருமே / FIT-ஆ START பண்ணுவோம்!,"animated ""card"" scene (engine v7)",P5 motion graphics,full cutaway,1.1,rendered,original - no licence needed
