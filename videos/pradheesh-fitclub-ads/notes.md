@@ -62,7 +62,7 @@ Trade-off: the ₹99, link and WhatsApp lines open on a full-screen card (he gla
 - False starts removed: the doubled "ஆனா" before "next batch-க்கு ₹399", "இந்த இந்த" before "2027", "நீங்க உங்க" before "வீட்டுல இருந்தே".
 - Speed 1.3×, no face-only zooms (only a 1.05 whole-frame alternate on jump cuts), CTA-only end card after the last line.
 - Price lines (₹99 / ₹399) and the CTA show the face with on-face graphics (ticket, button, bonus chips) wherever he looks at the camera; the short glance moments are covered by text cards that repeat the spoken offer (no unrelated B-roll).
-- Length (v2): about 53 s (Ad 1, Ad 2) and 56 s (Ad 3) at 1.3×. The script planned 35 s; the recorded delivery is longer. Cutting to 35 s would mean dropping whole beats (e.g. coach-with-you or Day 5).
+- Length (v2): 53.4 s (Ad 1, Ad 2) and 54.9 s (Ad 3) at 1.3×. The script planned 35 s; the recorded delivery is longer. Cutting to 35 s would mean dropping whole beats (e.g. coach-with-you or Day 5).
 - The WhatsApp group screen shows a masked placeholder Zoom link (illustration).
 - `zoomgrid` is an illustration of the Zoom format (emoji tiles), not real members.
 
