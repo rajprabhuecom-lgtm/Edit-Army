@@ -39,7 +39,7 @@ SHARED = [
  dict(take=(c74, 285.86, 289.95), cap=[(285.86, 289.95, [['உங்க', '^EVERY MOVE-யும்'], ['NOTICE', 'பண்ணி'], ['*CORRECTION', 'பண்ணுவோம்']])],
       vis=[('zoomgrid', 'full', 285.86, 289.95, dict())]),
  dict(take=(c74, 311.40, 315.00), cap=[(311.40, 315.00, [['உங்கள', 'மாதிரியே'], ['நிறைய', 'திருச்சில', 'இருக்குற'], ['*PEOPLE-உம்', 'அங்க', 'இருப்பாங்க']])],
-      vis=[('together', 'full', 311.40, 315.00, dict(cues=[311.60, 313.70], title='உங்கள மாதிரியே <span class="g">TRICHY FAMILIES</span>', tsz=66))]),
+      vis=[('together', 'full', 311.40, 315.00, dict(cues=[311.60, 313.70], title='உங்கள மாதிரியே<br><span class="g">TRICHY FAMILIES</span>', tsz=84))]),
  dict(take=(c74, 335.80, 340.50), cap=[(335.80, 340.50, [['^5-வது', 'நாள்', 'நீங்களும்'], ['உங்க', '*FAMILY-யோட'], ['FITNESS CENTRE-க்கு', 'வாங்க']])],
       vis=[('bodyage', 'full', 338.90, 346.10, dict(cues=[342.40, 339.20]))],
       gfx=[('badge', 335.80, 338.90, {'html': '📍 5-வது நாள் · FITNESS CENTRE', 'y': 240, 'bg': 'var(--em)', 'fg': '#04110c', 'size': 52})]),

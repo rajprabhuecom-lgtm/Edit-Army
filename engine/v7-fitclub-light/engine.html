@@ -410,7 +410,7 @@ S.zoomgrid=(it)=>{const A=['👨‍👩‍👧','👩','👨','👵','COACH','�
 /* Day 5: Real Age vs Body Age (no numbers invented: question marks) + family consultation */
 S.bodyage=(it)=>{const s=SP(it);const G=(lab,col)=>`<div class="gg lc" style="width:400px;height:420px;position:relative;display:inline-flex;flex-direction:column;align-items:center;justify-content:center;margin:0 18px;border-color:${col}">
   <div style="font-size:46px;font-weight:900;color:${col}">${lab}</div><div class="qm" style="font-size:210px;font-weight:900;line-height:1.05;color:#0b1f17">?</div></div>`;
- const el=mk(stage(it,`<div class="ttl stroke t1" style="top:${s?36:300}px;font-size:${s?64:72}px;white-space:nowrap"><span class="y">DAY 5</span> · 🏥 FITNESS CENTRE</div>
+ const el=mk(stage(it,`<div class="ttl stroke t1" style="top:${s?36:300}px;font-size:${s?64:84}px;white-space:nowrap"><span class="y">DAY 5</span> · 🏥${s?' ':'<br>'}FITNESS CENTRE</div>
   <div class="gs" style="position:absolute;left:0;right:0;top:${s?170:500}px;text-align:center">${G('REAL AGE','#00A57C')}${G('BODY AGE','#E5302A')}</div>
   <div class="vs" style="position:absolute;left:470px;top:${s?320:650}px;width:140px;height:140px;border-radius:50%;background:#0b1f17;color:#FFD60A;font-size:60px;font-weight:900;display:flex;align-items:center;justify-content:center">VS</div>
   <div class="fc" style="position:absolute;left:0;right:0;top:${s?640:980}px;text-align:center"><span class="lchip" style="background:var(--em);font-size:46px">👨‍👩‍👧 + FAMILY CONSULTATION</span></div>`));
