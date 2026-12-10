@@ -1,0 +1,311 @@
+{
+ "1": {
+  "n": 1,
+  "title": "Welcome: tonight you connect WhatsApp to automation",
+  "description": "What tonight's hands-on session covers, what to keep ready, and why we are here.",
+  "file": "L01_welcome-tonight-you-connect-whatsapp-to-automati.mp4",
+  "thumbnail": "L01_thumb.jpg",
+  "duration_s": 212.3,
+  "source_in": 2.7,
+  "source_out": 206,
+  "removed_s": 0.8,
+  "callouts": [
+   "Tonight: WhatsApp automation, a hands-on implementation session",
+   "Keep ready: your Facebook page, Instagram page and WhatsApp business number",
+   "Why we are here: profit"
+  ]
+ },
+ "2": {
+  "n": 2,
+  "title": "Business affirmation: align your mind before you build",
+  "description": "A short guided affirmation to relax and align mind and body before the build.",
+  "file": "L02_business-affirmation-align-your-mind-before-you-.mp4",
+  "thumbnail": "L02_thumb.jpg",
+  "duration_s": 274.7,
+  "source_in": 220,
+  "source_out": 540,
+  "removed_s": 55.0,
+  "callouts": [
+   "Sit back, relax and breathe slowly",
+   "You deserve the money your business earns"
+  ]
+ },
+ "3": {
+  "n": 3,
+  "title": "The big picture: profile \u2192 page \u2192 Instagram \u2192 WhatsApp",
+  "description": "How a personal Facebook profile, a business page, Instagram and a WhatsApp business number fit together.",
+  "file": "L03_the-big-picture-profile-page-instagram-whatsapp.mp4",
+  "thumbnail": "L03_thumb.jpg",
+  "duration_s": 251.4,
+  "source_in": 540,
+  "source_out": 787,
+  "removed_s": 5.3,
+  "callouts": [
+   "Start with your personal Facebook profile",
+   "From the profile, create a Facebook business page",
+   "Create an Instagram account and link it to the page",
+   "Link your WhatsApp business number to the page and Instagram",
+   "Everything starts from one Facebook profile"
+  ]
+ },
+ "4": {
+  "n": 4,
+  "title": "Business portfolio, Ads Manager and WhatsApp Account Manager",
+  "description": "What the business portfolio, Ads Manager and WhatsApp Account Manager are, and what to set up in each.",
+  "file": "L04_business-portfolio-ads-manager-and-whatsapp-acco.mp4",
+  "thumbnail": "L04_thumb.jpg",
+  "duration_s": 216.8,
+  "source_in": 787,
+  "source_out": 1005,
+  "removed_s": 10.9,
+  "callouts": [
+   "Business portfolio = your Meta Business Suite account",
+   "Ads Manager: where your business runs its ads",
+   "WhatsApp Account Manager holds your business number",
+   "Automation example: every enquiry gets a warm welcome message",
+   "Add a debit or credit card in WhatsApp Account Manager",
+   "Two message types: marketing and utility"
+  ]
+ },
+ "5": {
+  "n": 5,
+  "title": "Why connect WhatsApp to VimanaOS and Claude",
+  "description": "The full chain in one view, and why the last link is VimanaOS, which is already connected to Claude.",
+  "file": "L05_why-connect-whatsapp-to-vimanaos-and-claude.mp4",
+  "thumbnail": "L05_thumb.jpg",
+  "duration_s": 174.3,
+  "source_in": 1005,
+  "source_out": 1172,
+  "removed_s": 2.4,
+  "callouts": [
+   "Profile \u2192 page + Instagram \u2192 WhatsApp number",
+   "Connect WhatsApp Account Manager to VimanaOS",
+   "VimanaOS is already connected to Claude",
+   "Then automate your replies and follow-ups"
+  ]
+ },
+ "6": {
+  "n": 6,
+  "title": "Live: create your Facebook business page",
+  "description": "A member creates a Facebook business page live: name, category and the common errors.",
+  "file": "L06_live-create-your-facebook-business-page.mp4",
+  "thumbnail": "L06_thumb.jpg",
+  "duration_s": 565.4,
+  "source_in": 1276,
+  "source_out": 2290,
+  "removed_s": 458.3,
+  "callouts": [
+   "Live order: Facebook page \u2192 WhatsApp account \u2192 VimanaOS",
+   "Practising? Any business or brand name is fine",
+   "Facebook \u2192 open the menu at the top right",
+   "Create a Facebook page for your business",
+   "Type your business name",
+   "Category: search your industry, e.g. Professional services",
+   "Don't write the page name in ALL CAPITALS",
+   "Error: you've tried too many times?"
+  ]
+ },
+ "17": {
+  "n": 17,
+  "title": "Wrap-up: implement tonight",
+  "description": "Closing words: implement tonight and build a profitable business together.",
+  "file": "L17_wrap-up-implement-tonight.mp4",
+  "thumbnail": "L17_thumb.jpg",
+  "duration_s": 162.0,
+  "source_in": 5870,
+  "source_out": 6023,
+  "removed_s": 0.7,
+  "callouts": [
+   "Implement tonight: connect your WhatsApp",
+   "Let's build a big profitable venture together"
+  ]
+ },
+ "7": {
+  "n": 7,
+  "title": "Link Instagram and WhatsApp to your Facebook page",
+  "description": "Open your page settings and link your Instagram account and WhatsApp business number.",
+  "file": "L07_link-instagram-and-whatsapp-to-your-facebook-pag.mp4",
+  "thumbnail": "L07_thumb.jpg",
+  "duration_s": 182.7,
+  "source_in": 2294,
+  "source_out": 2486,
+  "removed_s": 19.0,
+  "callouts": [
+   "Your Facebook page \u2192 Settings (left side)",
+   "Scroll down to Linked accounts",
+   "Connect Instagram and your WhatsApp business number",
+   "Add your WhatsApp link to the page description"
+  ]
+ },
+ "8": {
+  "n": 8,
+  "title": "Business settings: add your WhatsApp account",
+  "description": "Go from Ads Manager to Business settings and link your WhatsApp Business account to your portfolio.",
+  "file": "L08_business-settings-add-your-whatsapp-account.mp4",
+  "thumbnail": "L08_thumb.jpg",
+  "duration_s": 317.9,
+  "source_in": 2486,
+  "source_out": 2882,
+  "removed_s": 87.8,
+  "callouts": [
+   "Menu \u2192 Ads Manager",
+   "Ads Manager \u2192 All tools (3 lines, left side)",
+   "All tools \u2192 Business settings (gear icon)",
+   "Asked for a code? Confirm with your OTP / two-factor",
+   "Accounts \u2192 WhatsApp accounts",
+   "Add \u2192 Link a WhatsApp Business account",
+   "Enter your WhatsApp business number",
+   "WhatsApp Business account linked to your portfolio"
+  ]
+ },
+ "9": {
+  "n": 9,
+  "title": "Connect WhatsApp to VimanaOS: one-click setup with Meta",
+  "description": "In VimanaOS, open WhatsApp Official, pick coexistence and bring-your-own billing, and connect with Meta.",
+  "file": "L09_connect-whatsapp-to-vimanaos-one-click-setup-wit.mp4",
+  "thumbnail": "L09_thumb.jpg",
+  "duration_s": 295.7,
+  "source_in": 2882,
+  "source_out": 3372,
+  "removed_s": 204.1,
+  "callouts": [
+   "Log in to VimanaOS \u2192 Lead Automation",
+   "Open WhatsApp Official (WABA)",
+   "Click Manage connections",
+   "Choose: Connect your existing WhatsApp Business app",
+   "Coexistence: keep using the WhatsApp Business app on your phone",
+   "Bring your own billing \u2192 Connect with Meta",
+   "Pop-up blocked? Allow pop-ups for the site",
+   "Log in with your Facebook profile \u2192 Continue",
+   "Enter your WhatsApp number \u2192 verify by text message"
+  ]
+ },
+ "10": {
+  "n": 10,
+  "title": "Fix: 'This number is connected to Meta Business Agent'",
+  "description": "Why this error appears and how to clear it by disconnecting the AI agent in the WhatsApp Business app.",
+  "file": "L10_fix-this-number-is-connected-to-meta-business-ag.mp4",
+  "thumbnail": "L10_thumb.jpg",
+  "duration_s": 331.7,
+  "source_in": 3372,
+  "source_out": 3760,
+  "removed_s": 66.0,
+  "callouts": [
+   "Error: this number is connected to Meta Business Agent",
+   "Fix: turn off the AI agent in your WhatsApp Business app",
+   "WhatsApp Business app \u2192 Settings \u2192 Business tools",
+   "Response settings / AI assistant \u2192 Disconnect AI",
+   "Still showing? Wait a few minutes, then click Next again",
+   "Stop using Meta Business Agent \u2192 Disconnect"
+  ]
+ },
+ "11": {
+  "n": 11,
+  "title": "Finish setup: country, website, linked device and payment",
+  "description": "Complete the business profile, add VimanaOS as a linked device, and add a payment method in Meta.",
+  "file": "L11_finish-setup-country-website-linked-device-and-p.mp4",
+  "thumbnail": "L11_thumb.jpg",
+  "duration_s": 214.2,
+  "source_in": 3760,
+  "source_out": 4045,
+  "removed_s": 80.5,
+  "callouts": [
+   "Select your country",
+   "Add your website (the one you built in Session 1)",
+   "Scan the code to add VimanaOS as a linked device",
+   "Add your debit card, or skip and finish setup",
+   "Meta Business Suite \u2192 Payment settings \u2192 Add payment method"
+  ]
+ },
+ "12": {
+  "n": 12,
+  "title": "Troubleshooting: blocked pop-ups and a number in another portfolio",
+  "description": "How to allow the Meta pop-up, and what to do when your number already sits in a portfolio you don't manage.",
+  "file": "L12_troubleshooting-blocked-pop-ups-and-a-number-in-.mp4",
+  "thumbnail": "L12_thumb.jpg",
+  "duration_s": 364.5,
+  "source_in": 4045,
+  "source_out": 4615,
+  "removed_s": 215.2,
+  "callouts": [
+   "Pop-up blocked? Click the icon at the right of the address bar",
+   "Choose Always allow, then Connect with Meta again",
+   "Error: number already in a business portfolio you don't manage",
+   "Fix: create your own Facebook page and link this number to it",
+   "Use a WhatsApp Business number, not a normal WhatsApp number"
+  ]
+ },
+ "13": {
+  "n": 13,
+  "title": "Check your connection: WABA profile active",
+  "description": "A connected member shows what a working WhatsApp Official connection looks like in VimanaOS.",
+  "file": "L13_check-your-connection-waba-profile-active.mp4",
+  "thumbnail": "L13_thumb.jpg",
+  "duration_s": 214.7,
+  "source_in": 4615,
+  "source_out": 4874,
+  "removed_s": 54.1,
+  "callouts": [
+   "Lead Automation \u2192 WhatsApp Official (WABA)",
+   "Connected: WABA profile active",
+   "Add a payment method \u2192 Continue to further setup"
+  ]
+ },
+ "14": {
+  "n": 14,
+  "title": "What you can automate once WhatsApp is connected",
+  "description": "Welcome messages, appointment booking, reminders, payment follow-ups, birthday wishes and Claude-run chats.",
+  "file": "L14_what-you-can-automate-once-whatsapp-is-connected.mp4",
+  "thumbnail": "L14_thumb.jpg",
+  "duration_s": 138.7,
+  "source_in": 4874,
+  "source_out": 5004,
+  "removed_s": 1.0,
+  "callouts": [
+   "Every enquiry gets an automatic welcome message",
+   "Share your appointment booking link",
+   "Reminder messages from your calendar",
+   "Payment follow-ups",
+   "Birthday wishes: a personal connection",
+   "Write a prompt and Claude handles the conversation"
+  ]
+ },
+ "15": {
+  "n": 15,
+  "title": "Live: connect with the QR code and send a test message",
+  "description": "Another member runs the whole connection, scans the QR code and tests the reply in live chat.",
+  "file": "L15_live-connect-with-the-qr-code-and-send-a-test-me.mp4",
+  "thumbnail": "L15_thumb.jpg",
+  "duration_s": 221.7,
+  "source_in": 5004,
+  "source_out": 5398,
+  "removed_s": 182.1,
+  "callouts": [
+   "Fill in business info if Meta asks",
+   "Manage connections \u2192 Connect your existing WhatsApp Business app",
+   "Confirm your WhatsApp Business account name and time zone",
+   "Scan the QR code with your WhatsApp Business app",
+   "You have successfully signed up",
+   "Send a test message and see the reply in live chat"
+  ]
+ },
+ "16": {
+  "n": 16,
+  "title": "Connect Claude to VimanaOS and run your first prompt",
+  "description": "Connect Claude to your VimanaOS account and ask it for the WhatsApp automations your business can run.",
+  "file": "L16_connect-claude-to-vimanaos-and-run-your-first-pr.mp4",
+  "thumbnail": "L16_thumb.jpg",
+  "duration_s": 398.9,
+  "source_in": 5398,
+  "source_out": 5870,
+  "removed_s": 82.9,
+  "callouts": [
+   "Next: connect Claude to VimanaOS",
+   "Claude \u2192 Plugins \u2192 search your VimanaOS connector",
+   "VimanaOS \u2192 App Store \u2192 Connections: copy the login link",
+   "Prompt: Use the VimanaOS connector and list the WhatsApp automations I can do for my business",
+   "Add: Do deep research, then give me a complete list",
+   "Next session: turn this into a skill"
+  ]
+ }
+}
