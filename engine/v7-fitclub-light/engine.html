@@ -382,7 +382,7 @@ S.blockers=(it)=>{const B=it.items||[['🚗','TRAFFIC'],['⏰','நேரம்'
 /* "நீங்க தனியா இல்ல": one person -> a whole group joins */
 S.together=(it)=>{const P=['👨','👩','👨‍👩‍👧','👴','👩‍🦱','🧔','👵','👨‍👩‍👦','🧑'];let c='';
  P.forEach((p,i)=>{const a=i/P.length*Math.PI*2-Math.PI/2;c+=`<div class="pp" data-x="${Math.cos(a)*330}" data-y="${Math.sin(a)*250}" style="position:absolute;left:470px;top:${SP(it)?390:700}px;font-size:110px">${p}</div>`});
- const el=mk(stage(it,`<div class="ttl stroke t1" style="top:${SP(it)?40:240}px;font-size:${SP(it)?84:100}px">${it.title||'நீங்க <span class="g">தனியா இல்ல</span>'}</div>
+ const el=mk(stage(it,`<div class="ttl stroke t1" style="top:${SP(it)?40:240}px;font-size:${it.tsz||(SP(it)?84:100)}px;white-space:nowrap">${it.title||'நீங்க <span class="g">தனியா இல்ல</span>'}</div>
   <div class="me" style="position:absolute;left:455px;top:${SP(it)?380:690}px;font-size:150px">🙋</div>${c}
   <div class="cl" style="position:absolute;left:0;right:0;top:${SP(it)?720:1060}px;text-align:center"><span class="lchip" style="background:var(--em);font-size:52px">🏃 TRICHY FIT CLUB</span></div>`));
  return {el,upd(dt){popIn(q(el,'.t1'),dt);popIn(q(el,'.me'),dt-.1);qa(el,'.pp').forEach((x,i)=>{const t=dt-OFF(it,0,.6)-i*.07;const p=ease(t/.4);x.style.opacity=clamp(t/.05);

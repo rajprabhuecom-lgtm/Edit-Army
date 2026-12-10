@@ -100,12 +100,12 @@ B_AD = {
   ('B02', c74, 75.02, 80.00, 'together', 'split', dict(cues=[75.90, 77.84], title=TOG), '"நீங்க தனியா இல்ல - Trichy Fit Club"'),
  ],
  'ad2': [
-  ('B02', c75, 24.98, 29.12, 'together', 'split', dict(cues=[25.70, 27.32], title='கவலையே <span class="g">படாதீங்க</span>'), '"don\'t worry - Trichy Fit Club is for you"'),
+  ('B02', c75, 24.98, 29.12, 'together', 'split', dict(cues=[25.70, 27.32], title='கவலையே <span class="g">படாதீங்க</span>', tsz=84), '"don\'t worry - Trichy Fit Club is for you"'),
   ('B03', c75, 63.60, 66.90, 'alarm', 'split', dict(cues=[64.40, 65.20, 65.84]), '"alarm rings, nobody to wake you"'),
  ],
  'ad3': [
   ('B01', c76, 33.16, 37.22, 'receipt', 'split', dict(cues=[34.48]), '"paid gym fees, couldn\'t go even a month"'),
-  ('B02', c76, 38.92, 43.00, 'together', 'split', dict(cues=[39.70, 41.22], title='ஒன்னுமே <span class="g">பிரச்சனை இல்ல</span>'), '"no problem - Trichy Fit Club is for you"'),
+  ('B02', c76, 38.92, 43.00, 'together', 'split', dict(cues=[39.70, 41.22], title='ஒன்னுமே <span class="g">பிரச்சனை இல்ல</span>', tsz=70), '"no problem - Trichy Fit Club is for you"'),
   ('B03', c76, 53.48, 61.70, 'blockers', 'split', dict(cues=[56.40, 57.42, 57.96]), '"problem isn\'t fees: traffic, time, not knowing what to do"'),
   ('B04', c76, 113.12, 115.90, 'homegym', 'split', dict(cues=[113.94, 114.80]), '"so we brought the gym to your home"'),
  ],
