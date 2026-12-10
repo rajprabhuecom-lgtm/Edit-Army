@@ -69,3 +69,6 @@ No Google Flow needed. Each slot now uses a free Mixkit clip (Mixkit free licenc
 stairs climb → mixkit 28823 · morning, not tired → 31407 · favourite dress, confident → 52278 · energetic → 40881 ·
 scale → 24849 · crash-diet tiredness → 44429 · healthy food → 43912. Real client footage and before/after photos unchanged.
 Output: `final/balaji_bhavani_meta_ad_v4.mp4` (45.8 s, 1080x1920, −14 LUFS).
+
+## v5 (10 Dec) — real coach footage on the coach line
+Only change from v4: the "இவங்க தான் Coach Prabha" line (VO 27.20–30.09) now shows the coach talking to members (client clip v_1105, 9–13 s), instead of the signboard. Handheld drift is tracked so the crop stays steady; the TV logo is masked around his face and the wall posters are blurred, so no brand shows. Output: `final/balaji_bhavani_meta_ad_v5.mp4`.

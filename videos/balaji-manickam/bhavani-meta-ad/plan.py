@@ -48,7 +48,7 @@ BASE = [  # v3 (10 Dec): Herbalife-free real footage only + Google Flow slots ('
  (21.30, 22.76, 'blur', 'a_4245b.mp4', 5.0, (1.00, 1.04, 540, 960, 0), '(under before/after cards)'),
  (22.76, 25.30, 'ai', 'm44429.mp4', 1.0, (1, 1, 540, 960, 0), 'STOCK (Mixkit): tired, drained (crash-diet pain)'),
  (25.30, 27.20, 'ai', 'm43912.mp4', 0.0, (1, 1, 540, 960, 0), 'STOCK (Mixkit): healthy fruit bowl'),
- (27.20, 30.09, 'clip', 'a_4245b.mp4', 6.0, (1.45, 1.75, 452, 1060, 0), 'REAL: signboard with Prabha name (coach line)'),
+ (27.20, 30.09, 'ai', 'coach_v1105.mp4', 0.0, (1, 1, 540, 960, 0), 'REAL: coach talking to members (v_1105, cropped, TV logo masked)'),
  (30.09, 33.15, 'blur', 'a_4245b.mp4', 7.0, (1.00, 1.04, 540, 960, 0), '(under before/after cards)'),
  (33.15, 34.60, 'clip', 'b_4244c.mp4', 0.0, (1.00, 1.08, 540, 1000, 0), 'REAL: assessment desk'),
  (34.60, 41.40, 'blur', 'a_4245.mp4', 24.0, (1.00, 1.04, 540, 960, 0), 'blurred assessment room - guarantee line kept clean'),
