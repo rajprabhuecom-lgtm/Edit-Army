@@ -1,0 +1,1298 @@
+{
+ "src": "/tmp/claude-0/s/767102065207/scratchpad/s3/src/session.mp4",
+ "src16k": "/tmp/claude-0/s/767102065207/scratchpad/s3/src/audio16k.wav",
+ "drive_source": "https://drive.google.com/file/d/1I65szGMEVE-zhEo67NARtQc45TEYLkEt/view",
+ "date_label": "Session 3 · WhatsApp Automation Night",
+ "course": "Tamil AI Powerhouse · Session 3 · WhatsApp Automation Setup",
+ "silence": {
+  "db": -38,
+  "min": 1.0,
+  "pad": 0.3
+ },
+ "src_duration": 6023.48,
+ "redact": [],
+ "layout": [
+  [
+   0,
+   1,
+   782,
+   0,
+   1516,
+   1280
+  ],
+  [
+   1,
+   254,
+   22,
+   0,
+   2306,
+   1280
+  ],
+  [
+   254,
+   298,
+   0,
+   0,
+   2328,
+   1268
+  ],
+  [
+   298,
+   379,
+   22,
+   0,
+   2288,
+   1280
+  ],
+  [
+   379,
+   388,
+   22,
+   0,
+   2288,
+   1276
+  ],
+  [
+   388,
+   400,
+   22,
+   0,
+   2288,
+   1280
+  ],
+  [
+   400,
+   417,
+   18,
+   0,
+   2292,
+   1280
+  ],
+  [
+   417,
+   496,
+   22,
+   0,
+   2288,
+   1280
+  ],
+  [
+   496,
+   592,
+   2,
+   0,
+   2326,
+   1280
+  ],
+  [
+   592,
+   602,
+   0,
+   0,
+   2328,
+   1280
+  ],
+  [
+   602,
+   745,
+   0,
+   90,
+   2328,
+   1100
+  ],
+  [
+   745,
+   749,
+   22,
+   0,
+   2306,
+   1280
+  ],
+  [
+   749,
+   767,
+   90,
+   0,
+   2238,
+   1280
+  ],
+  [
+   767,
+   1174,
+   0,
+   90,
+   2328,
+   1100
+  ],
+  [
+   1174,
+   1276,
+   22,
+   0,
+   2284,
+   1280
+  ],
+  [
+   1276,
+   1340,
+   6,
+   310,
+   2316,
+   660
+  ],
+  [
+   1340,
+   1346,
+   0,
+   0,
+   2328,
+   1280
+  ],
+  [
+   1346,
+   1386,
+   0,
+   158,
+   2328,
+   960
+  ],
+  [
+   1386,
+   1640,
+   6,
+   310,
+   2316,
+   660
+  ],
+  [
+   1640,
+   1645,
+   0,
+   0,
+   2328,
+   1280
+  ],
+  [
+   1645,
+   2166,
+   0,
+   114,
+   2328,
+   1048
+  ],
+  [
+   2166,
+   2274,
+   0,
+   182,
+   2328,
+   916
+  ],
+  [
+   2274,
+   2292,
+   6,
+   310,
+   2316,
+   660
+  ],
+  [
+   2292,
+   2326,
+   22,
+   0,
+   2284,
+   1280
+  ],
+  [
+   2326,
+   2339,
+   6,
+   310,
+   2316,
+   660
+  ],
+  [
+   2339,
+   2343,
+   0,
+   0,
+   2328,
+   1280
+  ],
+  [
+   2343,
+   2426,
+   0,
+   158,
+   2328,
+   964
+  ],
+  [
+   2426,
+   2487,
+   0,
+   58,
+   2328,
+   1164
+  ],
+  [
+   2487,
+   2590,
+   0,
+   158,
+   2328,
+   964
+  ],
+  [
+   2590,
+   2668,
+   0,
+   58,
+   2328,
+   1164
+  ],
+  [
+   2668,
+   2737,
+   0,
+   158,
+   2328,
+   964
+  ],
+  [
+   2737,
+   2742,
+   6,
+   310,
+   2316,
+   660
+  ],
+  [
+   2742,
+   2763,
+   22,
+   0,
+   2284,
+   1280
+  ],
+  [
+   2763,
+   2777,
+   6,
+   182,
+   2322,
+   916
+  ],
+  [
+   2777,
+   4047,
+   0,
+   114,
+   2328,
+   1048
+  ],
+  [
+   4047,
+   4073,
+   22,
+   0,
+   2284,
+   1280
+  ],
+  [
+   4073,
+   4106,
+   6,
+   310,
+   2316,
+   660
+  ],
+  [
+   4106,
+   4115,
+   0,
+   0,
+   2328,
+   1280
+  ],
+  [
+   4115,
+   4160,
+   0,
+   162,
+   2328,
+   956
+  ],
+  [
+   4160,
+   4191,
+   6,
+   310,
+   2316,
+   660
+  ],
+  [
+   4191,
+   4196,
+   0,
+   0,
+   2328,
+   1280
+  ],
+  [
+   4196,
+   4616,
+   0,
+   158,
+   2328,
+   960
+  ],
+  [
+   4616,
+   4621,
+   22,
+   0,
+   2284,
+   1280
+  ],
+  [
+   4621,
+   4645,
+   6,
+   310,
+   2316,
+   660
+  ],
+  [
+   4645,
+   4650,
+   0,
+   0,
+   2328,
+   1280
+  ],
+  [
+   4650,
+   4738,
+   0,
+   158,
+   2328,
+   960
+  ],
+  [
+   4738,
+   4750,
+   22,
+   0,
+   2284,
+   1280
+  ],
+  [
+   4750,
+   4768,
+   6,
+   274,
+   2322,
+   732
+  ],
+  [
+   4768,
+   4871,
+   0,
+   110,
+   2328,
+   1060
+  ],
+  [
+   4871,
+   5013,
+   6,
+   274,
+   2322,
+   732
+  ],
+  [
+   5013,
+   5813,
+   0,
+   106,
+   2328,
+   1064
+  ],
+  [
+   5813,
+   5827,
+   6,
+   274,
+   2322,
+   732
+  ],
+  [
+   5827,
+   5868,
+   0,
+   110,
+   2328,
+   1060
+  ],
+  [
+   5868,
+   5927,
+   22,
+   0,
+   2284,
+   1280
+  ],
+  [
+   5927,
+   5949,
+   6,
+   310,
+   2316,
+   660
+  ],
+  [
+   5949,
+   6023.48,
+   22,
+   0,
+   2284,
+   1280
+  ]
+ ],
+ "lessons": [
+  {
+   "n": 1,
+   "title": "Welcome: tonight you connect WhatsApp to automation",
+   "sub": "Session 3 opening",
+   "start": 2.7,
+   "end": 206,
+   "cuts": [],
+   "desc": "What tonight's hands-on session covers, what to keep ready, and why we are here.",
+   "callouts": [
+    {
+     "t": 40,
+     "kind": "KEY",
+     "text": "Tonight: WhatsApp automation, a hands-on implementation session",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 57,
+     "kind": "TIP",
+     "text": "Keep ready: your Facebook page, Instagram page and WhatsApp business number",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 110,
+     "kind": "KEY",
+     "text": "Why we are here: profit",
+     "small": "Type in the chat: I am here for the profit",
+     "dur": 5.0
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Business affirmation: align your mind before you build",
+   "sub": "A 5-minute guided practice",
+   "start": 220,
+   "end": 540,
+   "cuts": [],
+   "desc": "A short guided affirmation to relax and align mind and body before the build.",
+   "callouts": [
+    {
+     "t": 236,
+     "kind": "TIP",
+     "text": "Sit back, relax and breathe slowly",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 505,
+     "kind": "KEY",
+     "text": "You deserve the money your business earns",
+     "small": "",
+     "dur": 5.0
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "The big picture: profile → page → Instagram → WhatsApp",
+   "sub": "Whiteboard part 1",
+   "start": 540,
+   "end": 787,
+   "cuts": [],
+   "desc": "How a personal Facebook profile, a business page, Instagram and a WhatsApp business number fit together.",
+   "callouts": [
+    {
+     "t": 614,
+     "kind": "STEP",
+     "text": "Start with your personal Facebook profile",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 645,
+     "kind": "STEP",
+     "text": "From the profile, create a Facebook business page",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 655,
+     "kind": "STEP",
+     "text": "Create an Instagram account and link it to the page",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 694,
+     "kind": "STEP",
+     "text": "Link your WhatsApp business number to the page and Instagram",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 768,
+     "kind": "KEY",
+     "text": "Everything starts from one Facebook profile",
+     "small": "",
+     "dur": 5.0
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Business portfolio, Ads Manager and WhatsApp Account Manager",
+   "sub": "Whiteboard part 2",
+   "start": 787,
+   "end": 1005,
+   "cuts": [],
+   "desc": "What the business portfolio, Ads Manager and WhatsApp Account Manager are, and what to set up in each.",
+   "callouts": [
+    {
+     "t": 812,
+     "kind": "KEY",
+     "text": "Business portfolio = your Meta Business Suite account",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 838,
+     "kind": "KEY",
+     "text": "Ads Manager: where your business runs its ads",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 866,
+     "kind": "KEY",
+     "text": "WhatsApp Account Manager holds your business number",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 912,
+     "kind": "DEMO",
+     "text": "Automation example: every enquiry gets a warm welcome message",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 930,
+     "kind": "STEP",
+     "text": "Add a debit or credit card in WhatsApp Account Manager",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 944,
+     "kind": "KEY",
+     "text": "Two message types: marketing and utility",
+     "small": "",
+     "dur": 4.5
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Why connect WhatsApp to VimanaOS and Claude",
+   "sub": "Whiteboard recap",
+   "start": 1005,
+   "end": 1172,
+   "cuts": [],
+   "desc": "The full chain in one view, and why the last link is VimanaOS, which is already connected to Claude.",
+   "callouts": [
+    {
+     "t": 1015,
+     "kind": "STEP",
+     "text": "Profile → page + Instagram → WhatsApp number",
+     "small": "→ business portfolio → Ads Manager → WhatsApp Account Manager",
+     "dur": 7
+    },
+    {
+     "t": 1058,
+     "kind": "KEY",
+     "text": "Connect WhatsApp Account Manager to VimanaOS",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 1066,
+     "kind": "KEY",
+     "text": "VimanaOS is already connected to Claude",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 1086,
+     "kind": "KEY",
+     "text": "Then automate your replies and follow-ups",
+     "small": "",
+     "dur": 4.5
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Live: create your Facebook business page",
+   "sub": "A member builds it on screen",
+   "start": 1276,
+   "end": 2290,
+   "cuts": [
+    [
+     1330,
+     1600
+    ],
+    [
+     1760,
+     1836
+    ]
+   ],
+   "desc": "A member creates a Facebook business page live: name, category and the common errors.",
+   "callouts": [
+    {
+     "t": 1284,
+     "kind": "STEP",
+     "text": "Live order: Facebook page → WhatsApp account → VimanaOS",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 1613,
+     "kind": "TIP",
+     "text": "Practising? Any business or brand name is fine",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 1668,
+     "kind": "STEP",
+     "text": "Facebook → open the menu at the top right",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 1848,
+     "kind": "STEP",
+     "text": "Create a Facebook page for your business",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 1883,
+     "kind": "STEP",
+     "text": "Type your business name",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 1975,
+     "kind": "STEP",
+     "text": "Category: search your industry, e.g. Professional services",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 2142,
+     "kind": "TIP",
+     "text": "Don't write the page name in ALL CAPITALS",
+     "small": "Facebook rejects it",
+     "dur": 5.0
+    },
+    {
+     "t": 2259,
+     "kind": "QUESTION",
+     "text": "Error: you've tried too many times?",
+     "small": "Wait and try again later",
+     "dur": 6
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Link Instagram and WhatsApp to your Facebook page",
+   "sub": "Page settings → Linked accounts",
+   "start": 2294,
+   "end": 2486,
+   "cuts": [],
+   "desc": "Open your page settings and link your Instagram account and WhatsApp business number.",
+   "callouts": [
+    {
+     "t": 2354,
+     "kind": "STEP",
+     "text": "Your Facebook page → Settings (left side)",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 2377,
+     "kind": "STEP",
+     "text": "Scroll down to Linked accounts",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 2399,
+     "kind": "STEP",
+     "text": "Connect Instagram and your WhatsApp business number",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 2446,
+     "kind": "TIP",
+     "text": "Add your WhatsApp link to the page description",
+     "small": "",
+     "dur": 5.0
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "Business settings: add your WhatsApp account",
+   "sub": "Ads Manager → All tools → Business settings",
+   "start": 2486,
+   "end": 2882,
+   "cuts": [
+    [
+     2800,
+     2862
+    ]
+   ],
+   "desc": "Go from Ads Manager to Business settings and link your WhatsApp Business account to your portfolio.",
+   "callouts": [
+    {
+     "t": 2505,
+     "kind": "STEP",
+     "text": "Menu → Ads Manager",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 2529,
+     "kind": "STEP",
+     "text": "Ads Manager → All tools (3 lines, left side)",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 2547,
+     "kind": "STEP",
+     "text": "All tools → Business settings (gear icon)",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 2578,
+     "kind": "TIP",
+     "text": "Asked for a code? Confirm with your OTP / two-factor",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 2660,
+     "kind": "STEP",
+     "text": "Accounts → WhatsApp accounts",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 2691,
+     "kind": "STEP",
+     "text": "Add → Link a WhatsApp Business account",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 2792,
+     "kind": "STEP",
+     "text": "Enter your WhatsApp business number",
+     "small": "Then type the code sent by SMS",
+     "dur": 5.0
+    },
+    {
+     "t": 2866,
+     "kind": "KEY",
+     "text": "WhatsApp Business account linked to your portfolio",
+     "small": "",
+     "dur": 5.0
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title": "Connect WhatsApp to VimanaOS: one-click setup with Meta",
+   "sub": "Lead Automation → WhatsApp Official",
+   "start": 2882,
+   "end": 3372,
+   "cuts": [
+    [
+     2925,
+     3100
+    ]
+   ],
+   "desc": "In VimanaOS, open WhatsApp Official, pick coexistence and bring-your-own billing, and connect with Meta.",
+   "callouts": [
+    {
+     "t": 3108,
+     "kind": "STEP",
+     "text": "Log in to VimanaOS → Lead Automation",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 3140,
+     "kind": "STEP",
+     "text": "Open WhatsApp Official (WABA)",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 3174,
+     "kind": "STEP",
+     "text": "Click Manage connections",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 3203,
+     "kind": "STEP",
+     "text": "Choose: Connect your existing WhatsApp Business app",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 3215,
+     "kind": "KEY",
+     "text": "Coexistence: keep using the WhatsApp Business app on your phone",
+     "small": "",
+     "dur": 6
+    },
+    {
+     "t": 3255,
+     "kind": "STEP",
+     "text": "Bring your own billing → Connect with Meta",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 3276,
+     "kind": "TIP",
+     "text": "Pop-up blocked? Allow pop-ups for the site",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 3324,
+     "kind": "STEP",
+     "text": "Log in with your Facebook profile → Continue",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 3362,
+     "kind": "STEP",
+     "text": "Enter your WhatsApp number → verify by text message",
+     "small": "",
+     "dur": 5.0
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "title": "Fix: 'This number is connected to Meta Business Agent'",
+   "sub": "Troubleshooting live",
+   "start": 3372,
+   "end": 3760,
+   "cuts": [],
+   "desc": "Why this error appears and how to clear it by disconnecting the AI agent in the WhatsApp Business app.",
+   "callouts": [
+    {
+     "t": 3392,
+     "kind": "QUESTION",
+     "text": "Error: this number is connected to Meta Business Agent",
+     "small": "",
+     "dur": 6
+    },
+    {
+     "t": 3403,
+     "kind": "KEY",
+     "text": "Fix: turn off the AI agent in your WhatsApp Business app",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 3482,
+     "kind": "STEP",
+     "text": "WhatsApp Business app → Settings → Business tools",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 3560,
+     "kind": "STEP",
+     "text": "Response settings / AI assistant → Disconnect AI",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 3605,
+     "kind": "TIP",
+     "text": "Still showing? Wait a few minutes, then click Next again",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 3664,
+     "kind": "STEP",
+     "text": "Stop using Meta Business Agent → Disconnect",
+     "small": "",
+     "dur": 5.0
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "title": "Finish setup: country, website, linked device and payment",
+   "sub": "Last steps of the Meta pop-up",
+   "start": 3760,
+   "end": 4045,
+   "cuts": [],
+   "desc": "Complete the business profile, add VimanaOS as a linked device, and add a payment method in Meta.",
+   "callouts": [
+    {
+     "t": 3776,
+     "kind": "STEP",
+     "text": "Select your country",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 3792,
+     "kind": "STEP",
+     "text": "Add your website (the one you built in Session 1)",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 3826,
+     "kind": "STEP",
+     "text": "Scan the code to add VimanaOS as a linked device",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 3905,
+     "kind": "STEP",
+     "text": "Add your debit card, or skip and finish setup",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 3973,
+     "kind": "STEP",
+     "text": "Meta Business Suite → Payment settings → Add payment method",
+     "small": "",
+     "dur": 5.0
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "title": "Troubleshooting: blocked pop-ups and a number in another portfolio",
+   "sub": "Two common errors",
+   "start": 4045,
+   "end": 4615,
+   "cuts": [
+    [
+     4280,
+     4420
+    ]
+   ],
+   "desc": "How to allow the Meta pop-up, and what to do when your number already sits in a portfolio you don't manage.",
+   "callouts": [
+    {
+     "t": 4121,
+     "kind": "STEP",
+     "text": "Pop-up blocked? Click the icon at the right of the address bar",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 4212,
+     "kind": "STEP",
+     "text": "Choose Always allow, then Connect with Meta again",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 4452,
+     "kind": "QUESTION",
+     "text": "Error: number already in a business portfolio you don't manage",
+     "small": "",
+     "dur": 6
+    },
+    {
+     "t": 4466,
+     "kind": "KEY",
+     "text": "Fix: create your own Facebook page and link this number to it",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 4501,
+     "kind": "TIP",
+     "text": "Use a WhatsApp Business number, not a normal WhatsApp number",
+     "small": "",
+     "dur": 5.0
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "title": "Check your connection: WABA profile active",
+   "sub": "What 'connected' looks like",
+   "start": 4615,
+   "end": 4874,
+   "cuts": [],
+   "desc": "A connected member shows what a working WhatsApp Official connection looks like in VimanaOS.",
+   "callouts": [
+    {
+     "t": 4662,
+     "kind": "STEP",
+     "text": "Lead Automation → WhatsApp Official (WABA)",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 4675,
+     "kind": "KEY",
+     "text": "Connected: WABA profile active",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 4842,
+     "kind": "STEP",
+     "text": "Add a payment method → Continue to further setup",
+     "small": "",
+     "dur": 5.0
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "title": "What you can automate once WhatsApp is connected",
+   "sub": "Ideas for your business",
+   "start": 4874,
+   "end": 5004,
+   "cuts": [],
+   "desc": "Welcome messages, appointment booking, reminders, payment follow-ups, birthday wishes and Claude-run chats.",
+   "callouts": [
+    {
+     "t": 4898,
+     "kind": "DEMO",
+     "text": "Every enquiry gets an automatic welcome message",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 4910,
+     "kind": "DEMO",
+     "text": "Share your appointment booking link",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 4925,
+     "kind": "DEMO",
+     "text": "Reminder messages from your calendar",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 4940,
+     "kind": "DEMO",
+     "text": "Payment follow-ups",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 4960,
+     "kind": "DEMO",
+     "text": "Birthday wishes: a personal connection",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 4977,
+     "kind": "KEY",
+     "text": "Write a prompt and Claude handles the conversation",
+     "small": "",
+     "dur": 5.0
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "title": "Live: connect with the QR code and send a test message",
+   "sub": "A second member completes the setup",
+   "start": 5004,
+   "end": 5398,
+   "cuts": [
+    [
+     5030,
+     5066
+    ]
+   ],
+   "desc": "Another member runs the whole connection, scans the QR code and tests the reply in live chat.",
+   "callouts": [
+    {
+     "t": 5068,
+     "kind": "STEP",
+     "text": "Fill in business info if Meta asks",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 5114,
+     "kind": "STEP",
+     "text": "Manage connections → Connect your existing WhatsApp Business app",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 5160,
+     "kind": "STEP",
+     "text": "Confirm your WhatsApp Business account name and time zone",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 5190,
+     "kind": "STEP",
+     "text": "Scan the QR code with your WhatsApp Business app",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 5300,
+     "kind": "KEY",
+     "text": "You have successfully signed up",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 5335,
+     "kind": "STEP",
+     "text": "Send a test message and see the reply in live chat",
+     "small": "",
+     "dur": 5.0
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "title": "Connect Claude to VimanaOS and run your first prompt",
+   "sub": "Plugins → your VimanaOS connector",
+   "start": 5398,
+   "end": 5870,
+   "cuts": [],
+   "desc": "Connect Claude to your VimanaOS account and ask it for the WhatsApp automations your business can run.",
+   "callouts": [
+    {
+     "t": 5405,
+     "kind": "KEY",
+     "text": "Next: connect Claude to VimanaOS",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 5490,
+     "kind": "STEP",
+     "text": "Claude → Plugins → search your VimanaOS connector",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 5600,
+     "kind": "STEP",
+     "text": "VimanaOS → App Store → Connections: copy the login link",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 5712,
+     "kind": "STEP",
+     "text": "Prompt: Use the VimanaOS connector and list the WhatsApp automations I can do for my business",
+     "small": "",
+     "dur": 7
+    },
+    {
+     "t": 5738,
+     "kind": "STEP",
+     "text": "Add: Do deep research, then give me a complete list",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 5848,
+     "kind": "TIP",
+     "text": "Next session: turn this into a skill",
+     "small": "",
+     "dur": 5.0
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "title": "Wrap-up: implement tonight",
+   "sub": "Session 3 close",
+   "start": 5870,
+   "end": 6023,
+   "cuts": [],
+   "desc": "Closing words: implement tonight and build a profitable business together.",
+   "callouts": [
+    {
+     "t": 5886,
+     "kind": "KEY",
+     "text": "Implement tonight: connect your WhatsApp",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 6011,
+     "kind": "KEY",
+     "text": "Let's build a big profitable venture together",
+     "small": "",
+     "dur": 4.5
+    }
+   ]
+  }
+ ]
+}

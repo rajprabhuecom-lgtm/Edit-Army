@@ -6,6 +6,7 @@ plan.json (see videos/tamil-ai-powerhouse-sessions/session-2-live-qa-2026-12-05/
   src, src16k (mono 16 kHz wav for silence detection), date_label, course,
   layout: [[start, end, x, y, w, h], ...]   source-pixel crop of the real content per span (black margins removed)
   silence: {db, min, pad}                    silences longer than `min` s are cut down to 2*pad
+  redact: [[start, end, x, y, w, h], ...]   optional: blur these source-pixel boxes (phone numbers, emails on screen)
   lessons: [{n, title, sub, start, end, cuts:[[a,b]], callouts:[{t, kind, text, small, dur}]}]
            callout t is SOURCE time; kinds QUESTION ANSWER STEP TIP KEY DEMO
 Output: <workdir>/out/LNN_<slug>.mp4, thumbnails, and course.json / course.csv next to plan.json."""
@@ -76,7 +77,14 @@ def render_gfx(jobs, W, tag):
 def body_filter(P, L, keep, t0, t1):
     """video: per-layout crop+fit -> concat -> select keep ranges -> top bar slot"""
     spans = [s for s in P['layout'] if s[1] > t0 and s[0] < t1]; n = len(spans); parts = []
-    fc = f'[0:v]split={n}' + ''.join(f'[s{i}]' for i in range(n)) + ';' if n > 1 else '[0:v]null[s0];'
+    # privacy redaction: heavy blur over source-pixel boxes [start, end, x, y, w, h] (phone numbers, emails)
+    fc, src = '', '[0:v]'
+    for j, (a, b, x, y, w, h) in enumerate(r for r in P.get('redact', []) if r[1] > t0 and r[0] < t1):
+        rad = max(2, min(20, w // 2 - 1, h // 2 - 1))
+        fc += (f"{src}split[rb{j}][rc{j}];[rc{j}]crop={w}:{h}:{x}:{y},boxblur={rad}:4[rz{j}];"
+               f"[rb{j}][rz{j}]overlay={x}:{y}:enable='between(t,{max(a, t0) - t0:.3f},{min(b, t1) - t0:.3f})'[rd{j}];")
+        src = f'[rd{j}]'
+    fc += f'{src}split={n}' + ''.join(f'[s{i}]' for i in range(n)) + ';' if n > 1 else f'{src}null[s0];'
     for i, (a, b, x, y, w, h) in enumerate(spans):
         a, b = max(a, t0) - t0, min(b, t1) - t0
         fc += (f'[s{i}]trim={a:.3f}:{b:.3f},setpts=PTS-STARTPTS,crop={w}:{h}:{x}:{y},'
