@@ -66,8 +66,12 @@ Built so far in the overlay engine (see the doc **B-ROLL ANIMATION ENGINE**):
 | `homegym` (v7) | "We brought the gym to your home": dumbbell flies into a house |
 | `bodyweight` (v7) | "No equipment, body weight is enough" |
 | `ticket` / `bonus` / `fitend` (v7) | On-face price ticket (₹399 struck → ₹99), bonus chips, light end card |
+| `card` (v7) | Full-screen kinetic text card (lines, optional emoji, optional pulsing button): covers a line where the speaker glances off-camera |
+| `wagroup` (v7) | Phone WhatsApp group receiving the Zoom link + session time (masked placeholder link, illustration) |
 
 **v7 light theme:** for green-screen shoots keyed to a light backdrop (`engine/base/greenkey.py`). Full and split scenes use a white/mint stage with dark text; split scenes auto-scale to 78% so they end above the 640 px line.
+
+**Camera-facing takes:** when the speaker practised with notes, run `engine/base/gaze.py` on each clip and pick only takes where he looks into the lens; cover unavoidable glances with full-screen scenes. The Fit Club `plan.py` shows the gaze audit to run before rendering. For a richer keyed backdrop use `engine/base/studio_bg.py` (light studio set) rather than plain white.
  
 On-face graphics: `text` slam, `badge`, `price` (strike-through anchor + count-up), `stamp` (guarantee), `cta` (pulsing button, arrow and guarantee badge), `endcard`.
  

@@ -39,7 +39,21 @@ Raw files are too big for git (`source/` is not committed).
 ## Green screen → light background
 
 `engine/base/greenkey.py` (RGB green-dominance keyer + despill) and `engine/base/key_src.sh`.
-ffmpeg's YUV `chromakey` was tried first and rejected: it keyed out skin and hair. The light backdrop is `assets/bg_light.png` (warm off-white with a soft mint glow behind the head).
+ffmpeg's YUV `chromakey` was tried first and rejected: it keyed out skin and hair.
+v1 used `assets/bg_light.png` (near-plain white): **rejected by the client as "complete white"**. v2 uses `assets/bg_studio.png`,
+made by `engine/base/studio_bg.py`: warm studio wall gradient, softbox glow behind the head, warm rim / cool fill, soft window-light bands,
+blurred plant on the right, faint light stand on the left, bokeh, vignette, grain.
+
+## Camera-facing takes only (v2, 10 Dec 2026)
+
+v1 was **rejected**: the coach practised each line reading notes on his left before delivering it to camera, and v1 used some of those practice takes.
+v2 picks takes from gaze data: `engine/base/gaze.py` (MediaPipe FaceLandmarker, 10 fps) → `gaze/C007x.json`. Eye-look blendshape `eh` ≈ 0 = looking
+into the lens, 0.5–0.95 = reading the paper; "reading" = `eh ≥ 0.35` (blinks ignored). Every take in `plan.py` was re-chosen this way.
+Where a line only exists with a short glance down, that moment is covered by a FULL-screen scene (face hidden), e.g. the opening "திருச்சில" card,
+calendar, FAIL card, days5, zoomgrid, families, Day-5 body age, no-sacrifice, ₹99 card, link card (BOOK NOW button), WhatsApp group, 2027 card.
+`plan.py build()` ends with a **gaze audit**: every output frame where the face is visible is checked against the gaze data; runs > 0.15 s are listed
+and must be empty before rendering (all three ads pass).
+Trade-off: the ₹99, link and WhatsApp lines open on a full-screen card (he glances at the paper there in every take) and then cut to his face.
 
 ## Edit decisions
 
@@ -47,8 +61,9 @@ ffmpeg's YUV `chromakey` was tried first and rejected: it keyed out skin and hai
 - Captions follow what the coach actually says, not the script, where they differ (e.g. Ad 2 "கவலையே படாதீங்க", Ad 3 "ஒன்னுமே பிரச்சனை இல்ல" in place of "நீங்க தனியா இல்ல").
 - False starts removed: the doubled "ஆனா" before "next batch-க்கு ₹399", "இந்த இந்த" before "2027", "நீங்க உங்க" before "வீட்டுல இருந்தே".
 - Speed 1.3×, no face-only zooms (only a 1.05 whole-frame alternate on jump cuts), CTA-only end card after the last line.
-- Price lines (₹99 / ₹399) and the CTA keep the face on screen with on-face graphics (ticket, button, bonus chips); no B-roll over them.
-- Length: about 52 s (Ad 1, Ad 2) and 55 s (Ad 3) at 1.3×. The script planned 35 s; the recorded delivery is longer. Cutting to 35 s would mean dropping whole beats (e.g. coach-with-you or Day 5).
+- Price lines (₹99 / ₹399) and the CTA show the face with on-face graphics (ticket, button, bonus chips) wherever he looks at the camera; the short glance moments are covered by text cards that repeat the spoken offer (no unrelated B-roll).
+- Length (v2): about 53 s (Ad 1, Ad 2) and 56 s (Ad 3) at 1.3×. The script planned 35 s; the recorded delivery is longer. Cutting to 35 s would mean dropping whole beats (e.g. coach-with-you or Day 5).
+- The WhatsApp group screen shows a masked placeholder Zoom link (illustration).
 - `zoomgrid` is an illustration of the Zoom format (emoji tiles), not real members.
 
 ## Render
