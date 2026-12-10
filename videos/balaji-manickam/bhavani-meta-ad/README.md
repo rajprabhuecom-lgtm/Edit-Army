@@ -50,3 +50,16 @@ Two lines have no matching footage. Right now the stairs footage and tick checkl
 | "Favourite dress confident-ah podanum" (~16.9–18.4 s) | Vertical 9:16. A South Indian woman in her 30s stands in front of a home mirror in a bright saree or salwar. She turns side to side and smiles confidently. Soft daylight, realistic, no text, no body-shaming, no before/after. |
 
 Each shot should be 4–6 s. Once the client sends them, they slot into `BASE` in `plan.py`.
+
+## v3 re-edit (10 Dec): client's rules
+
+1. **Nothing may reveal Herbalife.** I audited every clip and photo:
+   - Removed: class shots (Herbalife banner, celebrity poster, TV logo), shake/shelf shots (Herbalife tubs), the door shot, the coach-presenting clip.
+   - Photo c_4443: cropped off the footer that names Herbalife.
+   - Kept (clean): road + GO NATURAL signboard, assessment room (scale, height rod, counsellor at desk), 8 before/after photos.
+2. **More transformations:**
+   - 3 cards on "real transformation".
+   - 5 cards on "1000+ members".
+   - A wall of all 8 on "first healthy body build pannunga".
+3. **No stairs footage, no random footage.** Every non-graphic shot now matches its line.
+4. **About 60% real / 40% Google Flow.** Seven Flow slots (FLOW-1..7) sit in `BASE` in `plan.py` as placeholders (`'ph'`). When a clip arrives, put it in the work folder's `flow/` and change the slot to `'ai'` with the file name.

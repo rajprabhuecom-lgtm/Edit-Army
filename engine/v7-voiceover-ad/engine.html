@@ -478,6 +478,18 @@ S.bastack=(it)=>{const I=it.imgs||[];let c='';
   qa(el,'.bc').forEach((x,i)=>{const t=dt-cu[i];const nx=cu[i+1];const old=nx!=null&&dt>nx;x.style.opacity=t<0?0:1;x.style.zIndex=i;
    const r=((i*37)%11-5)*1.2;const sc=t<0?0:lerp(1.7,1,ease(t/.2));x.style.transform=`scale(${old?.9:sc}) rotate(${old?r:(1-ease(t/.2))*-10}deg) translateY(${old?-20:0}px)`;x.style.filter=old?'brightness(.45)':'none'})}}};
 
+
+/* full: wall of real client before/after photos popping in (photos supplied by client) */
+S.bagrid=(it)=>{const I=it.imgs||[];const cols=it.cols||2,cw=it.cw||490,chh=it.chh||330,gap=it.gap||22;let c='';
+ const x0=(1080-cols*cw-(cols-1)*gap)/2;
+ I.forEach((x,i)=>{const col=i%cols,row=(i/cols|0);c+=`<div class="gc" style="position:absolute;left:${x0+col*(cw+gap)}px;top:${(it.gy||250)+row*(chh+gap)}px;width:${cw}px;height:${chh}px;border:6px solid #fff;border-radius:20px;overflow:hidden;background:#fff;box-shadow:0 16px 40px rgba(0,0,0,.6)">
+  <img src="${x}" style="width:100%;height:100%;object-fit:cover;object-position:50% 30%"></div>`});
+ const el=mk(stage(it,`<div class="ttl stroke t1" style="top:${it.ty||80}px;font-size:${it.ts||72}px">${it.title||''}</div>${c}
+  <div class="ds" style="position:absolute;left:0;right:0;top:${(it.gy||250)+Math.ceil(I.length/cols)*(chh+gap)+4}px;text-align:center;font-weight:800;font-size:26px;color:var(--pl)">${it.disc||'Real clients • individual results may vary'}</div>`));
+ const cu=it.cues||I.map((_,i)=>.2+i*.18);
+ return {el,upd(dt){popIn(q(el,'.t1'),dt);q(el,'.ds').style.opacity=clamp((dt-.4)/.2);
+  qa(el,'.gc').forEach((x,i)=>{const t=dt-cu[i];x.style.opacity=clamp(t/.05);x.style.transform=`scale(${t<0?0:pop(t,.3)}) rotate(${(i%2?1:-1)*(1-ease(t/.3))*8}deg)`})}}};
+
 /* generic end card */
 S.end2=(it)=>{const el=mk(`<div class="stage full" style="display:flex;flex-direction:column;align-items:center;justify-content:center"><div class="grid"></div><div class="glow" style="top:300px"></div>
   <div class="e1" style="position:relative;font-size:150px">${it.icon||'💪'}</div>

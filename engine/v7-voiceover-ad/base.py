@@ -39,6 +39,24 @@ for t0, t1, kind, fn, tin, m in SEQ:
     a, b = int(round(t0 * FPS)), int(round(t1 * FPS)); n = b - a
     if kind == 'img':
         card = img_card(D + 'src/' + fn); src = (card for _ in range(n))
+    elif kind == 'ph':
+        def ph(n, label):
+            f = np.full((H, W, 3), (40, 28, 20), np.uint8); cv2.rectangle(f, (40, 40), (W - 40, H - 40), (0, 214, 255), 8)
+            for k, line in enumerate(['GOOGLE FLOW SHOT', fn, label]):
+                cv2.putText(f, line, (80, 860 + k * 110), cv2.FONT_HERSHEY_DUPLEX, 1.6 if k else 2.0, (0, 214, 255) if k < 2 else (255, 255, 255), 3)
+            return f
+        card = ph(fn, str(tin)); src = (card for _ in range(n))
+    elif kind == 'ai':
+        p = subprocess.Popen(['ffmpeg', '-v', 'error', '-ss', str(tin), '-i', D + 'flow/' + fn, '-vf',
+                              f'scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},fps=30', '-frames:v', str(n),
+                              '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-'], stdout=subprocess.PIPE)
+        def aiframes():
+            last = None
+            for _ in range(n):
+                b = p.stdout.read(W * H * 3)
+                if len(b) == W * H * 3: last = np.frombuffer(b, np.uint8).reshape(H, W, 3)
+                yield last
+        src = aiframes()
     elif kind == 'blur':
         src = ((cv2.GaussianBlur(upscale(f), (0, 0), 28) * .42).astype(np.uint8) for f in clip_frames(D + 'src/' + fn, tin, n))
     else:

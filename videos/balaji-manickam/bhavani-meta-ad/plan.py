@@ -35,30 +35,28 @@ def o2s(t):
     i = max(0, bisect.bisect_right(ostarts, t) - 1); return keep[i][0] + (t - ostarts[i])
 
 # ---- picture track: real centre footage on the VO timeline (t0, t1, kind, file, in, (z0, z1, cx, cy, pan)) ----
-BASE = [
- (0.00, 2.45, 'clip', 'a_4245b.mp4', 5.0, (1.00, 1.12, 540, 800, 0), 'road + GO NATURAL signboard'),
- (2.45, 3.75, 'clip', 'a_4245.mp4', 12.0, (1.00, 1.08, 540, 960, 0), 'walking in through the centre door'),
- (3.75, 6.00, 'clip', 'b_4244.mp4', 19.6, (1.05, 1.15, 540, 1100, 0), 'weighing scale + assessment table'),
- (6.00, 8.56, 'clip', 'b_4241.mp4', 2.0, (1.00, 1.08, 540, 900, 120), 'morning class, full room'),
- (8.56, 10.42, 'clip', 'a_4245.mp4', 22.0, (1.00, 1.05, 540, 960, 0), '(under VS card)'),
- (10.42, 11.70, 'clip', 'a_4245.mp4', 24.8, (1.10, 1.20, 540, 1250, 0), 'scale on the floor (desaturated)'),
- (11.70, 13.00, 'clip', 'b_4244.mp4', 20.3, (1.10, 1.20, 540, 1250, 0), 'scale + assessment table (desaturated)'),
- (13.00, 15.95, 'clip', 'b_4243.mp4', 1.0, (1.00, 1.08, 540, 900, -100), 'class listening'),
- (15.95, 17.60, 'clip', 'a_4245.mp4', 8.0, (1.00, 1.10, 540, 1100, 0), 'stairs up to the centre'),
- (17.60, 19.60, 'clip', 'b_4244.mp4', 14.0, (1.02, 1.12, 540, 1100, 0), 'stairs (second angle)'),
- (19.60, 21.30, 'clip', 'a_4245b.mp4', 12.0, (1.00, 1.10, 540, 900, 0), 'stairs to the door'),
- (21.30, 23.00, 'clip', 'b_4245.mp4', 2.0, (1.00, 1.10, 540, 900, 0), 'class wide'),
- (23.00, 25.30, 'clip', 'v_4239.mp4', 0.5, (1.00, 1.08, 540, 900, 0), 'coach preparing nutrition shake'),
- (25.30, 27.20, 'clip', 'v_1105.mp4', 10.0, (1.05, 1.15, 540, 760, 0), 'session in progress'),
- (27.20, 30.00, 'clip', 'a_4245b.mp4', 24.0, (1.00, 1.08, 540, 900, 0), 'centre interior, class'),
- (30.00, 33.15, 'clip', 'b_4244.mp4', 26.0, (1.00, 1.08, 540, 900, 100), 'full class + posters'),
- (33.15, 34.60, 'clip', 'a_4245b.mp4', 36.0, (1.00, 1.10, 540, 960, 0), 'product shelves'),
- (34.60, 41.40, 'blur', 'a_4245.mp4', 15.0, (1.00, 1.04, 540, 960, 0), 'blurred centre - guarantee line kept clean'),
- (41.40, 44.40, 'clip', 'v_4239.mp4', 3.0, (1.00, 1.10, 540, 900, 0), 'shake prep (healthy body)'),
- (44.40, 48.90, 'blur', 'b_4244.mp4', 22.0, (1.00, 1.04, 540, 960, 0), 'blurred class - offer line kept clean'),
- (48.90, END, 'blur', 'a_4245b.mp4', 13.0, (1.00, 1.04, 540, 960, 0), 'blurred entrance - CTA line kept clean'),
+BASE = [  # v3 (10 Dec): Herbalife-free real footage only + Google Flow slots ('ph' = placeholder until the clip arrives, then 'ai')
+ (0.00, 3.75, 'clip', 'a_4245b.mp4', 3.6, (1.00, 1.35, 452, 950, 0), 'REAL: road to the GO NATURAL signboard'),
+ (3.75, 6.00, 'clip', 'a_4245.mp4', 24.6, (1.05, 1.15, 540, 1250, 0), 'REAL: weighing scale in the assessment room'),
+ (6.00, 8.56, 'ph', 'FLOW-1', 'energetic couple morning walk', (1, 1, 540, 960, 0), 'AI: healthy, fit, energetic'),
+ (8.56, 10.42, 'blur', 'a_4245.mp4', 25.0, (1.00, 1.04, 540, 960, 0), '(under VS card)'),
+ (10.42, 13.00, 'ph', 'FLOW-2', 'scale number close-up', (1, 1, 540, 960, 0), 'AI: scale number focus'),
+ (13.00, 15.95, 'clip', 'b_4244a.mp4', 0.0, (1.00, 1.10, 540, 1000, 0), 'REAL: counsellor at the assessment desk'),
+ (15.95, 17.60, 'ph', 'FLOW-3', 'easy stairs climb', (1, 1, 540, 960, 0), 'AI: easy stairs climb'),
+ (17.60, 19.60, 'ph', 'FLOW-4', 'fresh morning wake-up', (1, 1, 540, 960, 0), 'AI: wake up without tiredness'),
+ (19.60, 21.30, 'ph', 'FLOW-5', 'favourite dress at mirror', (1, 1, 540, 960, 0), 'AI: favourite dress, confident'),
+ (21.30, 22.76, 'blur', 'a_4245b.mp4', 5.0, (1.00, 1.04, 540, 960, 0), '(under before/after cards)'),
+ (22.76, 25.30, 'ph', 'FLOW-6', 'crash diet exhaustion', (1, 1, 540, 960, 0), 'AI: not punishing the body'),
+ (25.30, 27.20, 'ph', 'FLOW-7', 'healthy home-cooked meal', (1, 1, 540, 960, 0), 'AI: healthy lifestyle'),
+ (27.20, 30.09, 'clip', 'a_4245b.mp4', 6.0, (1.45, 1.75, 452, 1060, 0), 'REAL: signboard with Prabha name (coach line)'),
+ (30.09, 33.15, 'blur', 'a_4245b.mp4', 7.0, (1.00, 1.04, 540, 960, 0), '(under before/after cards)'),
+ (33.15, 34.60, 'clip', 'b_4244c.mp4', 0.0, (1.00, 1.08, 540, 1000, 0), 'REAL: assessment desk'),
+ (34.60, 41.40, 'blur', 'a_4245.mp4', 24.0, (1.00, 1.04, 540, 960, 0), 'blurred assessment room - guarantee line kept clean'),
+ (41.40, 44.40, 'blur', 'b_4244a.mp4', 0.0, (1.00, 1.04, 540, 960, 0), '(under transformation wall)'),
+ (44.40, 48.90, 'blur', 'a_4245b.mp4', 2.0, (1.00, 1.04, 540, 960, 0), 'blurred road - offer line kept clean'),
+ (48.90, END, 'blur', 'a_4245b.mp4', 5.5, (1.00, 1.04, 540, 960, 0), 'blurred signboard - CTA line kept clean'),
 ]
-GRID_T = [1.0, 4.5, 7.0, 14.0, 18.0, 22.0, 24.0, 26.0]
+GRID_T = [0.5, 2.0, 3.0, 4.5, 5.5, 13.5, 14.5, 15.5]
 
 R, G, Y = ('#2a1010', '#fff', '#FF3B30'), ('#0f2a20', '#fff', '#00C896'), ('#080A0D', '#FFD60A', '#FFD60A')
 LOC = '📍 ERODE • BHAVANI'
@@ -75,20 +73,22 @@ SCN = [
  ('badge', 13.00, 15.95, {'html': '❌ NOT JUST A NUMBER', 'y': 260, 'size': 62}, 'healthy body-na number kammi aagaradhu mattum illa'),
  ('ticks', 16.19, 21.30, {'y': 220, 'rows': [['🪜', 'EASY-ஆ STAIRS CLIMB'], ['🌅', 'MORNING TIRED இல்லாம'], ['👗', 'FAVOURITE DRESS CONFIDENT-ஆ', 44]],
   'tcues': [16.25, 17.62, 19.82]}, 'stairs / morning / favourite dress'),
- ('bastack', 21.30, 22.76, {'layout': 'full', 'title': 'REAL <span class="g">TRANSFORMATION</span> ✨', 'ts': 62, 'imgs': ['ba/c_4551.jpeg', 'ba/c_4710.jpeg'],
-  'bcues': [21.35, 22.0]}, 'idhu dhaan real transformation - REAL client before/after photos (client Drive)'),
+ ('bastack', 21.30, 22.76, {'layout': 'full', 'title': 'REAL <span class="g">TRANSFORMATION</span> ✨', 'ts': 62, 'imgs': ['ba/c_4551.jpeg', 'ba/c_4710.jpeg', 'ba/c_4746.jpeg'],
+  'bcues': [21.35, 21.8, 22.25]}, 'idhu dhaan real transformation - REAL client before/after photos (client Drive)'),
  ('badge', 23.06, 25.13, {'html': '❌ BODY-ஐ கஷ்டப்படுத்துறது இல்ல', 'y': 260, 'size': 44}, 'weight loss-na body-ah kashtapaduthuradhu illa'),
  ('badge', 25.39, 27.20, {'html': '✅ HEALTHY LIFESTYLE', 'y': 260, 'bg': 'var(--em)', 'fg': '#04110c', 'size': 64}, 'healthy lifestyle build panradhu'),
  ('nameplate', 27.20, 30.09, {'name': 'COACH PRABHA', 'quals': 'GO NATURAL NUTRITION CENTRE', 'years': 5, 'xp': '+ YEARS EXPERIENCE', 'xc': 28.55, 'y': 230},
   'ivungadhan Coach Prabha, 5+ years experience'),
  ('bastack', 30.09, 33.15, {'layout': 'full', 'title': 'MEMBERS <span class="g">TRANSFORMED</span>', 'ts': 70, 'count': [1000, '+'], 'cy': 330, 'ch': 1110,
-  'imgs': ['ba/c_4638.jpeg', 'ba/c_4729.jpeg', 'ba/c_4746.jpeg', 'ba/c_4817.jpeg', 'ba/c_4613.jpeg', 'ba/c_4443.jpeg'],
-  'bcues': [30.12, 30.6, 31.08, 31.56, 32.04, 32.5]}, '1000+ members transformation support - REAL client before/after photos (client Drive)'),
+  'imgs': ['ba/c_4638.jpeg', 'ba/c_4729.jpeg', 'ba/c_4817.jpeg', 'ba/c_4613.jpeg', 'ba/c_4443c.jpeg'],
+  'bcues': [30.12, 30.7, 31.3, 31.9, 32.45]}, '1000+ members transformation support - REAL client before/after photos (client Drive)'),
  ('flash', 33.15, 33.27, {}, ''),
  ('badge', 33.15, 34.60, {'html': '🔥 EXCLUSIVE OFFER', 'y': 300, 'bg': 'var(--yl)', 'fg': '#000', 'size': 76}, 'ippo exclusive offer ennana'),
  ('guarantee', 34.66, 41.30, {'y': 200, 'days': 30, 'l1': '💯 FULL REFUND', 'l2': '30 DAYS-ல TRANSFORM ஆகலைன்னா', 'c1': 38.05},
   'guarantee: transform illana full amount refund'),
- ('text', 41.53, 44.28, {'html': 'FIRST<br><span class="g">HEALTHY BODY</span> 💪', 'size': 104, 'y': 280}, 'fit body venumna first healthy body build pannunga'),
+ ('bagrid', 41.40, 44.40, {'layout': 'full', 'title': 'REAL MEMBERS • <span class="g">REAL RESULTS</span>', 'ts': 52, 'gy': 200, 'chh': 320,
+  'imgs': ['ba/c_4551.jpeg', 'ba/c_4710.jpeg', 'ba/c_4746.jpeg', 'ba/c_4638.jpeg', 'ba/c_4729.jpeg', 'ba/c_4817.jpeg', 'ba/c_4613.jpeg', 'ba/c_4443c.jpeg']},
+  'fit body venumna first healthy body build pannunga - wall of all 8 real client results'),
  ('seats', 44.56, 48.90, {'y': 190, 'title': 'FIRST <span class="y">10</span> MEMBERS', 'stamp': '🎁 3 DAYS TRIAL FREE', 'seatc': 46.55}, 'first 10 members-ku 3 days trial free'),
  ('flash', 49.02, 49.14, {}, ''),
  ('badge', 49.02, END, {'html': LOC, 'y': 100, 'bg': 'var(--em)', 'fg': '#04110c', 'size': 46}, ''),
@@ -96,7 +96,7 @@ SCN = [
  ('end2', END, END + TAIL, {'icon': '💪', 'l1': 'HEALTHY BODY', 'l2': 'FIT LIFE', 'l3': '30-DAY FULL REFUND GUARANTEE<br>FIRST 10 MEMBERS • 3 DAYS TRIAL FREE',
   'btn': '👇 BOOK NOW', 'name': 'GO NATURAL NUTRITION CENTRE', 'loc': LOC}, ''),
 ]
-LEAKS = [8.30, 15.90, 27.00, 48.80]
+LEAKS = [8.30, 21.20, 27.00, 48.80]
 CAP = [
  (0.98, 2.45, [['^ஈரோடு', '^பவானி-ல'], ['இருக்கீங்களா?']], 'lo'),
  (2.45, 3.75, [['அப்போ', 'இந்த', 'VIDEO'], ['*உங்களுக்குதான்!']], None),
@@ -164,7 +164,7 @@ def build():
             if it['t0'] <= mid < it['t1']:
                 if it['type'] == 'cta': c['pos'] = 'lo'
                 if it['type'] == 'end2': c['pos'] = 'none'
-                if it['type'] == 'bastack': c['pos'] = 'lo'
+                if it['type'] in ('bastack', 'bagrid'): c['pos'] = 'lo'
     json.dump(dict(items=items, captions=captions, total=TOTAL), open(W + 'gfx/timeline.json', 'w'), ensure_ascii=False)
     fps = 30; frames = []
     for i in range(int(round(TOTAL * fps))):
