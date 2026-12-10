@@ -63,3 +63,9 @@ Each shot should be 4–6 s. Once the client sends them, they slot into `BASE` i
    - A wall of all 8 on "first healthy body build pannunga".
 3. **No stairs footage, no random footage.** Every non-graphic shot now matches its line.
 4. **About 60% real / 40% Google Flow.** Seven Flow slots (FLOW-1..7) sit in `BASE` in `plan.py` as placeholders (`'ph'`). When a clip arrives, put it in the work folder's `flow/` and change the slot to `'ai'` with the file name.
+
+## v4 (10 Dec) — stock B-roll fills the 7 Flow slots
+No Google Flow needed. Each slot now uses a free Mixkit clip (Mixkit free licence: commercial use, no attribution, no brands visible):
+stairs climb → mixkit 28823 · morning, not tired → 31407 · favourite dress, confident → 52278 · energetic → 40881 ·
+scale → 24849 · crash-diet tiredness → 44429 · healthy food → 43912. Real client footage and before/after photos unchanged.
+Output: `final/balaji_bhavani_meta_ad_v4.mp4` (45.8 s, 1080x1920, −14 LUFS).
