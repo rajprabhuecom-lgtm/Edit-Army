@@ -80,8 +80,8 @@ def body_filter(P, L, keep, t0, t1):
     # privacy redaction: heavy blur over source-pixel boxes [start, end, x, y, w, h] (phone numbers, emails)
     fc, src = '', '[0:v]'
     for j, (a, b, x, y, w, h) in enumerate(r for r in P.get('redact', []) if r[1] > t0 and r[0] < t1):
-        rad = max(2, min(20, w // 2 - 1, h // 2 - 1))
-        fc += (f"{src}split[rb{j}][rc{j}];[rc{j}]crop={w}:{h}:{x}:{y},boxblur={rad}:4[rz{j}];"
+        rad = max(2, min(20, w // 2 - 1, h // 2 - 1)); crad = max(1, min(rad, w // 4 - 1, h // 4 - 1))
+        fc += (f"{src}split[rb{j}][rc{j}];[rc{j}]crop={w}:{h}:{x}:{y},boxblur=luma_radius={rad}:luma_power=4:chroma_radius={crad}:chroma_power=4[rz{j}];"
                f"[rb{j}][rz{j}]overlay={x}:{y}:enable='between(t,{max(a, t0) - t0:.3f},{min(b, t1) - t0:.3f})'[rd{j}];")
         src = f'[rd{j}]'
     fc += f'{src}split={n}' + ''.join(f'[s{i}]' for i in range(n)) + ';' if n > 1 else f'{src}null[s0];'
