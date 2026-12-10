@@ -54,6 +54,20 @@ Built so far in the overlay engine (see the doc **B-ROLL ANIMATION ENGINE**):
 | `mappin` (v5) | Centre location: road draws, pin drops, landmark appears |
 | `days` (v5) | Family Health Reset 3-Day cards (Zoom, Zoom, centre) |
 | `endcard` (v5) | Client end card: Family Health Reset + Send WhatsApp message |
+| `calendar` (v7) | "January join… February stop?": calendar page flips JAN → FEB + STOP stamp |
+| `alarm` (v7) | "Alarm rings, nobody to wake you": ringing clock → SNOOZE → SNOOZE |
+| `receipt` (v7) | "Gym fees paid, never went": receipt PAID ✓ + dusty shoes |
+| `blockers` (v7) | "Problem isn't fees: traffic, time, what to do": 3 crossed cards (items configurable) |
+| `together` (v7) | "நீங்க தனியா இல்ல": one person → a group joins + club chip (title configurable) |
+| `days5` (v7) | 5 live days Mon–Fri, 6–7 PM, Zoom, from home, ANYTIME · ANYWHERE |
+| `zoomgrid` (v7) | "Coach live with you on Zoom": camera-on grid with coach tile (illustration, flag as such) |
+| `bodyage` (v7) | Day 5 centre visit: Real Age vs Body Age (question marks, no invented numbers) + family consultation |
+| `nosac` (v7) | No gym · no travel · beginner OK rows |
+| `homegym` (v7) | "We brought the gym to your home": dumbbell flies into a house |
+| `bodyweight` (v7) | "No equipment, body weight is enough" |
+| `ticket` / `bonus` / `fitend` (v7) | On-face price ticket (₹399 struck → ₹99), bonus chips, light end card |
+
+**v7 light theme:** for green-screen shoots keyed to a light backdrop (`engine/base/greenkey.py`). Full and split scenes use a white/mint stage with dark text; split scenes auto-scale to 78% so they end above the 640 px line.
  
 On-face graphics: `text` slam, `badge`, `price` (strike-through anchor + count-up), `stamp` (guarantee), `cta` (pulsing button, arrow and guarantee badge), `endcard`.
  

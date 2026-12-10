@@ -30,6 +30,11 @@ engine/
                                alarm sleepback twocountry indiacities sleepcurve care + client endcard
   v5-family-health/            Coach Muthu (31 Oct 2026): engine.html (v3 + Tamil font) + render.js (Node Playwright)
                                + comp.py with video B-roll support. New: vid questions checkup mappin days client endcard
+  base/greenkey.py, key_src.sh  Green-screen keyer (RGB green-dominance + despill) -> light backdrop, 1080x1920 30 fps
+  v7-fitclub-light/            Coach Pradheesh, Trichy Fit Club (10 Dec 2026): v5 + light theme for keyed footage,
+                               WD-relative paths, re-seeking source reader (takes out of order), speed 1.3x,
+                               render_ad.sh (one command per ad). New: calendar alarm receipt blockers together
+                               days5 zoomgrid bodyage nosac homegym bodyweight + ticket bonus fitend
 videos/                        One folder per video (see videos/README.md)
 ```
 

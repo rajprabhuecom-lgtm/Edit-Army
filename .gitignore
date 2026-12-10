@@ -8,3 +8,5 @@ prev/
 gemini.key
 *.key
 .DS_Store
+videos/*/source/
+*.MP4

@@ -1,0 +1,484 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:M;font-weight:900;src:url(node_modules/@fontsource/montserrat/files/montserrat-latin-900-normal.woff2)}
+@font-face{font-family:M;font-weight:800;src:url(node_modules/@fontsource/montserrat/files/montserrat-latin-800-normal.woff2)}
+@font-face{font-family:M;font-weight:700;src:url(node_modules/@fontsource/montserrat/files/montserrat-latin-700-normal.woff2)}
+@font-face{font-family:T;font-weight:900;src:url(node_modules/@fontsource/noto-sans-tamil/files/noto-sans-tamil-tamil-900-normal.woff2)}
+@font-face{font-family:A;src:url(node_modules/@fontsource/anton/files/anton-latin-400-normal.woff2)}
+:root{--em:#00C896;--yl:#FFD60A;--rd:#FF3B30;--ob:#080A0D;--ti:#8B949E;--pl:#D8DDE3;--wa:#25D366}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;background:transparent;overflow:hidden}
+body{font-family:M,'Noto Color Emoji',T,sans-serif;color:#fff}
+.layer{position:absolute;inset:0;display:none}
+.stroke{paint-order:stroke fill;-webkit-text-stroke:16px #000;text-shadow:0 10px 24px rgba(0,0,0,.55)}
+.s10{paint-order:stroke fill;-webkit-text-stroke:10px #000}
+#cap{position:absolute;left:50px;right:50px;top:1175px;height:300px;display:flex;flex-wrap:wrap;justify-content:center;align-content:center;gap:0 24px;text-align:center;z-index:10}
+#cap span{display:inline-block;font-weight:900;font-size:86px;line-height:1.08;text-transform:uppercase;transform-origin:50% 70%}
+#cap.split{top:668px;height:190px}
+#cap.hi{top:235px;height:230px}
+.stage{position:absolute;left:0;top:0;width:1080px;overflow:hidden;background:radial-gradient(120% 90% at 50% 30%,#13241e 0%,#0b1411 50%,#080A0D 100%)}
+.stage.full{height:1920px}.stage.split{height:864px;border-bottom:8px solid var(--em);box-shadow:0 10px 40px rgba(0,0,0,.6)}
+.inner{position:absolute;inset:0;transform-origin:540px 420px}
+.grid{position:absolute;inset:-200px;background-image:linear-gradient(rgba(0,200,150,.07) 2px,transparent 2px),linear-gradient(90deg,rgba(0,200,150,.07) 2px,transparent 2px);background-size:90px 90px}
+.glow{position:absolute;width:900px;height:900px;border-radius:50%;left:90px;top:-100px;background:radial-gradient(circle,rgba(0,200,150,.16),transparent 65%)}
+.ttl{position:absolute;left:0;right:0;text-align:center;font-weight:900;text-transform:uppercase;line-height:1.04;z-index:4}
+.card{position:absolute;background:#0f1713;border:4px solid rgba(0,200,150,.6);border-radius:34px;box-shadow:0 0 60px rgba(0,200,150,.18),0 30px 60px rgba(0,0,0,.5)}
+.chip{white-space:nowrap;display:inline-block;padding:10px 28px;border-radius:999px;font-weight:900;font-size:40px}
+.g{color:var(--em)}.y{color:var(--yl)}.r{color:var(--rd)}
+svg{overflow:visible}
+.flash{position:absolute;inset:0;background:#fff;pointer-events:none;z-index:20}
+
+/* ===== v7 light theme (green screen keyed to a light backdrop) ===== */
+.stage{background:radial-gradient(120% 90% at 50% 30%,#ffffff 0%,#f1f7f3 55%,#e2efe8 100%)}
+.stage.split{border-bottom:8px solid var(--em);box-shadow:0 10px 40px rgba(0,60,40,.18)}
+.stage .grid{background-image:linear-gradient(rgba(0,150,110,.07) 2px,transparent 2px),linear-gradient(90deg,rgba(0,150,110,.07) 2px,transparent 2px)}
+.stage .glow{background:radial-gradient(circle,rgba(0,200,150,.14),transparent 65%)}
+.stage .stroke,.stage .s10{-webkit-text-stroke:0;color:#0b1f17;text-shadow:0 6px 18px rgba(0,60,40,.12)}
+.stage .y{color:#E39A00}.stage .g{color:#00A57C}.stage .r{color:#E5302A}
+.lc{position:absolute;background:#fff;border:4px solid rgba(0,200,150,.55);border-radius:34px;box-shadow:0 24px 50px rgba(0,60,40,.14);color:#0b1f17}
+.lchip{white-space:nowrap;display:inline-block;padding:12px 30px;border-radius:999px;font-weight:900;font-size:42px;background:#0b1f17;color:#fff}
+.xm{color:#E5302A;font-weight:900}.ok{color:#00A57C;font-weight:900}
+.stamp{position:absolute;font-weight:900;border:10px solid #E5302A;color:#E5302A;border-radius:22px;padding:6px 30px;text-transform:uppercase;letter-spacing:2px;background:rgba(255,255,255,.85)}
+</style></head><body>
+<div id="root"></div>
+<div id="cap" class="stroke"></div>
+<script>
+const clamp=(x,a=0,b=1)=>Math.min(b,Math.max(a,x));
+const ease=x=>{x=clamp(x);return 1-Math.pow(1-x,3)};
+const easeIO=x=>{x=clamp(x);return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2};
+const back=x=>{x=clamp(x);const c1=1.9,c3=c1+1;return 1+c3*Math.pow(x-1,3)+c1*Math.pow(x-1,2)};
+const pop=(dt,d=.28)=>back(dt/d);
+const lerp=(a,b,p)=>a+(b-a)*p;
+const root=document.getElementById('root');let TL=null;const els=[];
+function mk(html){const d=document.createElement('div');d.className='layer';d.innerHTML=html;root.appendChild(d);return d}
+const q=(el,s)=>el.querySelector(s), qa=(el,s)=>[...el.querySelectorAll(s)];
+function stage(it,inner){return `<div class="stage ${it.layout||'full'}"><div class="inner"><div class="grid"></div><div class="glow"></div>${inner}</div><div class="flash"></div></div>`}
+function popIn(x,dt,d=.32){if(!x)return;x.style.opacity=clamp(dt/.06);x.style.transform=`scale(${dt<0?0:pop(dt,d)})`}
+function slideUp(x,dt,dist=500,d=.4){x.style.opacity=clamp(dt/.08);x.style.transform=`translateY(${(1-ease(dt/d))*dist}px)`}
+const S={};
+const SP=it=>it.layout=='split';
+
+/* phone shell */
+const PHONE=(w,h,head,body)=>`<div class="phone card" style="width:${w}px;height:${h}px;border-radius:46px;border:8px solid #D8DDE3;background:#0b141a;overflow:hidden">
+ <div style="height:86px;background:#1f2c34;display:flex;align-items:center;padding-left:26px;font-size:30px;font-weight:800;gap:14px"><div style="width:52px;height:52px;border-radius:50%;background:var(--wa);display:flex;align-items:center;justify-content:center;font-size:30px">${head[0]}</div>${head[1]}</div>
+ <div class="body" style="display:flex;flex-direction:column;padding:14px 18px">${body}</div></div>`;
+const BUB=(dir,txt,extra='')=>`<div class="msg" style="align-self:${dir=='in'?'flex-start':'flex-end'};max-width:86%;margin:9px 0;padding:14px 22px;border-radius:24px;font-size:35px;font-weight:700;line-height:1.25;background:${dir=='in'?'#202c33':'#005c4b'};color:#e9edef;${extra}">${txt}</div>`;
+
+/* 1. client request on WhatsApp */
+S.clientmsg=(it)=>{const el=mk(stage(it,`<div class="ttl stroke t1" style="top:34px;font-size:84px">CLIENT'S <span class="y">REQUEST</span></div>
+ <div class="ph" style="position:absolute;left:190px;top:160px">${PHONE(700,470,['👤','Important Client'],
+  BUB('in','I don\'t want <b style="color:#FF6B60">JUNK LEADS</b> ❌')+BUB('in','Give me only <b style="color:#3dffc8">QUALITY LEADS</b> ✅')+`<div class="typ" style="align-self:flex-start;margin-top:8px;padding:14px 22px;border-radius:24px;background:#202c33;font-size:40px;letter-spacing:6px">•••</div>`)}</div>`));
+ return {el,upd(dt){popIn(q(el,'.t1'),dt);slideUp(q(el,'.ph'),dt-.05,600);
+  qa(el,'.msg').forEach((m,i)=>{const t=dt-.45-i*.8;m.style.opacity=clamp(t/.06);m.style.transform=`scale(${t<0?0:pop(t,.3)})`;m.style.transformOrigin='left bottom'});
+  const ty=q(el,'.typ');ty.style.opacity=dt>2.3?.4+.6*Math.abs(Math.sin(dt*5)):0}}};
+
+/* 2. ads bring quality + junk */
+S.leadrain=(it)=>{let d='';for(let i=0;i<16;i++){const good=[0,2,3,6,9,11,14].includes(i);
+  d+=`<div class="ld" data-g="${good?1:0}" style="position:absolute;left:0;top:0;width:120px;height:120px;border-radius:30px;background:${good?'#0f2a20':'#2a1010'};border:5px solid ${good?'#00C896':'#FF3B30'};display:flex;align-items:center;justify-content:center;font-size:62px;font-weight:900;color:${good?'#00C896':'#FF3B30'}">${good?'✓':'✕'}</div>`}
+ const el=mk(stage(it,`<div class="ttl stroke t1" style="top:250px;font-size:104px">RUN <span class="y">ADS</span> =</div>
+  <div class="ttl stroke t2" style="top:370px;font-size:92px"><span class="g">QUALITY</span> + <span class="r">JUNK</span></div>
+  <div class="mg" style="position:absolute;left:390px;top:500px;width:300px;height:170px;border-radius:30px;background:var(--yl);color:#000;display:flex;align-items:center;justify-content:center;font-size:70px;font-weight:900;box-shadow:0 20px 50px rgba(0,0,0,.5)">📢 AD</div>
+  <div class="box" style="position:absolute;left:140px;top:700px;width:800px;height:440px">${d}</div>
+  <div class="cnt" style="position:absolute;left:0;right:0;top:1520px;text-align:center;font-weight:900;font-size:56px">
+   <span class="chip" style="background:#0f2a20;border:4px solid var(--em);color:var(--em);font-size:52px">✓ QUALITY <span class="nq">0</span></span>&nbsp;
+   <span class="chip" style="background:#2a1010;border:4px solid var(--rd);color:var(--rd);font-size:52px">✕ JUNK <span class="nj">0</span></span></div>`));
+ return {el,upd(dt){popIn(q(el,'.t1'),dt);popIn(q(el,'.t2'),dt-.35);
+  const mg=q(el,'.mg');mg.style.transform=`scale(${pop(dt-.1)*(1+.05*Math.sin(dt*14))}) rotate(${Math.sin(dt*9)*3}deg)`;
+  let nq=0,nj=0;qa(el,'.ld').forEach((x,i)=>{const t=dt-.5-i*.13;const col=i%6,row=(i/6|0);const X=col*136,Y=row*140;
+   const p=ease(t/.45);x.style.opacity=clamp(t/.05);x.style.left=lerp(330,X,p)+'px';x.style.top=lerp(-200,Y,p)+'px';x.style.transform=`rotate(${(1-p)*(i%2?40:-40)}deg) scale(${.5+.5*p})`;
+   if(t>.45){if(x.dataset.g==1)nq++;else nj++}});
+  q(el,'.nq').textContent=nq;q(el,'.nj').textContent=nj;popIn(q(el,'.cnt'),dt-.6)}}};
+
+/* 3. everyone says: VSL / this / that -> struck out */
+S.methods=(it)=>{const C=[['🎬','USE VSL'],['🧩','USE THIS'],['🛠️','USE THAT']];let c='';
+ C.forEach((x,i)=>{c+=`<div class="card mc" style="left:120px;top:${540+i*210}px;width:840px;height:180px;display:flex;align-items:center;padding:0 40px;overflow:visible">
+  <div style="font-size:96px;width:140px">${x[0]}</div><div class="lb" style="position:relative;font-weight:900;font-size:80px">${x[1]}<div class="sk" style="position:absolute;left:-10px;top:50%;height:14px;border-radius:7px;background:var(--rd);width:0"></div></div>
+  <div class="x" style="position:absolute;right:-24px;top:-30px;width:110px;height:110px;border-radius:50%;background:var(--rd);font-size:72px;font-weight:900;display:flex;align-items:center;justify-content:center">✕</div></div>`});
+ const el=mk(stage(it,`<div class="ttl stroke t1" style="top:260px;font-size:96px">EVERYONE SAYS…</div>${c}
+  <div class="nb" style="position:absolute;left:0;right:0;top:1530px;text-align:center"><span class="chip" style="background:var(--yl);color:#000;font-size:56px">🤯 TOO MANY "METHODS"</span></div>`));
+ return {el,upd(dt){popIn(q(el,'.t1'),dt);
+  qa(el,'.mc').forEach((c,i)=>{const t=dt-.25-i*.4;c.style.opacity=clamp(t/.08);c.style.transform=`translateX(${(1-ease(t/.3))*(i%2?1100:-1100)}px)`;
+   const tx=dt-1.7-i*.22;q(c,'.sk').style.width=(ease(tx/.2)*106)+'%';const x=q(c,'.x');x.style.opacity=clamp(tx/.06);x.style.transform=`scale(${tx<0?0:lerp(2.2,1,ease(tx/.16))}) rotate(-10deg)`;
+   c.style.borderColor=tx>0?'#FF3B30':'rgba(0,200,150,.6)';q(c,'.lb').style.opacity=tx>0?.5:1});popIn(q(el,'.nb'),dt-2.4)}}};
+
+/* 4. cost per enquiry must not increase (gauge + lock) */
+S.cpl=(it)=>{const el=mk(stage(it,`<div class="ttl stroke t1" style="top:34px;font-size:80px">COST PER <span class="y">ENQUIRY</span></div>
+  <svg style="position:absolute;left:240px;top:200px" width="600" height="360" viewBox="0 0 600 360">
+   <path d="M60 320 A240 240 0 0 1 540 320" stroke="#1d2b26" stroke-width="54" fill="none"/>
+   <path d="M60 320 A240 240 0 0 1 180 112" stroke="#00C896" stroke-width="54" fill="none"/>
+   <path d="M180 112 A240 240 0 0 1 420 112" stroke="#FFD60A" stroke-width="54" fill="none"/>
+   <path d="M420 112 A240 240 0 0 1 540 320" stroke="#FF3B30" stroke-width="54" fill="none"/>
+   <g class="nd" style="transform-origin:300px 320px"><path d="M292 320 L300 110 L308 320 Z" fill="#fff"/><circle cx="300" cy="320" r="26" fill="#fff"/></g>
+   <text x="300" y="250" text-anchor="middle" font-family="M" font-weight="900" font-size="38" fill="#00C896" class="lw">LOW</text></svg>
+  <div class="lk" style="position:absolute;left:770px;top:330px;font-size:130px">🔒</div>
+  <div class="nb" style="position:absolute;left:0;right:0;top:570px;text-align:center"><span class="chip s10" style="background:var(--rd);font-size:46px">MUST NOT INCREASE ↑</span></div>`));
+ return {el,upd(dt){popIn(q(el,'.t1'),dt);
+  let a=-60;const t=dt-.4;if(t>0)a=-60+Math.min(t,.7)/.7*95;if(t>.7)a=35-ease((t-.7)/.4)*95+Math.sin(t*30)*Math.exp(-(t-.7)*4)*6;
+  q(el,'.nd').style.transform=`rotate(${a}deg)`;popIn(q(el,'.lk'),dt-1.1,.3);popIn(q(el,'.nb'),dt-1.3)}}};
+
+/* 5. pipeline: ad -> whatsapp -> chat flow */
+S.pipeline=(it)=>{const N=[['📢','ADS','#FFD60A'],['💬','WHATSAPP','#25D366'],['🤖','CHAT FLOW','#00C896']];let n='';
+ N.forEach((x,i)=>{n+=`<div class="card nd" style="left:${40+i*350}px;top:250px;width:300px;height:300px;display:flex;flex-direction:column;align-items:center;justify-content:center;border-color:${x[2]};box-shadow:0 0 60px ${x[2]}44">
+  <div style="font-size:130px;line-height:1">${x[0]}</div><div style="font-weight:900;font-size:40px;margin-top:16px">${x[1]}</div></div>`});
+ let p='';for(let i=0;i<8;i++)p+=`<div class="pk" style="position:absolute;top:385px;width:30px;height:30px;border-radius:50%;background:#fff;box-shadow:0 0 20px #fff"></div>`;
+ const el=mk(stage(it,`<div class="ttl stroke t1" style="top:40px;font-size:84px">THE <span class="g">SYSTEM</span></div>
+  <div class="ln" style="position:absolute;left:190px;top:392px;height:16px;width:0;border-radius:8px;background:linear-gradient(90deg,#FFD60A,#25D366,#00C896)"></div>${n}${p}
+  <div class="nb" style="position:absolute;left:0;right:0;top:580px;text-align:center"><span class="chip" style="background:var(--ob);border:4px solid var(--em);color:var(--em);font-size:42px">⚡ 100% AUTOMATED</span></div>`));
+ return {el,upd(dt){popIn(q(el,'.t1'),dt);qa(el,'.nd').forEach((x,i)=>popIn(x,dt-.2-i*.9,.35));
+  q(el,'.ln').style.width=(clamp((dt-.4)/1.9)*700)+'px';
+  qa(el,'.pk').forEach((x,i)=>{const t=((dt-2.3)*.6+i/8)%1;x.style.left=(190+t*700-15)+'px';x.style.opacity=dt>2.3?Math.sin(Math.PI*t):0});
+  popIn(q(el,'.nb'),dt-2.6)}}};
+
+/* 6. qualify on whatsapp: questions + testimonial + brochure */
+S.chatq=(it)=>{const body=BUB('out','🤖 What service do you need?')+BUB('in','Interior for 2BHK')+
+  `<div class="msg" style="align-self:flex-end;display:flex;gap:14px;margin:9px 0">
+   <div style="width:220px;height:130px;border-radius:18px;background:linear-gradient(150deg,#1d6b54,#0b1210);position:relative;border:3px solid #D8DDE3"><div style="position:absolute;left:80px;top:32px;width:60px;height:60px;border-radius:50%;background:#fff"><div style="position:absolute;left:23px;top:16px;border-left:22px solid #000;border-top:14px solid transparent;border-bottom:14px solid transparent"></div></div><div style="position:absolute;bottom:-2px;left:0;right:0;text-align:center;font-size:20px;font-weight:900;background:#FFD60A;color:#000;border-radius:0 0 14px 14px">TESTIMONIAL</div></div>
+   <div style="width:220px;height:130px;border-radius:18px;background:#f4f6f8;color:#000;display:flex;flex-direction:column;align-items:center;justify-content:center;border:3px solid #D8DDE3"><div style="font-size:54px">📄</div><div style="font-size:22px;font-weight:900">BROCHURE.pdf</div></div></div>`;
+ const el=mk(stage(it,`<div class="ttl stroke t1" style="top:30px;font-size:78px"><span class="g">QUALIFY</span> ON WHATSAPP</div>
+  <div class="ph" style="position:absolute;left:170px;top:140px">${PHONE(740,500,['🤖','Chat Flow • auto'],body)}</div>`));
+ return {el,upd(dt){popIn(q(el,'.t1'),dt);slideUp(q(el,'.ph'),dt-.05,600);
+  qa(el,'.msg').forEach((m,i)=>{const t=dt-.4-i*.75;m.style.opacity=clamp(t/.06);m.style.transform=`scale(${t<0?0:pop(t,.3)})`;m.style.transformOrigin=i==1?'left bottom':'right bottom'})}}};
+
+/* 7. the filter: junk out, interested in */
+S.filter=(it)=>{let d='';for(let i=0;i<14;i++){const good=[1,4,5,8,12].includes(i);
+  d+=`<div class="ld" data-g="${good?1:0}" style="position:absolute;width:86px;height:86px;border-radius:50%;background:${good?'#00C896':'#FF3B30'};display:flex;align-items:center;justify-content:center;font-size:46px;font-weight:900;color:#080A0D;box-shadow:0 10px 26px rgba(0,0,0,.5)">${good?'✓':'✕'}</div>`}
+ const el=mk(stage(it,`<div class="ttl stroke t1" style="top:250px;font-size:110px"><span class="r">FILTER</span> OUT</div>
+  <div class="ttl stroke t2" style="top:370px;font-size:80px">THE <span class="r">JUNK</span></div>
+  <svg style="position:absolute;left:240px;top:560px" width="600" height="420" viewBox="0 0 600 420"><path d="M0 0 H600 L370 260 V420 H230 V260 Z" fill="rgba(0,200,150,.12)" stroke="#00C896" stroke-width="10" stroke-linejoin="round"/>
+   <g stroke="#00C896" stroke-width="5" opacity=".6"><line x1="60" y1="60" x2="540" y2="60"/><line x1="120" y1="130" x2="480" y2="130"/><line x1="180" y1="200" x2="420" y2="200"/></g></svg>
+  <div class="bin" style="position:absolute;left:860px;top:940px;font-size:120px">🗑️</div>
+  <div class="ok" style="position:absolute;left:330px;top:1020px;width:420px;height:130px;border-radius:30px;background:#0f2a20;border:6px solid var(--em);display:flex;align-items:center;justify-content:center;font-weight:900;font-size:50px;color:var(--em)">INTERESTED ✓ <span class="n" style="margin-left:14px;color:#fff">0</span></div>
+  <div class="lds" style="position:absolute;inset:0">${d}</div>
+  <div class="nb" style="position:absolute;left:0;right:0;top:1530px;text-align:center"><span class="chip" style="background:var(--em);color:#04110c;font-size:54px">ONLY SERIOUS BUYERS</span></div>`));
+ return {el,upd(dt){popIn(q(el,'.t1'),dt);popIn(q(el,'.t2'),dt-.3);popIn(q(el,'.bin'),dt-.4);popIn(q(el,'.ok'),dt-.5);let n=0;
+  qa(el,'.ld').forEach((x,i)=>{const t=dt-.6-i*.22;const g=x.dataset.g==1;const sx=280+(i*137)%520;let X,Y;
+   if(t<.5){const p=ease(t/.5);X=lerp(sx,500,p*.7);Y=lerp(420,700,p)}
+   else if(g){const p=easeIO((t-.5)/.45);X=lerp(lerp(sx,500,.7),497,p);Y=lerp(700,1040,p);if(p>=1){n++;X=497;Y=1040}}
+   else{const p=clamp((t-.5)/.55);X=lerp(lerp(sx,500,.7),900,p);Y=700-Math.sin(p*Math.PI)*220+p*260}
+   x.style.left=X+'px';x.style.top=Y+'px';x.style.opacity=t<0?0:(g&&t>.95?0:(!g&&t>1.05?0:1));x.style.transform=`scale(${t<0?0:pop(t,.25)}) rotate(${g?0:t*400}deg)`});
+  q(el,'.n').textContent=n;const b=q(el,'.ok');if(n)b.style.boxShadow=`0 0 ${30+20*Math.sin(dt*10)}px rgba(0,200,150,.6)`;popIn(q(el,'.nb'),dt-2.6)}}};
+
+/* 8. CRM monitor */
+S.crm=(it)=>{const R=[['Ravi K.','✓ ANSWERED',1],['Priya S.','NO REPLY',0],['Arun M.','✓ ANSWERED',1],['Deepa R.','NO REPLY',0],['Karthik V.','✓ ANSWERED',1]];let r='';
+ R.forEach((x,i)=>{r+=`<div class="rw" data-g="${x[2]}" style="position:absolute;left:30px;right:30px;top:${100+i*86}px;height:74px;border-radius:18px;background:#16201c;display:flex;align-items:center;padding:0 24px;font-size:34px;font-weight:800">
+  <div style="width:46px;height:46px;border-radius:50%;background:#2b3a35;margin-right:20px"></div><div style="flex:1">${x[0]}</div>
+  <div class="chip" style="font-size:26px;padding:8px 18px;background:${x[2]?'#00C896':'#3a4a44'};color:${x[2]?'#04110c':'#8B949E'}">${x[1]}</div></div>`});
+ const el=mk(stage(it,`<div class="ttl stroke t1" style="top:30px;font-size:76px">TALK TO <span class="g">RIGHT ONES</span></div>
+  <div class="card bd" style="left:110px;top:150px;width:860px;height:560px;overflow:hidden">
+   <div style="height:80px;background:#0b1210;display:flex;align-items:center;justify-content:space-between;padding:0 28px;font-weight:900;font-size:32px"><span>📋 ENQUIRIES</span><span class="tg chip" style="font-size:26px;padding:8px 18px;background:#2b3a35">SHOW: ALL</span></div>${r}</div>`));
+ return {el,upd(dt){popIn(q(el,'.t1'),dt);slideUp(q(el,'.bd'),dt,500);const f=dt>2.0;const tg=q(el,'.tg');tg.textContent=f?'SHOW: QUALIFIED ✓':'SHOW: ALL';tg.style.background=f?'#FFD60A':'#2b3a35';tg.style.color=f?'#000':'#fff';
+  let k=0;qa(el,'.rw').forEach((x,i)=>{const t=dt-.3-i*.18;const g=x.dataset.g==1;let top=100+i*86;
+   if(f){if(g){top=lerp(100+i*86,100+k*86,ease((dt-2)/.35));k++}else{x.style.opacity=1-ease((dt-2)/.25)}}
+   if(!f||g)x.style.opacity=clamp(t/.1);x.style.top=top+'px';x.style.transform=`translateX(${(1-ease(t/.3))*-200}px)`})}}};
+
+/* 9. auto booking calendar */
+S.booking=(it)=>{let c='';const B=[3,8,10,15,17];for(let i=0;i<20;i++){c+=`<div class="sl" data-b="${B.indexOf(i)}" style="position:absolute;left:${(i%5)*156}px;top:${(i/5|0)*86}px;width:142px;height:74px;border-radius:14px;background:#16201c;border:3px solid #2b3a35;display:flex;align-items:center;justify-content:center;font-size:22px;font-weight:900;color:#04110c"></div>`}
+ const el=mk(stage(it,`<div class="ttl stroke t1" style="top:30px;font-size:74px"><span class="g">AUTO-BOOKED</span> CALLS</div>
+  <div class="card cl" style="left:110px;top:150px;width:860px;height:490px">
+   <div style="height:84px;display:flex;align-items:center;justify-content:space-between;padding:0 30px;font-weight:900;font-size:36px;border-bottom:3px solid #2b3a35"><span>📅 THIS WEEK</span><span class="bk g">0 BOOKED</span></div>
+   <div style="position:absolute;left:44px;top:110px;width:780px;height:350px">${c}</div></div>
+  <div class="bell" style="position:absolute;left:880px;top:110px;font-size:100px">🔔</div>`));
+ return {el,upd(dt){popIn(q(el,'.t1'),dt);slideUp(q(el,'.cl'),dt,500);let n=0;
+  qa(el,'.sl').forEach(x=>{const b=+x.dataset.b;if(b<0)return;const t=dt-.7-b*.42;if(t>0){n++;x.style.background='#00C896';x.style.borderColor='#3dffc8';x.textContent='BOOKED';x.style.transform=`scale(${pop(t,.25)})`}else{x.style.background='#16201c';x.textContent=''}});
+  q(el,'.bk').textContent=n+' BOOKED';const be=q(el,'.bell');be.style.opacity=dt>.7?1:0;be.style.transform=`rotate(${Math.sin(dt*25)*18*Math.exp(-((dt-.7)%.42)*6)}deg)`;be.style.transformOrigin='50% 10%'}}};
+
+/* 10. revenue */
+S.revenue=(it)=>{const v=[.25,.34,.46,.6,.78,1];let b='';v.forEach((x,i)=>b+=`<div class="br" style="position:absolute;bottom:0;left:${i*130}px;width:96px;border-radius:16px 16px 4px 4px;background:${i==5?'#FFD60A':'linear-gradient(#3dffc8,#00C896)'}"></div>`);
+ let co='';for(let i=0;i<8;i++)co+=`<div class="co" style="position:absolute;font-size:80px">🪙</div>`;
+ const el=mk(stage(it,`<div class="ttl stroke t1" style="top:250px;font-size:96px">RIGHT CLIENT</div>
+  <div class="ttl stroke t2" style="top:360px;font-size:118px">= <span class="g">REVENUE</span> ₹</div>
+  <div style="position:absolute;left:160px;top:560px;width:780px;height:560px;border-bottom:8px solid #2b3a35">${b}</div>
+  <svg style="position:absolute;left:0;top:0" width="1080" height="1920"><path class="ar" d="M190 1050 L340 980 L470 900 L600 820 L730 700 L880 560" stroke="#FFD60A" stroke-width="14" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  <div class="hd" style="position:absolute;left:840px;top:470px;font-size:110px">🚀</div>${co}
+  <div class="nb" style="position:absolute;left:0;right:0;top:1530px;text-align:center"><span class="chip" style="background:var(--yl);color:#000;font-size:56px">📈 EASY CONVERSATIONS</span></div>`));
+ const ar=q(el,'.ar');let L=null;
+ return {el,upd(dt){popIn(q(el,'.t1'),dt);popIn(q(el,'.t2'),dt-.3);qa(el,'.br').forEach((x,i)=>x.style.height=(ease((dt-.4-i*.15)/.4)*v[i]*540)+'px');
+  if(L===null)L=ar.getTotalLength();const p=clamp((dt-.6)/1.2);ar.style.strokeDasharray=`${L*p} ${L}`;popIn(q(el,'.hd'),dt-1.8);
+  qa(el,'.co').forEach((x,i)=>{const t=dt-1.0-i*.18;const y=(t*900)%1300;x.style.left=(120+(i*113)%840)+'px';x.style.top=(420+y)+'px';x.style.opacity=t>0&&y<1100?1:0;x.style.transform=`rotate(${t*200}deg)`});
+  popIn(q(el,'.nb'),dt-1.4)}}};
+
+/* 11. testimonial card (placeholder for real client clip) */
+S.testi=(it)=>{const el=mk(stage(it,`<div class="ttl stroke t1" style="top:34px;font-size:80px">CLIENT <span class="y">TESTIMONIAL</span></div>
+  <div class="tv card" style="left:300px;top:160px;width:480px;height:480px;border-radius:40px;border:8px solid #D8DDE3;overflow:hidden;background:linear-gradient(170deg,#1d3a31,#0b1210)">
+   <div style="position:absolute;left:170px;top:90px;width:140px;height:140px;border-radius:50%;background:rgba(255,255,255,.22)"></div><div style="position:absolute;left:120px;top:250px;width:240px;height:200px;border-radius:120px 120px 0 0;background:rgba(255,255,255,.16)"></div>
+   <div class="pl" style="position:absolute;left:180px;top:170px;width:120px;height:120px;border-radius:50%;background:rgba(255,255,255,.95)"><div style="position:absolute;left:46px;top:32px;border-left:44px solid #080A0D;border-top:28px solid transparent;border-bottom:28px solid transparent"></div></div>
+   <div style="position:absolute;left:0;right:0;bottom:24px;text-align:center;font-weight:900;font-size:44px;color:#FFD60A">★★★★★</div>
+   <div class="pr" style="position:absolute;left:0;bottom:0;height:10px;background:var(--em);width:0"></div></div>
+  <div class="bd" style="position:absolute;left:740px;top:130px"><span class="chip" style="background:var(--rd);font-size:34px;transform:rotate(8deg);display:inline-block">🎥 OPENLY</span></div>`));
+ return {el,upd(dt){popIn(q(el,'.t1'),dt);const tv=q(el,'.tv');tv.style.opacity=clamp(dt/.1);tv.style.transform=`translateY(${(1-ease(dt/.4))*500}px) rotate(${(1-ease(dt/.4))*-10}deg)`;
+  q(el,'.pl').style.transform=`scale(${1+.07*Math.sin(dt*7)})`;q(el,'.pr').style.width=(clamp((dt-.5)/2.5)*464)+'px';popIn(q(el,'.bd'),dt-.6)}}};
+
+/* 12. live demo of chat flow */
+S.livedemo=(it)=>{const nodes=[['START',60,40],['ASK Q1',60,150],['ASK Q2',60,260],['QUALIFIED?',330,150],['📅 BOOK',600,90],['✕ DROP',600,220]];let n='';
+ nodes.forEach((x,i)=>n+=`<div class="nd" style="position:absolute;left:${x[1]}px;top:${x[2]}px;width:${i==3?230:190}px;height:74px;border-radius:16px;background:${i==4?'#00C896':(i==5?'#FF3B30':'#1d2b26')};border:3px solid ${i>3?'transparent':'#00C896'};color:${i==4?'#04110c':'#fff'};display:flex;align-items:center;justify-content:center;font-weight:900;font-size:28px">${x[0]}</div>`);
+ const el=mk(stage(it,`<div class="ttl stroke t1" style="top:30px;font-size:80px"><span class="lv chip s10" style="background:var(--rd);font-size:64px;-webkit-text-stroke:0">● LIVE</span> DEMO</div>
+  <svg class="lap" style="position:absolute;left:90px;top:150px" width="900" height="500" viewBox="0 0 900 500"><rect x="60" y="0" width="780" height="440" rx="24" fill="#1b2421" stroke="#D8DDE3" stroke-width="10"/><rect x="80" y="20" width="740" height="400" rx="12" fill="#061410"/><path d="M0 450 H900 L850 500 H50 Z" fill="#D8DDE3"/></svg>
+  <svg class="wr" style="position:absolute;left:200px;top:195px" width="800" height="380"><g stroke="#00C896" stroke-width="5" fill="none" stroke-dasharray="10 8"><path d="M155 114 V150"/><path d="M155 224 V260"/><path d="M250 187 H330"/><path d="M560 187 Q580 127 600 127"/><path d="M560 187 Q580 257 600 257"/></g></svg>
+  <div style="position:absolute;left:200px;top:195px;width:740px;height:360px">${n}<div class="cur" style="position:absolute;font-size:56px">👆</div></div>`));
+ return {el,upd(dt){popIn(q(el,'.t1'),dt);q(el,'.lv').style.opacity=(Math.floor(dt*3)%2)?1:.6;q(el,'.lap').style.transform=`translateY(${(1-ease(dt/.35))*600}px)`;
+  q(el,'.wr').style.opacity=clamp((dt-.9)/.3);q(el,'.wr g').style.strokeDashoffset=-dt*60;
+  qa(el,'.nd').forEach((x,i)=>popIn(x,dt-.4-i*.22,.25));
+  const c=q(el,'.cur');const p=easeIO((dt-1.6)/1.4);c.style.left=lerp(140,660,p)+'px';c.style.top=lerp(300,120,p)+'px';c.style.opacity=dt>1.6?1:0;
+  const b=qa(el,'.nd')[4];if(dt>3.0)b.style.boxShadow=`0 0 ${30+20*Math.sin(dt*12)}px #00C896`}}};
+
+/* 13. we implement it */
+S.implement=(it)=>{const L=['📢 META ADS','💬 WHATSAPP LINK','🤖 CHAT FLOW','📅 AUTO BOOKING'];let r='';
+ L.forEach((x,i)=>r+=`<div class="ck" style="position:absolute;left:140px;top:${165+i*112}px;width:800px;height:96px;border-radius:24px;background:#0f1713;border:4px solid #2b3a35;display:flex;align-items:center;padding:0 30px;font-weight:900;font-size:48px">
+  <div class="bx" style="width:62px;height:62px;border-radius:16px;border:5px solid #00C896;margin-right:30px;display:flex;align-items:center;justify-content:center;font-size:44px;color:#04110c"></div>${x}</div>`);
+ const el=mk(stage(it,`<div class="ttl stroke t1" style="top:34px;font-size:78px">WE <span class="g">IMPLEMENT</span> IT</div>${r}`));
+ return {el,upd(dt){popIn(q(el,'.t1'),dt);qa(el,'.ck').forEach((x,i)=>{const t=dt-.3-i*.45;x.style.opacity=clamp(t/.08);x.style.transform=`translateX(${(1-ease(t/.3))*-900}px)`;
+  const on=t>.35;const b=q(x,'.bx');b.style.background=on?'#00C896':'transparent';b.textContent=on?'✓':'';x.style.borderColor=on?'#00C896':'#2b3a35';b.style.transform=on?`scale(${pop(t-.35,.25)})`:'scale(1)'})}}};
+
+/* 14. save time - biggest asset */
+S.time=(it)=>{const el=mk(stage(it,`<div class="ttl stroke t1" style="top:250px;font-size:120px">SAVE YOUR</div>
+  <div class="ttl stroke t2" style="top:380px;font-size:170px;font-family:A,M"><span class="y">TIME</span></div>
+  <svg class="ck" style="position:absolute;left:290px;top:600px" width="500" height="500" viewBox="0 0 500 500">
+   <circle cx="250" cy="250" r="225" fill="#0f1713" stroke="#00C896" stroke-width="18"/>
+   ${Array.from({length:12},(_,i)=>`<line x1="250" y1="45" x2="250" y2="${i%3?70:90}" stroke="#D8DDE3" stroke-width="${i%3?6:12}" transform="rotate(${i*30} 250 250)"/>`).join('')}
+   <path class="arc" d="" fill="rgba(255,214,10,.25)"/>
+   <line class="hh" x1="250" y1="250" x2="250" y2="140" stroke="#fff" stroke-width="18" stroke-linecap="round"/>
+   <line class="mh" x1="250" y1="250" x2="250" y2="80" stroke="#FFD60A" stroke-width="11" stroke-linecap="round"/>
+   <circle cx="250" cy="250" r="18" fill="#fff"/></svg>
+  <div class="nb" style="position:absolute;left:0;right:0;top:1530px;text-align:center"><span class="chip" style="background:var(--rd);font-size:52px">🚫 NO MORE JUNK CALLS</span></div>`));
+ return {el,upd(dt){popIn(q(el,'.t1'),dt);popIn(q(el,'.t2'),dt-.25,.35);const c=q(el,'.ck');c.style.transform=`scale(${pop(dt-.2,.4)})`;c.style.transformOrigin='250px 250px';
+  const sp=dt<2.2?dt*720*(1-dt/4.4):(2.2*720*.5);const m=sp%360;
+  q(el,'.mh').setAttribute('transform',`rotate(${sp} 250 250)`);q(el,'.hh').setAttribute('transform',`rotate(${sp/12} 250 250)`);popIn(q(el,'.nb'),dt-1.3)}}};
+
+/* ---------- on-face graphics ---------- */
+S.text=(it)=>{const el=mk(`<div class="stroke tx" style="position:absolute;left:0;right:0;top:${it.y||260}px;text-align:center;font-weight:900;font-size:${it.size||120}px;line-height:1.04;text-transform:uppercase">${it.html}</div>`);
+ return {el,upd(dt){const x=q(el,'.tx');x.style.transform=`scale(${pop(dt,.3)}) rotate(${it.rot||0}deg)`;x.style.opacity=clamp(dt/.05)}}};
+S.badge=(it)=>{const el=mk(`<div style="position:absolute;left:0;right:0;text-align:center;top:${it.y||260}px"><div class="bg chip" style="background:${it.bg||'var(--rd)'};color:${it.fg||'#fff'};font-size:${it.size||54}px;padding:16px 36px;box-shadow:0 12px 30px rgba(0,0,0,.5)">${it.html}</div></div>`);
+ return {el,upd(dt){const b=q(el,'.bg');b.style.transform=`scale(${pop(dt)}) rotate(${it.rot||-3}deg)`}}};
+S.cta=(it)=>{const el=mk(`<div style="position:absolute;left:0;right:0;top:${it.y||1080}px;text-align:center">
+  <div class="btn" style="display:inline-flex;align-items:center;gap:20px;padding:30px 60px;border-radius:999px;background:${it.bg||'var(--yl)'};color:${it.fg||'#000'};font-weight:900;font-size:66px;white-space:nowrap">${it.label}</div>
+  <div class="arw stroke" style="font-size:110px;font-weight:900;color:var(--yl);line-height:1.05">${it.arrow||'↓'}</div>
+  ${it.badge?`<div class="bd chip" style="background:var(--ob);border:5px solid var(--em);color:var(--em);font-size:44px">${it.badge}</div>`:''}</div>`);
+ return {el,upd(dt){const b=q(el,'.btn');const pl=(dt*1.4)%1;b.style.transform=`scale(${pop(dt,.3)*(1+.045*Math.sin(dt*7))})`;b.style.boxShadow=`0 0 0 ${pl*40}px rgba(255,214,10,${.55*(1-pl)}),0 20px 50px rgba(0,0,0,.5)`;
+  q(el,'.arw').style.transform=`translateY(${Math.abs(Math.sin(dt*5))*34}px)`;const d=q(el,'.bd');if(d)d.style.transform=`scale(${pop(dt-.35)})`}}};
+S.flash=(it)=>{const el=mk(`<div style="position:absolute;inset:0;background:#fff"></div>`);return {el,upd(dt){el.style.opacity=.85*(1-clamp(dt/.12))}}};
+
+/* ===== v5: Family Health Reset (Coach Muthu, Dog ad) ===== */
+/* overlay for real/AI video B-roll (the clip itself is composited in comp.py) */
+S.vid=(it)=>{const sp=SP(it);let ch='';(it.chips||[]).forEach((c,i)=>ch+=`<span class="chip vc" style="background:${c[1]||'var(--ob)'};color:${c[2]||'#fff'};border:4px solid ${c[3]||'var(--em)'};font-size:${it.csz||40}px;margin:8px 8px;box-shadow:0 10px 26px rgba(0,0,0,.55)">${c[0]}</span>`);
+ const el=mk(`${sp?'<div style="position:absolute;left:0;top:0;width:1080px;height:864px;border-bottom:8px solid var(--em);box-shadow:0 10px 40px rgba(0,0,0,.6)"></div>':''}
+  ${it.big?`<div class="bigt stroke" style="position:absolute;left:0;right:0;top:${it.by??(sp?60:260)}px;text-align:center;font-weight:900;font-size:${it.bsz||170}px;line-height:1">${it.big}</div>`:''}
+  ${ch?`<div class="chs" style="position:absolute;left:30px;right:30px;top:${it.cy||(sp?40:250)}px;display:flex;flex-wrap:wrap;justify-content:center">${ch}</div>`:''}
+  <div class="fl" style="position:absolute;inset:0;background:#fff;${sp?'height:864px':''}"></div>`);
+ return {el,upd(dt){q(el,'.fl').style.opacity=.55*(1-clamp(dt/.1));const b=q(el,'.bigt');if(b)popIn(b,dt-(it.bt||.3),.35);
+  qa(el,'.vc').forEach((x,i)=>{const t=dt-((it.ct||[])[i]??(.3+i*.5));popIn(x,t,.3);x.style.display='inline-block'})}}};
+
+/* B03: BMI? BMR? BODY FAT? question cards */
+S.questions=(it)=>{const Q=[['🧑','நீங்க','BMI'],['👵','அம்மா','BMR'],['👩','WIFE','BODY FAT %']];let c='';
+ Q.forEach((x,i)=>c+=`<div class="card qc" style="left:${45+i*335}px;top:150px;width:320px;height:420px;display:flex;flex-direction:column;align-items:center;padding-top:22px">
+  <div style="font-size:110px;line-height:1">${x[0]}</div><div style="font-weight:900;font-size:44px;margin-top:6px">${x[1]}</div>
+  <div style="font-weight:900;font-size:${x[2].length>4?44:64}px;color:var(--yl);margin-top:4px">${x[2]}</div>
+  <div class="qm s10" style="font-weight:900;font-size:130px;color:var(--rd);line-height:1">?</div></div>`);
+ const el=mk(stage(it,`<div class="ttl stroke t1" style="top:30px;font-size:80px">உங்களுக்கு <span class="y">தெரியுமா?</span></div>${c}
+  <div class="st" style="position:absolute;left:0;right:0;top:300px;text-align:center"><span class="chip s10" style="background:var(--rd);font-size:96px;padding:18px 54px;border:8px solid #fff">தெரியாது? 🤔</span></div>`));
+ const cu=it.cues||[.6,2.8,5.6],ce=it.endq||8;
+ return {el,upd(dt){popIn(q(el,'.t1'),dt);qa(el,'.qc').forEach((x,i)=>{const t=dt-cu[i];x.style.opacity=clamp(t/.06);x.style.transform=`translateY(${(1-ease(t/.3))*300}px) scale(${t<0?0:pop(t,.32)})`;
+  const m=q(x,'.qm');m.style.transform=`scale(${1+.12*Math.sin(dt*8+i)}) rotate(${Math.sin(dt*5+i)*8}deg)`;x.style.borderColor=dt>ce?'#FF3B30':'rgba(0,200,150,.6)'});
+  const s=q(el,'.st');const t=dt-ce;s.style.opacity=clamp(t/.05);s.style.transform=`scale(${t<0?0:lerp(2.4,1,ease(t/.18))}) rotate(-6deg)`}}};
+
+/* B07: Day 3 centre visit - family walks in, BMI / BMR / FAT % checks tick */
+S.checkup=(it)=>{const R=[['⚖️','BMI'],['🔥','BMR'],['📊','FAT %']];let r='';
+ R.forEach((x,i)=>r+=`<div class="rw" style="position:absolute;left:560px;top:${160+i*130}px;width:470px;height:110px;border-radius:26px;background:#0f1713;border:4px solid #2b3a35;display:flex;align-items:center;padding:0 24px;font-weight:900;font-size:50px">
+  <span style="font-size:58px;margin-right:18px">${x[0]}</span><span style="flex:1">${x[1]}</span>
+  <div class="bx" style="width:64px;height:64px;border-radius:18px;border:5px solid #00C896;display:flex;align-items:center;justify-content:center;font-size:44px;color:#04110c"></div>
+  <div class="bar" style="position:absolute;left:0;bottom:0;height:8px;border-radius:0 0 0 22px;background:var(--em);width:0"></div></div>`);
+ const el=mk(stage(it,`<div class="ttl stroke t1" style="top:28px;font-size:78px"><span class="y">DAY 3</span> • CENTRE VISIT</div>
+  <div class="cn card" style="left:50px;top:160px;width:470px;height:380px;overflow:hidden">
+   <div style="position:absolute;left:0;right:0;top:0;height:86px;background:var(--em);color:#04110c;font-weight:900;font-size:36px;white-space:nowrap;display:flex;align-items:center;justify-content:center">🌿 WELLNESS CENTRE</div>
+   <div style="position:absolute;left:150px;top:150px;width:170px;height:230px;border-radius:20px 20px 0 0;background:#1d2b26;border:5px solid #D8DDE3;border-bottom:none"></div>
+   <div class="fam" style="position:absolute;top:230px;font-size:110px;white-space:nowrap">👨👩👧👦</div></div>
+  ${r}<div class="fr" style="position:absolute;left:0;right:0;top:560px;text-align:center"><span class="chip" style="background:var(--em);color:#04110c;font-size:50px">👨👩👧👦 FULL FAMILY CHECK</span></div>`));
+ const cu=it.cues||[2,3,4];
+ return {el,upd(dt){popIn(q(el,'.t1'),dt);slideUp(q(el,'.cn'),dt,500);const f=q(el,'.fam');const p=easeIO((dt-.5)/1.4);f.style.left=lerp(-300,130,p)+'px';f.style.transform=`translateY(${-Math.abs(Math.sin(dt*9))*14*(p<1?1:0)}px)`;
+  qa(el,'.rw').forEach((x,i)=>{const t=dt-cu[i];x.style.opacity=clamp(t/.06);x.style.transform=`translateX(${(1-ease(t/.3))*600}px)`;const on=t>.45;const b=q(x,'.bx');
+   b.style.background=on?'#00C896':'transparent';b.textContent=on?'✓':'';x.style.borderColor=on?'#00C896':'#2b3a35';b.style.transform=on?`scale(${pop(t-.45,.25)})`:'scale(1)';q(x,'.bar').style.width=(ease((t)/.45)*100)+'%'});
+  popIn(q(el,'.fr'),dt-cu[2]-.6)}}};
+
+/* B08: centre location map pin */
+S.mappin=(it)=>{const el=mk(stage(it,`<div class="ttl stroke t1" style="top:26px;font-size:84px">📍 <span class="y">குடுவாஞ்சேரி</span></div>
+  <div class="mp card" style="left:40px;top:150px;width:1000px;height:390px;overflow:hidden;background:#13201b">
+   <svg width="1000" height="390" style="position:absolute;left:0;top:0"><g stroke="#24352f" stroke-width="22"><line x1="0" y1="80" x2="1000" y2="60"/><line x1="160" y1="0" x2="200" y2="390"/><line x1="820" y1="0" x2="780" y2="390"/><line x1="0" y1="330" x2="1000" y2="350"/></g>
+    <path class="rd" d="M-20 250 L1020 170" stroke="#FFD60A" stroke-width="54" stroke-linecap="round" fill="none"/><path class="rdl" d="M-20 250 L1020 170" stroke="#080A0D" stroke-width="5" stroke-dasharray="26 22" fill="none"/></svg>
+   <div class="rn" style="position:absolute;left:330px;top:196px;transform:rotate(-4.4deg);font-weight:900;font-size:34px;color:#080A0D;letter-spacing:2px">நெல்லிக்குப்பம் ROAD</div>
+   <div class="sc" style="position:absolute;left:600px;top:250px;display:flex;flex-direction:column;align-items:center"><div style="font-size:84px">🏫</div><div class="chip" style="background:#fff;color:#000;font-size:30px;padding:6px 18px">SRM SCHOOL</div></div>
+   <div class="pa" style="position:absolute;left:470px;top:20px;display:flex;flex-direction:column;align-items:center">
+    <div class="rg" style="position:absolute;left:50%;top:118px;width:60px;height:24px;margin-left:-30px;border-radius:50%;border:5px solid var(--rd)"></div>
+    <div class="pn" style="font-size:120px;line-height:1">📍</div></div>
+   <div class="pnl" style="position:absolute;left:250px;top:24px"><span class="chip" style="background:var(--em);color:#04110c;font-size:36px">பெரியார் நகர்</span></div></div>
+  <div class="op" style="position:absolute;left:0;right:0;top:560px;text-align:center"><span class="chip" style="background:var(--yl);color:#000;font-size:48px">🏫 SRM SCHOOL OPPOSITE</span></div>`));
+ const cu=it.cues||[.2,1.8,3.0,4.2];const rd=q(el,'.rd');let L=null;
+ return {el,upd(dt){popIn(q(el,'.t1'),dt-cu[0]);slideUp(q(el,'.mp'),dt,500);if(L===null)L=rd.getTotalLength();const p=clamp((dt-cu[1]+.3)/.6);rd.style.strokeDasharray=`${L*p} ${L}`;q(el,'.rdl').style.opacity=p;
+  q(el,'.rn').style.opacity=clamp((dt-cu[1])/.2);const t=dt-cu[2];const pa=q(el,'.pa');pa.style.opacity=clamp(t/.05);q(el,'.pn').style.transform=`translateY(${t<0?-400:(1-ease(t/.3))*-400+Math.abs(Math.sin(Math.max(0,t-.3)*3))*-8}px)`;
+  const rg=q(el,'.rg');const r=((dt-cu[2]-.3)%1.2)/1.2;rg.style.transform=`scale(${1+r*2.5})`;rg.style.opacity=t>.3?1-r:0;popIn(q(el,'.pnl'),t-.25);
+  popIn(q(el,'.sc'),dt-cu[3]);popIn(q(el,'.op'),dt-cu[3]-.4)}}};
+
+/* 3-day challenge cards (from base engine, adapted) */
+S.days=(it)=>{const s=SP(it);const D=it.days||[['DAY 1','💻','ZOOM • 1 HR'],['DAY 2','💻','ZOOM • 1 HR'],['DAY 3','🏥','CENTRE VISIT']];let c='';
+ D.forEach((d,i)=>{c+=`<div class="dy card" style="left:${60+i*330}px;top:${s?200:700}px;width:300px;height:${s?340:440}px;display:flex;flex-direction:column;align-items:center;justify-content:center;${i==2?'border-color:#FFD60A;box-shadow:0 0 70px rgba(255,214,10,.3)':''}">
+  <div style="font-weight:900;font-size:${s?50:56}px;color:${i==2?'#FFD60A':'#00C896'}">${d[0]}</div><div style="font-size:${s?96:120}px;margin:10px 0">${d[1]}</div><div style="font-weight:900;font-size:${s?32:38}px;text-align:center">${d[2]}</div></div>`});
+ const el=mk(stage(it,`<div class="ttl stroke t1" style="top:${s?20:300}px;font-size:${s?62:110}px">${it.title||'FAMILY HEALTH RESET<br><span class="y">3 DAY CHALLENGE</span>'}</div>${c}
+  <div class="ft" style="position:absolute;left:0;right:0;top:${s?570:1200}px;text-align:center"><span class="chip" style="background:var(--em);color:#04110c;font-size:40px">🏠 FROM HOME • MORNING</span></div>`));
+ return {el,upd(dt){popIn(q(el,'.t1'),dt);qa(el,'.dy').forEach((x,i)=>{const t=dt-((it.cues||[])[i]??(.25+i*.3));x.style.opacity=clamp(t/.1);x.style.transform=`translateY(${(1-ease(t/.35))*120}px) scale(${t<0?0:pop(t,.35)})`});
+  popIn(q(el,'.ft'),dt-(it.ftc||1.5))}}};
+
+/* client end card: Coach Muthu */
+S.endcard=(it)=>{const el=mk(`<div class="stage full" style="display:flex;flex-direction:column;align-items:center;justify-content:center"><div class="grid"></div><div class="glow" style="top:300px"></div>
+  <div class="e1" style="position:relative;font-size:150px">👨👩👧👦</div>
+  <div class="e2" style="position:relative;margin-top:20px;font-family:A;font-size:120px;letter-spacing:3px;line-height:1">FAMILY HEALTH RESET</div>
+  <div class="e3" style="position:relative;font-family:A;font-size:110px;letter-spacing:8px;color:var(--yl);line-height:1.1">3 DAY CHALLENGE</div>
+  <div class="e4" style="position:relative;margin-top:26px;font-weight:800;font-size:38px;color:var(--pl);letter-spacing:2px">DAY 1 ZOOM • DAY 2 ZOOM • DAY 3 CENTRE</div>
+  <div class="e5" style="position:relative;margin-top:60px"><span class="chip" style="background:var(--wa);color:#04110c;font-size:54px;padding:24px 50px;white-space:nowrap;display:inline-block">💬 SEND WHATSAPP MESSAGE</span></div>
+  <div class="e6" style="position:relative;margin-top:30px"><span class="chip" style="background:var(--rd);font-size:44px">ONLY 10 FAMILIES FREE</span></div>
+  <div class="e7" style="position:relative;margin-top:30px;font-weight:800;font-size:36px;color:var(--ti)">📍 ${it.loc||'COACH MUTHU • GUDUVANCHERY'}</div></div>`);
+ return {el,upd(dt){q(el,'.e1').style.transform=`scale(${pop(dt,.4)})`;['.e2','.e3','.e4','.e5','.e6','.e7'].forEach((s,i)=>{const x=q(el,s);x.style.opacity=ease((dt-.1-i*.08)/.2);x.style.transform=`translateY(${(1-ease((dt-.1-i*.08)/.3))*120}px)`});
+  const b=q(el,'.e5 .chip');const pl=(dt*1.4)%1;b.style.boxShadow=`0 0 0 ${pl*36}px rgba(37,211,102,${.5*(1-pl)})`;b.style.transform=`scale(${1+.04*Math.sin(dt*7)})`}}};
+
+/* ---------- captions ---------- */
+const capEl=document.getElementById('cap');let curCap=null;
+
+/* ===================== v7: Trichy Fit Club (Coach Pradheesh) ===================== */
+const OFF=(it,i,d=0)=>((it.cues||[])[i]??d);
+/* Ad 1 hook: calendar Jan (gym join) -> flips to Feb (stop) */
+S.calendar=(it)=>{const el=mk(stage(it,`<div class="ttl stroke t1" style="top:${SP(it)?40:250}px;font-size:${SP(it)?76:96}px">JANUARY <span class="g">JOIN</span>…<br>FEBRUARY <span class="r">STOP?</span></div>
+ <div class="cal" style="position:absolute;left:290px;top:${SP(it)?270:560}px;width:500px;height:520px;perspective:1600px">
+  <div class="lc" style="inset:0;overflow:hidden;border-color:#E5302A"><div style="height:130px;background:#E5302A;color:#fff;font-size:70px;font-weight:900;display:flex;align-items:center;justify-content:center">FEB</div>
+   <div style="font-size:200px;font-weight:900;text-align:center;line-height:300px">😩</div></div>
+  <div class="pg lc" style="inset:0;overflow:hidden;transform-origin:50% 0;backface-visibility:hidden"><div style="height:130px;background:var(--em);color:#fff;font-size:70px;font-weight:900;display:flex;align-items:center;justify-content:center">JAN</div>
+   <div style="text-align:center;font-size:150px;line-height:230px">🏋️</div><div style="text-align:center;font-size:52px;font-weight:900;color:#00A57C">GYM JOIN ✓</div></div>
+  <div class="stamp st" style="left:40px;top:330px;font-size:84px;transform:rotate(-12deg)">STOP ✕</div></div>`));
+ return {el,upd(dt){const fl=OFF(it,0,1.6);popIn(q(el,'.t1'),dt);slideUp(q(el,'.cal'),dt-.1,600);
+  const f=ease((dt-fl)/.55);q(el,'.pg').style.transform=`rotateX(${f*-180}deg)`;q(el,'.pg').style.opacity=f<.5?1:0;
+  const st=q(el,'.st');const t=dt-fl-.55;st.style.opacity=t>0?1:0;st.style.transform=`rotate(-12deg) scale(${t>0?lerp(2.2,1,ease(t/.18)):2})`}}};
+/* Ad 2: alarm rings -> snooze -> snooze -> nobody to wake you */
+S.alarm=(it)=>{const el=mk(stage(it,`<div class="ttl stroke t1" style="top:40px;font-size:76px">⏰ <span class="y">6:00 AM</span></div>
+ <div class="clk" style="position:absolute;left:390px;top:170px;font-size:300px;line-height:1">⏰</div>
+ <div class="sz" style="position:absolute;left:0;right:0;top:540px;text-align:center">
+  <span class="lchip z1" style="background:#E39A00;margin:0 12px">😴 SNOOZE</span><span class="lchip z2" style="background:#E5302A;margin:0 12px">😴 SNOOZE</span></div>
+ <div class="ttl stroke t2" style="top:660px;font-size:64px">எழுப்ப <span class="r">யாரும் இல்ல</span></div>`));
+ return {el,upd(dt){popIn(q(el,'.t1'),dt);const c=q(el,'.clk');const ring=dt<OFF(it,0,1.0)?1:(dt<OFF(it,0,1)+.25?0:(dt<OFF(it,1,2)?1:0));
+  c.style.transform=`scale(${pop(dt,.3)}) rotate(${ring*Math.sin(dt*55)*9}deg)`;popIn(q(el,'.z1'),dt-OFF(it,0,1));popIn(q(el,'.z2'),dt-OFF(it,1,2));popIn(q(el,'.t2'),dt-OFF(it,2,3))}}};
+/* Ad 3 hook: gym fees paid, shoes gathering dust */
+S.receipt=(it)=>{const el=mk(stage(it,`<div class="ttl stroke t1" style="top:${SP(it)?40:250}px;font-size:${SP(it)?78:96}px">FEES <span class="g">PAID</span>…<br>GYM <span class="r">போகல?</span></div>
+ <div class="rc lc" style="left:120px;top:${SP(it)?290:600}px;width:470px;height:470px;padding:34px 40px;font-size:40px;font-weight:800;line-height:1.7;transform-origin:50% 100%">
+  <div style="font-size:52px;font-weight:900;border-bottom:4px dashed #bcd;margin-bottom:12px">🧾 GYM RECEIPT</div>
+  <div>MEMBERSHIP</div><div>1 MONTH</div><div class="pd" style="margin-top:20px;display:inline-block;border:6px solid #00A57C;color:#00A57C;border-radius:16px;padding:0 20px;font-weight:900;transform:rotate(-8deg)">PAID ✓</div></div>
+ <div class="sh" style="position:absolute;left:640px;top:${SP(it)?430:740}px;font-size:220px;filter:grayscale(.55) sepia(.35)">👟</div>
+ <div class="du" style="position:absolute;left:630px;top:${SP(it)?380:690}px;width:300px;height:300px;background:radial-gradient(circle,rgba(170,150,120,.45),transparent 65%)"></div>
+ <div class="dc" style="position:absolute;left:600px;top:${SP(it)?700:1010}px;font-size:44px;font-weight:900;color:#8a7a60">DUST 🕸️</div>`));
+ return {el,upd(dt){popIn(q(el,'.t1'),dt);const r=q(el,'.rc');r.style.opacity=clamp(dt/.1);r.style.transform=`rotate(${lerp(-25,-4,ease(dt/.5))}deg) translateY(${(1-ease(dt/.5))*300}px)`;
+  popIn(q(el,'.pd'),dt-.55);slideUp(q(el,'.sh'),dt-OFF(it,0,1.2),300);const u=clamp((dt-OFF(it,0,1.2)-.4)/1.2);q(el,'.du').style.opacity=u;q(el,'.dc').style.opacity=u}}};
+/* Ad 3 why: traffic / time / don't know what to do -> crossed */
+S.blockers=(it)=>{const B=it.items||[['🚗','TRAFFIC'],['⏰','நேரம்'],['🤷','என்ன பண்றது?']];let c='';
+ B.forEach((b,i)=>c+=`<div class="bk lc" style="left:${60+i*330}px;top:${SP(it)?250:560}px;width:300px;height:360px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:20px;border-color:#E5302A">
+  <div style="font-size:150px;line-height:1">${b[0]}</div><div style="font-size:${b[1].length>8?38:52}px;font-weight:900;text-align:center">${b[1]}</div>
+  <div class="xx" style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:300px;color:rgba(229,48,42,.85);font-weight:900">✕</div></div>`);
+ const el=mk(stage(it,`<div class="ttl stroke t1" style="top:${SP(it)?50:300}px;font-size:${SP(it)?80:96}px">பிரச்சனை <span class="g">FEES</span> இல்ல</div>${c}`));
+ return {el,upd(dt){popIn(q(el,'.t1'),dt);qa(el,'.bk').forEach((x,i)=>{const t=dt-OFF(it,i,.4+i*.6);popIn(x,t);const xx=q(x,'.xx');xx.style.opacity=t>.45?1:0;xx.style.transform=`scale(${t>.45?lerp(1.8,1,ease((t-.45)/.15)):0})`})}}};
+/* "நீங்க தனியா இல்ல": one person -> a whole group joins */
+S.together=(it)=>{const P=['👨','👩','👨‍👩‍👧','👴','👩‍🦱','🧔','👵','👨‍👩‍👦','🧑'];let c='';
+ P.forEach((p,i)=>{const a=i/P.length*Math.PI*2-Math.PI/2;c+=`<div class="pp" data-x="${Math.cos(a)*330}" data-y="${Math.sin(a)*250}" style="position:absolute;left:470px;top:${SP(it)?390:700}px;font-size:110px">${p}</div>`});
+ const el=mk(stage(it,`<div class="ttl stroke t1" style="top:${SP(it)?40:240}px;font-size:${SP(it)?84:100}px">${it.title||'நீங்க <span class="g">தனியா இல்ல</span>'}</div>
+  <div class="me" style="position:absolute;left:455px;top:${SP(it)?380:690}px;font-size:150px">🙋</div>${c}
+  <div class="cl" style="position:absolute;left:0;right:0;top:${SP(it)?720:1060}px;text-align:center"><span class="lchip" style="background:var(--em);font-size:52px">🏃 TRICHY FIT CLUB</span></div>`));
+ return {el,upd(dt){popIn(q(el,'.t1'),dt);popIn(q(el,'.me'),dt-.1);qa(el,'.pp').forEach((x,i)=>{const t=dt-OFF(it,0,.6)-i*.07;const p=ease(t/.4);x.style.opacity=clamp(t/.05);
+   x.style.transform=`translate(${x.dataset.x*p}px,${x.dataset.y*p}px) scale(${.4+.6*p})`});popIn(q(el,'.cl'),dt-OFF(it,1,1.6))}}};
+/* 5 live days, Mon-Fri 6-7 PM on Zoom, from home */
+S.days5=(it)=>{const D=['MON','TUE','WED','THU','FRI'];let c='';const s=SP(it);
+ D.forEach((d,i)=>c+=`<div class="dc5 lc" style="left:${45+i*202}px;top:${s?250:560}px;width:184px;height:300px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px">
+  <div style="font-size:40px;font-weight:900;color:#00A57C">DAY ${i+1}</div><div style="font-size:84px;line-height:1">💻</div><div style="font-size:34px;font-weight:900">${d}</div></div>`);
+ const el=mk(stage(it,`<div class="ttl stroke t1" style="top:${s?40:270}px;font-size:${s?80:100}px"><span class="g">5 DAYS</span> · LIVE 🔴</div>${c}
+  <div class="ch" style="position:absolute;left:0;right:0;top:${s?600:930}px;text-align:center">
+   <span class="lchip c1" style="background:#E39A00;margin:6px">🕕 6–7 PM</span><span class="lchip c2" style="background:#2D8CFF;margin:6px">📹 ZOOM</span><span class="lchip c3" style="background:var(--em);margin:6px">🏠 FROM HOME</span></div>
+  <div class="aa" style="position:absolute;left:0;right:0;top:${s?710:1060}px;text-align:center;font-size:52px;font-weight:900;color:#0b1f17;letter-spacing:3px">ANYTIME · ANYWHERE</div>`));
+ return {el,upd(dt){popIn(q(el,'.t1'),dt);qa(el,'.dc5').forEach((x,i)=>popIn(x,dt-OFF(it,0,.3)-i*.12));
+  ['.c1','.c2','.c3'].forEach((k,i)=>popIn(q(el,k),dt-OFF(it,1,1.2)-i*.25));popIn(q(el,'.aa'),dt-OFF(it,2,2.2))}}};
+/* Coach live with everyone (illustration of the Zoom format, not real members) */
+S.zoomgrid=(it)=>{const A=['👨‍👩‍👧','👩','👨','👵','COACH','🧔','👩‍🦱','👨‍👩‍👦','👴'];let c='';
+ A.forEach((a,i)=>c+=`<div class="zt" style="position:absolute;left:${80+(i%3)*310}px;top:${(SP(it)?190:520)+(i/3|0)*200}px;width:290px;height:184px;border-radius:22px;background:${a=='COACH'?'#0f2a20':'#1d2733'};border:${a=='COACH'?'6px solid var(--em)':'3px solid #33404d'};display:flex;align-items:center;justify-content:center;font-size:${a=='COACH'?46:96}px;font-weight:900;color:#fff;overflow:hidden">
+  ${a=='COACH'?'🎙️ COACH<br>PRADHEESH':a}<div style="position:absolute;left:10px;bottom:8px;font-size:22px;color:#9fe">📷 ON</div></div>`);
+ const el=mk(stage(it,`<div class="ttl stroke t1" style="top:${SP(it)?30:330}px;font-size:${SP(it)?66:72}px;white-space:nowrap">நான் <span class="g">LIVE</span>-ஆ உங்க கூட</div>
+  <div class="zf" style="position:absolute;left:60px;top:${SP(it)?170:500}px;width:960px;height:640px;border-radius:30px;background:#111820;box-shadow:0 30px 60px rgba(0,40,30,.3)"></div>${c}
+  <div class="lv" style="position:absolute;left:80px;top:${SP(it)?120:450}px"><span class="lchip" style="background:#E5302A;font-size:34px">● LIVE · ZOOM</span></div>`));
+ return {el,upd(dt){popIn(q(el,'.t1'),dt);slideUp(q(el,'.zf'),dt-.05,400);qa(el,'.zt').forEach((x,i)=>{const o=[4,0,2,6,8,1,3,5,7].indexOf(i);popIn(x,dt-.3-o*.1)});
+  const l=q(el,'.lv');l.style.opacity=dt>.3?.55+.45*Math.abs(Math.sin(dt*4)):0;
+  const co=qa(el,'.zt')[4];co.style.boxShadow=`0 0 0 ${6+6*Math.abs(Math.sin(dt*5))}px rgba(0,200,150,.5)`}}};
+/* Day 5: Real Age vs Body Age (no numbers invented: question marks) + family consultation */
+S.bodyage=(it)=>{const s=SP(it);const G=(lab,col)=>`<div class="gg lc" style="width:400px;height:420px;position:relative;display:inline-flex;flex-direction:column;align-items:center;justify-content:center;margin:0 18px;border-color:${col}">
+  <div style="font-size:46px;font-weight:900;color:${col}">${lab}</div><div class="qm" style="font-size:210px;font-weight:900;line-height:1.05;color:#0b1f17">?</div></div>`;
+ const el=mk(stage(it,`<div class="ttl stroke t1" style="top:${s?36:300}px;font-size:${s?64:72}px;white-space:nowrap"><span class="y">DAY 5</span> · 🏥 FITNESS CENTRE</div>
+  <div class="gs" style="position:absolute;left:0;right:0;top:${s?170:500}px;text-align:center">${G('REAL AGE','#00A57C')}${G('BODY AGE','#E5302A')}</div>
+  <div class="vs" style="position:absolute;left:470px;top:${s?320:650}px;width:140px;height:140px;border-radius:50%;background:#0b1f17;color:#FFD60A;font-size:60px;font-weight:900;display:flex;align-items:center;justify-content:center">VS</div>
+  <div class="fc" style="position:absolute;left:0;right:0;top:${s?640:980}px;text-align:center"><span class="lchip" style="background:var(--em);font-size:46px">👨‍👩‍👧 + FAMILY CONSULTATION</span></div>`));
+ return {el,upd(dt){popIn(q(el,'.t1'),dt);qa(el,'.gg').forEach((x,i)=>popIn(x,dt-OFF(it,0,.4)-i*.3));popIn(q(el,'.vs'),dt-OFF(it,0,.4)-.7);
+  qa(el,'.qm').forEach((x,i)=>x.style.transform=`scale(${1+.08*Math.sin(dt*6+i)})`);popIn(q(el,'.fc'),dt-OFF(it,1,1.8))}}};
+/* No gym · no travel · beginner OK */
+S.nosac=(it)=>{const s=SP(it);const R=[['🏋️','GYM','வேண்டாம்',0],['🚗','TRAVEL','வேண்டாம்',0],['🌱','BEGINNER','OK',1]];let c='';
+ R.forEach((r,i)=>c+=`<div class="rw lc" style="left:120px;top:${(s?60:420)+i*(s?250:290)}px;width:840px;height:${s?220:250}px;display:flex;align-items:center;padding:0 50px;gap:40px;border-color:${r[3]?'#00C896':'#E5302A'}">
+  <div style="font-size:120px">${r[0]}</div><div style="flex:1;font-size:66px;font-weight:900">${r[1]}</div>
+  <div class="mk" style="white-space:nowrap;font-size:50px;font-weight:900;color:${r[3]?'#00A57C':'#E5302A'}">${r[3]?'✓ ':'✕ '}${r[2]}</div></div>`);
+ const el=mk(stage(it,c));
+ return {el,upd(dt){qa(el,'.rw').forEach((x,i)=>{const t=dt-OFF(it,i,i*.7);x.style.opacity=clamp(t/.08);x.style.transform=`translateX(${(1-ease(t/.35))*-900}px)`;popIn(q(x,'.mk'),t-.25)})}}};
+/* Ad 3: we brought the gym to your home */
+S.homegym=(it)=>{const s=SP(it);const el=mk(stage(it,`<div class="ttl stroke t1" style="top:${s?40:270}px;font-size:${s?80:96}px">GYM → <span class="g">உங்க வீட்டுக்கே</span></div>
+  <div class="hs" style="position:absolute;left:300px;top:${s?200:560}px;font-size:480px;line-height:1">🏠</div>
+  <div class="db" style="position:absolute;left:430px;top:${s?380:740}px;font-size:200px">🏋️</div>
+  <div class="ch" style="position:absolute;left:0;right:0;top:${s?720:1120}px;text-align:center"><span class="lchip" style="background:var(--em);font-size:50px">🏠 FROM HOME · 📹 ZOOM</span></div>`));
+ return {el,upd(dt){popIn(q(el,'.t1'),dt);popIn(q(el,'.hs'),dt-.1,.4);const d=q(el,'.db');const t=dt-OFF(it,0,.5);const p=ease(t/.6);d.style.opacity=clamp(t/.05);
+  d.style.transform=`translate(${lerp(-520,0,p)}px,${lerp(-380,0,p)-Math.sin(p*Math.PI)*160}px) rotate(${(1-p)*-60}deg) scale(${lerp(.6,.8,p)})`;popIn(q(el,'.ch'),dt-OFF(it,1,1.3))}}};
+/* Ad 3: no equipment, body weight is enough */
+S.bodyweight=(it)=>{const s=SP(it);const el=mk(stage(it,`
+  <div class="a lc" style="left:80px;top:${s?120:480}px;width:430px;height:470px;display:flex;flex-direction:column;align-items:center;justify-content:center;border-color:#E5302A">
+   <div style="font-size:180px;filter:grayscale(1)">🏋️</div><div style="font-size:50px;font-weight:900">EQUIPMENT</div><div class="xm" style="font-size:56px">✕ வேண்டாம்</div></div>
+  <div class="b lc" style="left:570px;top:${s?120:480}px;width:430px;height:470px;display:flex;flex-direction:column;align-items:center;justify-content:center">
+   <div style="font-size:180px">💪</div><div style="font-size:50px;font-weight:900">BODY WEIGHT</div><div class="ok" style="font-size:56px">✓ போதும்</div></div>`));
+ return {el,upd(dt){popIn(q(el,'.a'),dt-.05);popIn(q(el,'.b'),dt-OFF(it,0,1.2));q(el,'.b').style.boxShadow=`0 0 0 ${8*Math.abs(Math.sin(dt*4))}px rgba(0,200,150,.35),0 24px 50px rgba(0,60,40,.14)`}}};
+/* Price over the face: ₹399 struck -> ₹99 gold ticket (face stays visible) */
+S.ticket=(it)=>{const el=mk(`<div class="tk" style="position:absolute;left:150px;top:${it.y||150}px;width:780px;height:330px;border-radius:36px;background:linear-gradient(135deg,#FFE27A,#FFC21A 55%,#E39A00);box-shadow:0 26px 60px rgba(120,80,0,.35);border:6px dashed rgba(90,60,0,.45);display:flex;flex-direction:column;align-items:center;justify-content:center;color:#1a1200">
+  <div style="font-size:40px;font-weight:900;letter-spacing:3px">🎟️ 5-DAY LIVE FITNESS</div>
+  <div style="display:flex;align-items:center;gap:40px;margin-top:6px"><div class="old" style="position:relative;font-size:92px;font-weight:900;color:#7a5a00">₹399<div class="ln" style="position:absolute;left:-10px;top:50%;height:12px;background:#E5302A;border-radius:6px"></div></div>
+  <div class="nw" style="font-size:150px;font-weight:900;font-family:A,M;color:#0b1f17">₹99</div></div>
+  <div class="nb" style="font-size:34px;font-weight:900;color:#5a4300">NEXT BATCH ₹399</div></div>`);
+ return {el,upd(dt){const k=q(el,'.tk');k.style.transform=`scale(${pop(dt,.35)}) rotate(${-2+Math.sin(dt*2)*1.2}deg)`;
+  q(el,'.ln').style.width=ease((dt-OFF(it,0,.5))/.25)*220+'px';popIn(q(el,'.nw'),dt-OFF(it,1,.9),.35);popIn(q(el,'.nb'),dt-OFF(it,2,1.6))}}};
+/* Bonus chips (top, over the face) */
+S.bonus=(it)=>{let c='';(it.chips||[]).forEach((x,i)=>c+=`<div style="margin:14px 0"><span class="lchip bc" style="background:${x[1]||'#0b1f17'};color:${x[2]||'#fff'};font-size:${it.size||46}px;box-shadow:0 14px 30px rgba(0,0,0,.25)">${x[0]}</span></div>`);
+ const el=mk(`<div style="position:absolute;left:0;right:0;top:${it.y||170}px;text-align:center">${c}</div>`);
+ return {el,upd(dt){qa(el,'.bc').forEach((x,i)=>{const t=dt-OFF(it,i,i*.6);x.style.opacity=clamp(t/.06);x.style.display='inline-block';x.style.transform=`translateX(${(1-ease(t/.35))*(i%2?900:-900)}px)`})}}};
+/* Light end card: Trichy Fit Club */
+S.fitend=(it)=>{const el=mk(`<div class="stage full" style="display:flex;flex-direction:column;align-items:center;justify-content:center"><div class="grid"></div><div class="glow" style="top:300px"></div>
+  <div class="e1" style="font-size:56px;font-weight:900;color:#00A57C;letter-spacing:4px;z-index:2">COACH PRADHEESH</div>
+  <div class="e2" style="font-size:118px;font-weight:900;color:#0b1f17;line-height:1;margin:16px 0;z-index:2;text-align:center">TRICHY<br>FIT CLUB</div>
+  <div class="e3" style="font-size:54px;font-weight:900;color:#0b1f17;z-index:2">2027-ஐ <span style="color:#00A57C">FIT</span>-ஆ Start பண்ணுங்க</div>
+  <div class="e4" style="margin-top:46px;z-index:2;display:flex;align-items:center;gap:30px"><span style="font-size:80px;font-weight:900;color:#9a8a6a;text-decoration:line-through;text-decoration-color:#E5302A;text-decoration-thickness:10px">₹399</span><span style="font-size:170px;font-family:A,M;color:#0b1f17">₹99</span></div>
+  <div class="e5" style="margin-top:30px;z-index:2;padding:34px 80px;border-radius:999px;background:#FFC21A;color:#1a1200;font-weight:900;font-size:76px">👉 BOOK NOW</div>
+  <div class="e6" style="margin-top:40px;z-index:2;font-size:38px;font-weight:800;color:#33504a">challenge.coachpradheesh.in/fitclub</div>
+  <div class="e7" style="margin-top:22px;z-index:2;font-size:38px;font-weight:900;color:#0b1f17">🎁 21-DAY FAMILY TRACKER · 💬 WHATSAPP GROUP</div></div>`);
+ return {el,upd(dt){['.e1','.e2','.e3','.e4','.e5','.e6','.e7'].forEach((k,i)=>popIn(q(el,k),dt-.1-i*.16));const b=q(el,'.e5');const pl=(dt*1.3)%1;
+  b.style.transform=`scale(${pop(dt-1.06)*(1+.04*Math.sin(dt*7))})`;b.style.boxShadow=`0 0 0 ${pl*40}px rgba(255,194,26,${.6*(1-pl)}),0 20px 50px rgba(120,80,0,.3)`}}};
+
+function drawCap(t){let c=null;for(const x of TL.captions){if(t>=x.t0&&t<x.t1){c=x;break}}
+ if(!c||c.pos=='none'){capEl.style.display='none';curCap=null;return}
+ capEl.style.display='flex';capEl.className='stroke'+(c.pos?' '+c.pos:'');
+ if(curCap!==c){capEl.innerHTML=c.words.map(w=>`<span>${w}</span>`).join('');curCap=c}
+ const sp=[...capEl.children];const n=sp.length;const dur=(c.t1-c.t0);
+ sp.forEach((s,i)=>{const ws=c.t0+dur*i/n*0.8;const dt=t-ws;const vis=dt>=0;s.style.opacity=vis?1:0;const em=(c.hl||[]).includes(i);
+  s.style.color=em?(c.col||'#00C896'):'#FFFFFF';const L=c.words.join(' ').length;const bs=(c.pos=='split'?.8:(c.pos=='hi'?.9:1))*(L>26?.78:(L>20?.88:1))*(/[\u0B80-\u0BFF]/.test(c.words.join(''))?.9:1);s.style.fontSize=(em?102:86)*bs+'px';
+  s.style.transform=`scale(${vis?pop(dt,.22):0}) rotate(${em?-2:0}deg)`});}
+const OVL=['text','cta','badge','flash','vid','ticket','bonus'];
+function init(tl){TL=tl;for(const it of TL.items){const b=S[it.type](it);b.el.style.zIndex=it.type=='flash'?30:(['endcard','fitend'].includes(it.type)?5:(OVL.includes(it.type)?3:1));els.push([it,b])}}
+function setT(t){let any=false,hideCap=false;
+ for(const [it,b] of els){const on=t>=it.t0&&t<it.t1;b.el.style.display=on?'block':'none';
+  if(on){any=true;const dt=t-it.t0;b.upd(dt,it,t);const inn=q(b.el,'.inner');
+   if(inn){const bs=it.layout=='split'?(it.sc||0.78):1;inn.style.transformOrigin=it.layout=='split'?'540px 0px':'540px 420px';inn.style.transform=`scale(${bs*(1+.05*dt/(it.t1-it.t0))})`;q(b.el,'.grid').style.transform=`translateY(${(dt*30)%90}px)`;
+    const fl=q(b.el,'.flash');fl.style.opacity=.5*(1-clamp(dt/.1));
+    const out=clamp((it.t1-t)/.12);b.el.style.transform=`translateX(${(1-out)*-80}px)`}
+   if(['text','cta','badge','ticket','bonus'].includes(it.type))b.el.style.opacity=clamp((it.t1-t)/.12);
+   if(it.nocap)hideCap=true}}
+ drawCap(t);if(hideCap)capEl.style.display='none';return any||capEl.style.display!='none'}
+window.init=init;window.setT=setT;
+</script></body></html>
