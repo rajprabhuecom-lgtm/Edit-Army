@@ -72,3 +72,8 @@ Output: `final/balaji_bhavani_meta_ad_v4.mp4` (45.8 s, 1080x1920, −14 LUFS).
 
 ## v5 (10 Dec) — real coach footage on the coach line
 Only change from v4: the "இவங்க தான் Coach Prabha" line (VO 27.20–30.09) now shows the coach talking to members (client clip v_1105, 9–13 s), instead of the signboard. Handheld drift is tracked so the crop stays steady; the TV logo is masked around his face and the wall posters are blurred, so no brand shows. Output: `final/balaji_bhavani_meta_ad_v5.mp4`.
+
+## v6 (11 Dec) — client's two image swaps
+- 0:11 ("NOT JUST A NUMBER", VO 13.00–15.95): desk clip → client's body-composition image as a slow pan from coach to screen.
+- 0:27 ("EXCLUSIVE OFFER", VO 33.15–34.60): desk clip → client's wellness-coach image, "Nutrition Club" sign and leaf logo removed.
+Image tops softly extended so faces sit below the badges. Nothing else changed. Output: `final/balaji_bhavani_meta_ad_v6.mp4`.
