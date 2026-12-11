@@ -69,6 +69,13 @@ Built so far in the overlay engine (see the doc **B-ROLL ANIMATION ENGINE**):
 | `bastack` (v7) | Full card: real client before/after photos slam in and stack on cue, optional count-up chip, results-vary footer |
 | `bagrid` (v7) | Full card: wall of real client before/after photos popping in (grid), results-vary footer |
 | `end2` (v7) | Generic end card (all lines as params) |
+| `hello`, `year` (v8) | Location greeting; 2026 struck through, then flips to 2027 |
+| `pills`, `watch`, `scale` (v8) | Benefit pills; "watch till the end" bar; scale count-down + NOT JUST A NUMBER stamp |
+| `point` (v8) | Numbered 01/03 point card with tick, over matching B-roll |
+| `polaroids`, `stats` (v8) | Paper scene: fanned before/after photo cards; counters + fast before/after card carousel |
+| `strike`, `tag` (v8) | Struck-through myths list; single benefit pill with tick |
+| `coach`, `venue` (v8) | Coach portrait card + name plate; venue photo card + location plate |
+| `offer`, `cta`, `end` (v8) | Offer ticket with seat dots + FREE stamp; BOOK NOW button tap; editorial end card |
 | voiceover base (v7) | `engine/v7-voiceover-ad/base.py`: builds the picture track from real clips/photos on the VO timeline when there is no talking head |
 | comp FX (v6) | `spot` spotlight hook, `shake`, `glitch`, `whip` pan, `grid` grid-dive (in `engine/v6-weight-loss/comp.py`) |
  

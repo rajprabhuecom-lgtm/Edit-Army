@@ -33,6 +33,7 @@ engine/
   v6-weight-loss/              Dr. Mathan Muthu (21 Nov 2026): v5 + new scenes stuck calflip journey beforeafter nameplate
                                offer leak + client endcard; comp.py FX: spotlight shake glitch whip grid-dive
   v7-voiceover-ad/             Go Natural, Erode Bhavani (9 Dec 2026): voiceover + real centre clips (base.py), new scenes vs ticks stats guarantee seats bastack end2
+  v8-editorial-ad/             Coach Maheswari, Trichy (11 Dec 2026): cream/coral editorial look, karaoke captions, coral wipes, original groove BGM
 videos/                        One folder per video (see videos/README.md)
 ```
 
