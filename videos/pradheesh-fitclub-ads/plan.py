@@ -30,12 +30,12 @@ CLUB74 = [
       gfx=[('badge', 189.96, 191.72, {'html': '🏃 TRICHY FIT CLUB', 'y': 240, 'bg': 'var(--em)', 'fg': '#04110c', 'size': 64})]),
  dict(take=(c74, 196.38, 202.02), cap=[(196.38, 199.50, [['^5 DAYS', 'EVENING', '^6 TO 7']]), (199.50, 202.02, [['*ZOOM-ல', 'LIVE', 'SESSION'], ['CONDUCT', 'பண்றோம்']])],
       vis=[('days5', 'full', 196.38, 236.95, dict(cues=[196.60, 198.70, 200.20]))]),
- dict(take=(c74, 236.96, 238.70), cap=[(236.96, 238.70, [['உங்க', '*வீட்டுல', 'இருந்தே'], ['ATTEND', 'பண்ணலாம்']])],
-      gfx=[('badge', 236.96, 238.70, {'html': '🏠 வீட்டுல இருந்தே', 'y': 240, 'bg': 'var(--yl)', 'fg': '#000', 'size': 64})]),
+ dict(take=(c74, 236.90, 238.70), cap=[(236.90, 238.70, [['உங்க', '*வீட்டுல', 'இருந்தே'], ['ATTEND', 'பண்ணலாம்']])],
+      gfx=[('badge', 236.90, 238.70, {'html': '🏠 வீட்டுல இருந்தே', 'y': 240, 'bg': 'var(--yl)', 'fg': '#000', 'size': 64})]),
 ]
 SHARED = [
- dict(take=(c74, 282.17, 285.86), cap=[(282.17, 285.86, [['நான்', '*LIVE-ஆ'], ['உங்க', 'கூட', 'இருப்பேன்']])],
-      gfx=[('badge', 282.17, 285.86, {'html': '🔴 LIVE · COACH PRADHEESH', 'y': 240, 'bg': 'var(--rd)', 'fg': '#fff', 'size': 54})]),
+ dict(take=(c74, 283.80, 285.86), cap=[(283.80, 285.86, [['நான்', '*LIVE-ஆ'], ['உங்க', 'கூட', 'இருப்பேன்']])],
+      gfx=[('badge', 283.80, 285.86, {'html': '🔴 LIVE · COACH PRADHEESH', 'y': 240, 'bg': 'var(--rd)', 'fg': '#fff', 'size': 54})]),
  dict(take=(c74, 285.86, 290.50), cap=[(285.86, 290.50, [['உங்க', '^EVERY MOVE-யும்'], ['NOTICE', 'பண்ணி'], ['*CORRECTION', 'பண்ணுவோம்']])],
       vis=[('zoomgrid', 'full', 285.86, 290.50, dict())]),
  dict(take=(c74, 311.40, 315.00), cap=[(311.40, 315.00, [['உங்கள', 'மாதிரியே'], ['நிறைய', 'திருச்சில', 'இருக்குற'], ['*PEOPLE-உம்', 'அங்க', 'இருப்பாங்க']])],
@@ -58,7 +58,7 @@ SHARED = [
  dict(take=(c74, 455.00, 458.20), cap=[(455.00, 456.50, [['FITNESS ZOOM LINK']]), (456.50, 458.20, [['*WHATSAPP', 'GROUP-ல'], ['SEND', 'பண்ணிடுவோம்']])],
       vis=[('wagroup', 'full', 455.00, 456.50, dict(cues=[0, 0]))],
       gfx=[('bonus', 456.50, 458.20, {'y': 190, 'chips': [['💬 ZOOM LINK → WHATSAPP GROUP', '#25D366', '#04110c']], 'cues': [0.0]})]),
- dict(take=(c74, 489.92, 492.60), cap=[(489.92, 491.35, [['^2027', 'நம்ம', 'எல்லாருமே']]), (491.35, 492.60, [['*FIT-ஆ', 'START', 'பண்ணுவோம்!']])],
+ dict(take=(c74, 489.80, 492.60), cap=[(489.80, 491.35, [['^2027', 'நம்ம', 'எல்லாருமே']]), (491.35, 492.60, [['*FIT-ஆ', 'START', 'பண்ணுவோம்!']])],
       vis=[('card', 'full', 458.25, 491.35, dict(lines=[['2027', 220, '#00A57C'], ['நம்ம எல்லாருமே 💪', 72]], top=520))],
       gfx=[('badge', 491.35, 492.60, {'html': '💪 2027 FIT-ஆ START!', 'y': 240, 'bg': 'var(--em)', 'fg': '#04110c', 'size': 60})]),
 ]
@@ -85,7 +85,7 @@ AD_LINES = {
        gfx=[('text', 66.90, 70.38, {'html': '👥 <span class="g">GROUP</span> இருந்தா<br>நீங்களே எழுந்துருவீங்க', 'y': 210, 'size': 80})]),
  ] + CLUB74,
  'ad3': [
-  dict(take=(c76, 30.90, 37.22), cap=[(30.90, 35.08, [['திருச்சில'], ['*GYM FEES', 'கட்டிட்டு'], ['ஒரு', 'மாசம்', 'கூட']]), (35.08, 37.22, [['!CORRECT-ஆ', 'போக', 'முடியலைன்னு'], ['FEEL', 'பண்றீங்களா?']])],
+  dict(take=(c76, 31.45, 37.22), cap=[(31.45, 35.08, [['திருச்சில'], ['*GYM FEES', 'கட்டிட்டு'], ['ஒரு', 'மாசம்', 'கூட']]), (35.08, 37.22, [['!CORRECT-ஆ', 'போக', 'முடியலைன்னு'], ['FEEL', 'பண்றீங்களா?']])],
        vis=[('receipt', 'full', 35.00, 37.95, dict(cues=[35.90]))],
        gfx=[('badge', 33.10, 35.00, {'html': '💸 GYM FEES', 'y': 240, 'bg': 'var(--yl)', 'fg': '#000', 'size': 66})]),
   TOG,
@@ -113,7 +113,7 @@ HOP = 0.01
 rms = np.sqrt(np.convolve(aud ** 2, np.ones(int(0.02 * SR)) / (0.02 * SR), 'same')[::int(HOP * SR)] + 1e-10)
 db = 20 * np.log10(rms)
 EDGE_WARN = []
-HARD_STARTS = {135.90}                                   # verified by ear: cut sits in the dip between two words
+HARD_STARTS = {135.90, 236.90, 489.80, round((14860 + 2836) / 30 + 31.45, 2)}   # joined-source times; the last is C0076 31.45                                   # verified by ear: cut sits in the dip between two words
 def speech_runs(a, b, gap=0.30, pre=0.07, post=0.12):
     """Speech inside a take, with sharp edges: a word that starts before a / ends after b is followed outward to
     its real onset / decay (up to 0.6 s), and padding only ever covers silence, so no word is clipped and no
