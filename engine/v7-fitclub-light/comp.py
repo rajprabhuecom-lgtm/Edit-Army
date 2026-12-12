@@ -15,11 +15,31 @@ lut_r = np.clip(curve(np.minimum(1, x * 1.035 + 0.01)) * 255, 0, 255).astype(np.
 LUT = np.dstack([lut_b, lut_g, lut_r]).reshape(256, 1, 3)
 CX, CY = 540, 880 # face centre (keyed Sony frames) for the gentle whole-frame drift
 SPLIT_Y, CROP_Y0 = 864, 430
+# ---------- warm cinematic grade (default, GRADE=warm) ----------
+# Matches the warm interior reference look: peach highlights, slightly cooled/denser shadows, gentle S-curve,
+# +8% saturation, soft vignette. Curves are the same control points as the tested ffmpeg `curves` filter.
+from scipy.interpolate import PchipInterpolator
+def _lut(pts):
+    xs, ys = zip(*pts); return np.clip(PchipInterpolator(xs, ys)(x) * 255, 0, 255).astype(np.uint8)
+WARM = np.dstack([_lut([(0, .03), (.25, .19), (.5, .44), (.75, .70), (1, .88)]),     # B
+                  _lut([(0, .015), (.25, .22), (.5, .50), (.75, .77), (1, .95)]),    # G
+                  _lut([(0, .03), (.25, .26), (.5, .55), (.75, .81), (1, .99)])]).reshape(256, 1, 3)  # R
+_yy, _xx = np.mgrid[0:H, 0:W].astype(np.float32)
+VIG = (1 - 0.22 * np.clip(((_xx - W / 2) / (W * 0.80)) ** 2 + ((_yy - H * 0.45) / (H * 0.70)) ** 2, 0, 1.3))[..., None]
+GRADE = os.environ.get('GRADE', 'warm')
 def grade(f):
-    """Neutral grade for the keyed light backdrop: no warm LUT (it turned the white backdrop beige),
-    just +5% saturation and a light unsharp mask on the 4K-downscaled footage."""
-    hsv = cv2.cvtColor(f, cv2.COLOR_BGR2HSV); hsv[..., 1] = np.clip(hsv[..., 1] * 1.05, 0, 255).astype(np.uint8)
-    g = cv2.cvtColor(hsv, cv2.COLOR_HSV2BGR)
+    """GRADE=warm: warm cinematic look (curves + contrast + saturation + vignette) and a light unsharp mask.
+    GRADE=neutral: the v7 light-backdrop look (+5% saturation only)."""
+    if GRADE == 'warm':
+        g = cv2.LUT(f, WARM).astype(np.float32)
+        g = (g - 128) * 1.07 + 128                                  # contrast
+        hsv = cv2.cvtColor(np.clip(g, 0, 255).astype(np.uint8), cv2.COLOR_BGR2HSV)
+        hsv[..., 1] = np.clip(hsv[..., 1] * 1.08, 0, 255).astype(np.uint8)
+        g = cv2.cvtColor(hsv, cv2.COLOR_HSV2BGR).astype(np.float32) * VIG
+        g = np.clip(g, 0, 255).astype(np.uint8)
+    else:
+        hsv = cv2.cvtColor(f, cv2.COLOR_BGR2HSV); hsv[..., 1] = np.clip(hsv[..., 1] * 1.05, 0, 255).astype(np.uint8)
+        g = cv2.cvtColor(hsv, cv2.COLOR_HSV2BGR)
     bl = cv2.GaussianBlur(g, (0, 0), 1.2)
     return cv2.addWeighted(g, 1.25, bl, -0.25, 0)
 def zoom(f, z):

@@ -31,12 +31,29 @@ def key_frame(rgb, lo=14.0, hi=42.0, spill=0.9, choke=0):
     out = np.stack([r, g2, b], -1)
     return out, a[..., None]
 
+def interior_comp(fg, al, bg):
+    """Composite for a warm interior plate: lift the subject's midtones, add a soft key light on the head,
+    keep the plate 10% darker than the subject, and wrap a little blurred plate light round the edges."""
+    import cv2
+    H, W = al.shape[:2]
+    yy, xx = np.mgrid[0:H, 0:W].astype(np.float32)
+    rows = np.where(al[..., 0].max(1) > 0.5)[0]; top = rows.min() if len(rows) else 400
+    key = 1 + 0.16 * np.exp(-(((xx - W / 2) / 330) ** 2 + ((yy - (top + 260)) / 380) ** 2))
+    fgl = 255 * (np.clip(fg, 0, 255) / 255) ** 0.88 * key[..., None]
+    b = bg * 0.90
+    bb = cv2.GaussianBlur(b, (0, 0), 18); ab = cv2.GaussianBlur(al[..., 0], (0, 0), 10)[..., None]
+    wrap = np.clip((1 - ab) * al, 0, 1) * 0.4
+    out = fgl * al + b * (1 - al)
+    return out * (1 - wrap) + bb * wrap
+
 def main():
     p = argparse.ArgumentParser()
     p.add_argument('--bg', required=True); p.add_argument('--w', type=int, default=1080)
     p.add_argument('--h', type=int, default=1920); p.add_argument('--lo', type=float, default=14)
     p.add_argument('--hi', type=float, default=42)
     p.add_argument('--alpha-out', help='write RGBA instead of compositing', action='store_true')
+    p.add_argument('--look', choices=['plain', 'interior'], default='plain',
+                   help='interior: subject midtone lift + soft key light on the head, background -10%%, light wrap')
     a = p.parse_args()
     W, H = a.w, a.h
     bg = np.asarray(Image.open(a.bg).convert('RGB').resize((W, H))).astype(np.float32)
@@ -47,6 +64,8 @@ def main():
         if len(buf) < n: break
         fr = np.frombuffer(buf, np.uint8).reshape(H, W, 3)
         fg, al = key_frame(fr, a.lo, a.hi)
+        if a.look == 'interior' and not a.alpha_out:
+            out.write(interior_comp(fg, al, bg).clip(0, 255).astype(np.uint8).tobytes()); continue
         if a.alpha_out:
             out.write(np.concatenate([fg, al * 255], -1).clip(0, 255).astype(np.uint8).tobytes())
         else:

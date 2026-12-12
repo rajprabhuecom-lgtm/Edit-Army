@@ -29,13 +29,13 @@ CLUB74 = [
  dict(take=(c74, 189.96, 191.72), cap=[(189.96, 191.72, [['அதுக்காகத்தான்'], ['இந்த', '*திருச்சி', '*FIT CLUB']])],
       gfx=[('badge', 189.96, 191.72, {'html': '🏃 TRICHY FIT CLUB', 'y': 240, 'bg': 'var(--em)', 'fg': '#04110c', 'size': 64})]),
  dict(take=(c74, 196.38, 202.02), cap=[(196.38, 199.50, [['^5 DAYS', 'EVENING', '^6 TO 7']]), (199.50, 202.02, [['*ZOOM-ல', 'LIVE', 'SESSION'], ['CONDUCT', 'பண்றோம்']])],
-      vis=[('days5', 'full', 196.38, 202.02, dict(cues=[196.60, 198.70, 200.20]))]),
+      vis=[('days5', 'full', 196.38, 236.95, dict(cues=[196.60, 198.70, 200.20]))]),
  dict(take=(c74, 236.96, 238.70), cap=[(236.96, 238.70, [['உங்க', '*வீட்டுல', 'இருந்தே'], ['ATTEND', 'பண்ணலாம்']])],
       gfx=[('badge', 236.96, 238.70, {'html': '🏠 வீட்டுல இருந்தே', 'y': 240, 'bg': 'var(--yl)', 'fg': '#000', 'size': 64})]),
 ]
 SHARED = [
- dict(take=(c74, 282.96, 285.86), cap=[(282.96, 285.86, [['நான்', '*LIVE-ஆ'], ['உங்க', 'கூட', 'இருப்பேன்']])],
-      gfx=[('badge', 282.96, 285.86, {'html': '🔴 LIVE · COACH PRADHEESH', 'y': 240, 'bg': 'var(--rd)', 'fg': '#fff', 'size': 54})]),
+ dict(take=(c74, 282.17, 285.86), cap=[(282.17, 285.86, [['நான்', '*LIVE-ஆ'], ['உங்க', 'கூட', 'இருப்பேன்']])],
+      gfx=[('badge', 282.17, 285.86, {'html': '🔴 LIVE · COACH PRADHEESH', 'y': 240, 'bg': 'var(--rd)', 'fg': '#fff', 'size': 54})]),
  dict(take=(c74, 285.86, 290.50), cap=[(285.86, 290.50, [['உங்க', '^EVERY MOVE-யும்'], ['NOTICE', 'பண்ணி'], ['*CORRECTION', 'பண்ணுவோம்']])],
       vis=[('zoomgrid', 'full', 285.86, 290.50, dict())]),
  dict(take=(c74, 311.40, 315.00), cap=[(311.40, 315.00, [['உங்கள', 'மாதிரியே'], ['நிறைய', 'திருச்சில', 'இருக்குற'], ['*PEOPLE-உம்', 'அங்க', 'இருப்பாங்க']])],
@@ -59,7 +59,7 @@ SHARED = [
       vis=[('wagroup', 'full', 455.00, 456.50, dict(cues=[0, 0]))],
       gfx=[('bonus', 456.50, 458.20, {'y': 190, 'chips': [['💬 ZOOM LINK → WHATSAPP GROUP', '#25D366', '#04110c']], 'cues': [0.0]})]),
  dict(take=(c74, 489.92, 492.60), cap=[(489.92, 491.35, [['^2027', 'நம்ம', 'எல்லாருமே']]), (491.35, 492.60, [['*FIT-ஆ', 'START', 'பண்ணுவோம்!']])],
-      vis=[('card', 'full', 489.92, 491.35, dict(lines=[['2027', 220, '#00A57C'], ['நம்ம எல்லாருமே 💪', 72]], top=520))],
+      vis=[('card', 'full', 458.25, 491.35, dict(lines=[['2027', 220, '#00A57C'], ['நம்ம எல்லாருமே 💪', 72]], top=520))],
       gfx=[('badge', 491.35, 492.60, {'html': '💪 2027 FIT-ஆ START!', 'y': 240, 'bg': 'var(--em)', 'fg': '#04110c', 'size': 60})]),
 ]
 AD_LINES = {
@@ -70,8 +70,8 @@ AD_LINES = {
   TOG,
   dict(take=(c74, 123.40, 127.30), cap=[(123.40, 125.40, [['நீங்க', '!FAIL', 'ஆனதுக்கு', 'காரணம்']]), (125.40, 127.30, [['^CONSISTENCY', 'இல்லாததால', 'இல்ல']])],
        vis=[('card', 'full', 123.40, 127.30, dict(emoji='🤔', lines=[['FAIL ஆனதுக்கு காரணம்', 72], ['<span style="color:#E5302A">CONSISTENCY</span> இல்ல ✕', 80]], cues=[0.1, 1.9]))]),
-  dict(take=(c74, 136.10, 138.60), cap=[(136.10, 138.60, [['நீங்க', '*தனியா', 'பண்றதால', 'தான்']])],
-       gfx=[('text', 136.10, 154.00, {'html': '<span class="r">தனியா</span> ✕<br><span class="g">COACH</span> கூட ✓', 'y': 200, 'size': 104})]),
+  dict(take=(c74, 135.90, 138.60), cap=[(135.90, 138.60, [['நீங்க', '*தனியா', 'பண்றதால', 'தான்']])],
+       gfx=[('text', 135.90, 154.00, {'html': '<span class="r">தனியா</span> ✕<br><span class="g">COACH</span> கூட ✓', 'y': 200, 'size': 104})]),
   dict(take=(c74, 149.44, 154.00), cap=[(149.44, 151.70, [['ஒரு', '*TRAINED COACH'], ['உங்க', 'கூடவே', 'இருந்தா']]), (151.70, 154.00, [['நீங்க', '^CONSISTENTLY', 'FOLLOW', 'பண்ணலாம்']])]),
  ] + CLUB74,
  'ad2': [
@@ -80,13 +80,13 @@ AD_LINES = {
   TOG,
   dict(take=(c75, 49.00, 51.80), cap=[(49.00, 51.80, [['அந்த', 'நாள்', 'ஏன்'], ['^வரலைன்னு', 'தெரியுமா?']])],
        gfx=[('badge', 49.00, 51.80, {'html': '🤔 அந்த நாள் ஏன் வரல?', 'y': 240, 'bg': 'var(--yl)', 'fg': '#000', 'size': 62})]),
-  dict(take=(c75, 63.60, 70.38), cap=[(63.60, 66.90, [['காலைல', '^ALARM', 'அடிச்சோனே'], ['எழுப்ப', '!ஆளில்ல']]), (66.90, 70.38, [['ஆனா', 'உங்க', 'கூட'], ['ஒரு', '*GROUP', 'இருந்தா'], ['நீங்களே', 'எந்திருச்சு', 'வந்துருவீங்க']])],
-       vis=[('alarm', 'full', 63.60, 66.90, dict(cues=[64.40, 65.20, 65.84]))],
+  dict(take=(c75, 62.78, 70.38), cap=[(62.78, 66.90, [['காலைல', '^ALARM', 'அடிச்சோனே'], ['எழுப்ப', '!ஆளில்ல']]), (66.90, 70.38, [['ஆனா', 'உங்க', 'கூட'], ['ஒரு', '*GROUP', 'இருந்தா'], ['நீங்களே', 'எந்திருச்சு', 'வந்துருவீங்க']])],
+       vis=[('alarm', 'full', 62.78, 66.90, dict(cues=[64.40, 65.20, 65.84]))],
        gfx=[('text', 66.90, 70.38, {'html': '👥 <span class="g">GROUP</span> இருந்தா<br>நீங்களே எழுந்துருவீங்க', 'y': 210, 'size': 80})]),
  ] + CLUB74,
  'ad3': [
-  dict(take=(c76, 31.48, 37.22), cap=[(31.48, 35.08, [['திருச்சில'], ['*GYM FEES', 'கட்டிட்டு'], ['ஒரு', 'மாசம்', 'கூட']]), (35.08, 37.22, [['!CORRECT-ஆ', 'போக', 'முடியலைன்னு'], ['FEEL', 'பண்றீங்களா?']])],
-       vis=[('receipt', 'full', 35.00, 37.30, dict(cues=[35.90]))],
+  dict(take=(c76, 30.90, 37.22), cap=[(30.90, 35.08, [['திருச்சில'], ['*GYM FEES', 'கட்டிட்டு'], ['ஒரு', 'மாசம்', 'கூட']]), (35.08, 37.22, [['!CORRECT-ஆ', 'போக', 'முடியலைன்னு'], ['FEEL', 'பண்றீங்களா?']])],
+       vis=[('receipt', 'full', 35.00, 37.95, dict(cues=[35.90]))],
        gfx=[('badge', 33.10, 35.00, {'html': '💸 GYM FEES', 'y': 240, 'bg': 'var(--yl)', 'fg': '#000', 'size': 66})]),
   TOG,
   dict(take=(c76, 84.00, 87.20), cap=[(84.00, 87.20, [['GYM-ல', 'பிரச்சனை'], ['!FEES', 'கிடையாது']])],
@@ -95,7 +95,7 @@ AD_LINES = {
   dict(take=(c76, 113.12, 115.95), cap=[(113.12, 115.95, [['அதனாலதான்', '*GYM-ஐ'], ['உங்க', '*வீட்டுக்கே'], ['கொண்டு', 'வந்தோம்']])],
        vis=[('homegym', 'split', 113.12, 115.95, dict(cues=[113.94, 114.80]))]),
   dict(take=(c76, 145.00, 148.70), cap=[(145.00, 148.70, [['இந்த', '*திருச்சி', '*FIT CLUB-ல'], ['^5 DAYS', 'EVENING', '^6 TO 7']])],
-       vis=[('days5', 'full', 145.00, 148.70, dict(cues=[146.68, 147.60, 148.10]))]),
+       vis=[('days5', 'full', 145.00, 149.40, dict(cues=[146.68, 147.60, 148.10]))]),
   dict(take=(c76, 156.40, 159.30), cap=[(156.40, 159.30, [['*ZOOM-ல', 'LIVE-ஆ'], ['FITNESS', 'SESSION'], ['CONDUCT', 'பண்றோம்']])],
        gfx=[('badge', 156.40, 159.30, {'html': '📹 ZOOM · LIVE 🔴', 'y': 240, 'bg': '#2D8CFF', 'fg': '#fff', 'size': 64})]),
   dict(take=(c76, 173.12, 176.30), cap=[(173.12, 176.30, [['உங்களுக்கு', '!EQUIPMENT-ஏ', 'வேண்டாம்'], ['*BODY WEIGHT-ஏ', 'போதும்']])],
@@ -112,7 +112,13 @@ aud = np.frombuffer(wf.readframes(wf.getnframes()), np.int16).astype(np.float32)
 HOP = 0.01
 rms = np.sqrt(np.convolve(aud ** 2, np.ones(int(0.02 * SR)) / (0.02 * SR), 'same')[::int(HOP * SR)] + 1e-10)
 db = 20 * np.log10(rms)
+EDGE_WARN = []
+HARD_STARTS = {135.90}                                   # verified by ear: cut sits in the dip between two words
 def speech_runs(a, b, gap=0.30, pre=0.07, post=0.12):
+    """Speech inside a take, with sharp edges: a word that starts before a / ends after b is followed outward to
+    its real onset / decay (up to 0.6 s), and padding only ever covers silence, so no word is clipped and no
+    neighbouring (practice) speech leaks in. Where speech is continuous across an edge, the cut snaps to the
+    deepest energy dip within 0.15 s and is reported in EDGE_WARN."""
     i0, i1 = int(a / HOP), int(b / HOP)
     loc = db[max(0, i0 - 300):i1 + 300]
     thr = np.percentile(loc, 12) + 11                     # room-tone floor + 11 dB
@@ -122,14 +128,33 @@ def speech_runs(a, b, gap=0.30, pre=0.07, post=0.12):
         if on[k]:
             j = k
             while j < len(on) and on[j]: j += 1
-            runs.append([a + k * HOP, a + j * HOP]); k = j
+            runs.append([i0 + k, i0 + j]); k = j
         else: k += 1
-    runs = [r for r in runs if r[1] - r[0] > 0.05]
+    runs = [r for r in runs if (r[1] - r[0]) * HOP > 0.05]
+    if not runs: return []
+    def dip(i): w = db[i - 15:i + 16]; return i - 15 + int(np.argmin(w))
+    if runs[0][0] == i0 and round(a, 2) not in HARD_STARTS:  # take starts inside a word: find its onset
+        k = i0
+        while k > i0 - 60 and db[k - 1] > thr: k -= 1
+        if db[k - 1] > thr: k = dip(i0); EDGE_WARN.append(('start', round(a, 2), round(k * HOP, 2)))
+        runs[0][0] = k
+    if runs[-1][1] == i1:                                 # take ends inside a word: follow its decay
+        k = i1
+        while k < i1 + 60 and db[k] > thr: k += 1
+        if db[k] > thr: k = dip(i1); EDGE_WARN.append(('end', round(b, 2), round(k * HOP, 2)))
+        runs[-1][1] = k
     merged = []
     for r in runs:
-        if merged and r[0] - merged[-1][1] < gap: merged[-1][1] = r[1]
+        if merged and (r[0] - merged[-1][1]) * HOP < gap: merged[-1][1] = r[1]
         else: merged.append(r)
-    return [[max(a - 0.08, s - pre), min(b + 0.15, e + post)] for s, e in merged]
+    out = []
+    for s0, e0 in merged:
+        s1 = s0
+        while s1 > s0 - int(pre / HOP) and db[s1 - 1] <= thr: s1 -= 1
+        e1 = e0
+        while e1 < e0 + int(post / HOP) and db[e1] <= thr: e1 += 1
+        out.append([s1 * HOP, e1 * HOP])
+    return out
 
 keep = []
 for f, a, b in TAKES:
@@ -167,6 +192,7 @@ MUSIC = [(0.0, s2o(TOG['take'][0](TOG['take'][2])), 'pulse'), (s2o(TOG['take'][0
 SFX_O = [(s2o(c74(402.28)), 'cash'), (s2o(c74(419.85)) - 0.02, 'hit'), (s2o(c74(419.85)) - 1.15, 'riser'), (s2o(LAST), 'hit')]
 
 def build():
+    for w in EDGE_WARN: print('  EDGE (continuous speech, snapped to dip):', w)
     os.makedirs(W + 'gfx', exist_ok=True); os.makedirs(W + 'audio', exist_ok=True)
     items = []; captions = []; sfx = list(SFX_O); blog = []
     for n, L in enumerate(LINES):
