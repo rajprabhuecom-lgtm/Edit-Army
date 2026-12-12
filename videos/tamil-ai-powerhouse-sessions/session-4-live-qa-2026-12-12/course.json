@@ -1,0 +1,235 @@
+{
+ "course": "Tamil AI Powerhouse · Session 4 · Live Q&A (12 Dec 2026)",
+ "source_video": "https://drive.google.com/file/d/1OZ-OhdvUxtbZh7EgxzETmBHmiZJQzHWt/view",
+ "lesson_count": 12,
+ "total_duration": "46:10",
+ "lessons": [
+  {
+   "lesson": 1,
+   "title": "Welcome: how this Q&A works and what to implement",
+   "subtitle": "Session 4 opening",
+   "description": "What this Q&A covers, why daily implementation matters, and the automations coming next.",
+   "file": "L01_welcome-how-this-q-a-works-and-what-to-implement.mp4",
+   "thumbnail": "L01_thumb.jpg",
+   "duration": "4:32",
+   "duration_s": 271.5,
+   "source_in": "0:22",
+   "source_out": "5:45",
+   "key_points": [
+    "Today: your implementation questions, answered live",
+    "Take action and get 10x support from the community",
+    "WhatsApp + VimanaOS + Claude are connected",
+    "Coming up: WhatsApp, Instagram and calendar automations",
+    "What we expect: consistency in implementation"
+   ]
+  },
+  {
+   "lesson": 2,
+   "title": "Member Q&A: build a WhatsApp welcome series with Claude",
+   "subtitle": "A jewellery shop example",
+   "description": "A member asks Claude for a warm daily welcome series for a gold shop's new customers, and approves it before anything is created.",
+   "file": "L02_member-q-a-build-a-whatsapp-welcome-series-with-.mp4",
+   "thumbnail": "L02_thumb.jpg",
+   "duration": "4:03",
+   "duration_s": 243.1,
+   "source_in": "5:55",
+   "source_out": "10:12",
+   "key_points": [
+    "Share your screen with your Claude chat open",
+    "Prompt: Create a welcome series for customers who buy from my gold shop",
+    "Tell it what to include: years in business, collections, why it helps",
+    "Write: create it here first, I will approve it",
+    "Result: a ready welcome sequence for new customers"
+   ]
+  },
+  {
+   "lesson": 3,
+   "title": "Make the prompt your own: your business, your language",
+   "subtitle": "Copy, change, approve",
+   "description": "How to turn the gold-shop prompt into one for your own business, and how to ask for Tamil-first messages.",
+   "file": "L03_make-the-prompt-your-own-your-business-your-lang.mp4",
+   "thumbnail": "L03_thumb.jpg",
+   "duration": "4:41",
+   "duration_s": 281.2,
+   "source_in": "10:12",
+   "source_out": "14:49",
+   "key_points": [
+    "Copy the prompt into Claude",
+    "Work that used to cost thousands, done just by speaking",
+    "Tell Claude what to change until you are happy",
+    "Following along? Type F in the chat",
+    "Add your WhatsApp community joining link to the messages",
+    "Want Tamil? Ask for about 80% Tamil and 20% English"
+   ]
+  },
+  {
+   "lesson": 4,
+   "title": "The 5-step plan: from welcome series to automation",
+   "subtitle": "Write it down",
+   "description": "The five steps every member follows: draft the series, finalise it, create templates in VimanaOS, give Claude the template IDs, then build the workflow.",
+   "file": "L04_the-5-step-plan-from-welcome-series-to-automatio.mp4",
+   "thumbnail": "L04_thumb.jpg",
+   "duration": "3:01",
+   "duration_s": 180.7,
+   "source_in": "14:49",
+   "source_out": "17:43",
+   "key_points": [
+    "Templates must be approved before they can be sent",
+    "1. Ask Claude for your welcome series",
+    "2. Evaluate and finalise the messages",
+    "3. Create the templates in VimanaOS",
+    "4. Give Claude the approved template IDs",
+    "5. Build the workflow: day 1, day 2, day 3 go out automatically"
+   ]
+  },
+  {
+   "lesson": 5,
+   "title": "Will my WhatsApp number get banned?",
+   "subtitle": "Member question",
+   "description": "Why sending through the official WhatsApp Business API keeps your number safe, and what is coming next on the green tick.",
+   "file": "L05_will-my-whatsapp-number-get-banned.mp4",
+   "thumbnail": "L05_thumb.jpg",
+   "duration": "2:10",
+   "duration_s": 130.2,
+   "source_in": "17:43",
+   "source_out": "19:47",
+   "key_points": [
+    "Will my WhatsApp number get banned?",
+    "We send through the official WhatsApp Business account",
+    "Green tick verification: covered in a coming session",
+    "Questions after class? Post them in the community channel"
+   ]
+  },
+  {
+   "lesson": 6,
+   "title": "Live: connect a custom domain to your VimanaOS website",
+   "subtitle": "A member fixes it on screen",
+   "description": "A member connects their own domain to a VimanaOS site: site settings, the domain hub, and connecting the custom domain.",
+   "file": "L06_live-connect-a-custom-domain-to-your-vimanaos-we.mp4",
+   "thumbnail": "L06_thumb.jpg",
+   "duration": "6:23",
+   "duration_s": 383.1,
+   "source_in": "19:47",
+   "source_out": "30:30",
+   "key_points": [
+    "VimanaOS → Lead Generation → Sites → open your site",
+    "Site settings → Domain",
+    "Error: add the domain in the domain hub to go live",
+    "Manage domains → Featured domains",
+    "Domain linked to an old site? Disconnect it first",
+    "Click Connect custom domain and pick your site",
+    "Or ask Claude: Go to VimanaOS and make my website live"
+   ]
+  },
+  {
+   "lesson": 7,
+   "title": "WhatsApp connected? Now write and finalise your templates",
+   "subtitle": "Member check-in",
+   "description": "A member's WhatsApp is connected in VimanaOS; the next step is a welcome series in Claude, finalised into templates.",
+   "file": "L07_whatsapp-connected-now-write-and-finalise-your-t.mp4",
+   "thumbnail": "L07_thumb.jpg",
+   "duration": "3:15",
+   "duration_s": 195.2,
+   "source_in": "30:30",
+   "source_out": "33:50",
+   "key_points": [
+    "Dashboard → Lead Automation → WABA (Official)",
+    "Number connected: you are ready to send",
+    "Send messages your customers actually want",
+    "Finalise in Claude → create templates in VimanaOS → workflow",
+    "You are a real action figure!"
+   ]
+  },
+  {
+   "lesson": 8,
+   "title": "Birthday and anniversary messages, and template approval",
+   "subtitle": "Member question",
+   "description": "Think like a business owner: collect birth and anniversary dates, send personal messages, and check that templates are approved.",
+   "file": "L08_birthday-and-anniversary-messages-and-template-a.mp4",
+   "thumbnail": "L08_thumb.jpg",
+   "duration": "3:07",
+   "duration_s": 186.7,
+   "source_in": "33:50",
+   "source_out": "36:54",
+   "key_points": [
+    "How do I check approvals from Claude?",
+    "Claude is the AI: your job is the thinking",
+    "Idea: collect birth and anniversary dates",
+    "Check the template's approval before using it"
+   ]
+  },
+  {
+   "lesson": 9,
+   "title": "Coming soon: goal framework and the community app",
+   "subtitle": "Announcement",
+   "description": "A goal framework for every member, and a Tamil AI Powerhouse community app coming within two weeks.",
+   "file": "L09_coming-soon-goal-framework-and-the-community-app.mp4",
+   "thumbnail": "L09_thumb.jpg",
+   "duration": "1:33",
+   "duration_s": 92.7,
+   "source_in": "36:54",
+   "source_out": "38:17",
+   "key_points": [
+    "Goal framework: reach your goals in a set time",
+    "Coming: the Tamil AI Powerhouse community app",
+    "Launch within 2 weeks"
+   ]
+  },
+  {
+   "lesson": 10,
+   "title": "Login trouble? Try incognito and clear your cookies",
+   "subtitle": "Member question",
+   "description": "A member cannot log in; the fix is incognito mode and clearing cookies, then logging in to the community to watch every session.",
+   "file": "L10_login-trouble-try-incognito-and-clear-your-cooki.mp4",
+   "thumbnail": "L10_thumb.jpg",
+   "duration": "4:33",
+   "duration_s": 272.9,
+   "source_in": "38:17",
+   "source_out": "43:15",
+   "key_points": [
+    "I can't log in. What do I do?",
+    "Open the login page in an incognito window",
+    "Usually the cause: browser cookies and cache",
+    "Log in to the community to watch every session",
+    "Take it seriously: spend time on it daily"
+   ]
+  },
+  {
+   "lesson": 11,
+   "title": "Make your website live on your own domain: DNS with Claude",
+   "subtitle": "A member fixes it on screen",
+   "description": "A member asks Claude to put their site live on a custom domain, then works through the DNS records at the domain provider.",
+   "file": "L11_make-your-website-live-on-your-own-domain-dns-wi.mp4",
+   "thumbnail": "L11_thumb.jpg",
+   "duration": "5:30",
+   "duration_s": 330.4,
+   "source_in": "43:15",
+   "source_out": "49:10",
+   "key_points": [
+    "Prompt: Go to VimanaOS and make my website live using my custom domain",
+    "Your own domain makes your website faster",
+    "Stuck? Clear your cookies and reload",
+    "Claude explains the DNS records to set at your registrar",
+    "3 steps: delete old records, add new ones, keep the rest"
+   ]
+  },
+  {
+   "lesson": 12,
+   "title": "Wrap-up: the next 3 days, referrals and your review",
+   "subtitle": "Session 4 close",
+   "description": "Implement in the next three days, share the community with friends, and send a video review.",
+   "file": "L12_wrap-up-the-next-3-days-referrals-and-your-revie.mp4",
+   "thumbnail": "L12_thumb.jpg",
+   "duration": "3:23",
+   "duration_s": 202.7,
+   "source_in": "49:10",
+   "source_out": "52:26",
+   "key_points": [
+    "The next 3 days are crucial: implement",
+    "Share the community link with friends and relatives",
+    "Send a video review of the community",
+    "See you Thursday in the next session"
+   ]
+  }
+ ]
+}
