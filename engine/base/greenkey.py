@@ -31,20 +31,27 @@ def key_frame(rgb, lo=14.0, hi=42.0, spill=0.9, choke=0):
     out = np.stack([r, g2, b], -1)
     return out, a[..., None]
 
+_IC = {}
 def interior_comp(fg, al, bg):
     """Composite for a warm interior plate: lift the subject's midtones, add a soft key light on the head,
-    keep the plate 10% darker than the subject, and wrap a little blurred plate light round the edges."""
+    keep the plate 10% darker than the subject, and wrap a little blurred plate light round the edges.
+    Static parts (grid, darkened + blurred plate, lift LUT) are computed once."""
     import cv2
     H, W = al.shape[:2]
-    yy, xx = np.mgrid[0:H, 0:W].astype(np.float32)
-    rows = np.where(al[..., 0].max(1) > 0.5)[0]; top = rows.min() if len(rows) else 400
-    key = 1 + 0.16 * np.exp(-(((xx - W / 2) / 330) ** 2 + ((yy - (top + 260)) / 380) ** 2))
-    fgl = 255 * (np.clip(fg, 0, 255) / 255) ** 0.88 * key[..., None]
-    b = bg * 0.90
-    bb = cv2.GaussianBlur(b, (0, 0), 18); ab = cv2.GaussianBlur(al[..., 0], (0, 0), 10)[..., None]
+    if not _IC:
+        _IC['yy'], _IC['xx'] = np.mgrid[0:H, 0:W].astype(np.float32)
+        _IC['b'] = bg * 0.90
+        _IC['bb'] = cv2.GaussianBlur(_IC['b'], (0, 0), 18)
+        _IC['lut'] = (255 * (np.arange(256) / 255) ** 0.88).astype(np.float32)
+    rows = np.where(al[::8, ::8, 0].max(1) > 0.5)[0]; top = rows.min() * 8 if len(rows) else 400
+    yy = np.arange(H, dtype=np.float32)[:, None]; xx = np.arange(W, dtype=np.float32)[None, :]
+    key = 1 + 0.16 * np.exp(-((xx - W / 2) / 330) ** 2) * np.exp(-((yy - (top + 260)) / 380) ** 2)
+    fgl = _IC['lut'][np.clip(fg, 0, 255).astype(np.uint8)] * key[..., None]
+    small = cv2.resize(al[..., 0], (W // 4, H // 4), interpolation=cv2.INTER_AREA)
+    ab = cv2.resize(cv2.GaussianBlur(small, (0, 0), 2.5), (W, H))[..., None]
     wrap = np.clip((1 - ab) * al, 0, 1) * 0.4
-    out = fgl * al + b * (1 - al)
-    return out * (1 - wrap) + bb * wrap
+    out = fgl * al + _IC['b'] * (1 - al)
+    return out * (1 - wrap) + _IC['bb'] * wrap
 
 def main():
     p = argparse.ArgumentParser()
@@ -52,6 +59,7 @@ def main():
     p.add_argument('--h', type=int, default=1920); p.add_argument('--lo', type=float, default=14)
     p.add_argument('--hi', type=float, default=42)
     p.add_argument('--alpha-out', help='write RGBA instead of compositing', action='store_true')
+    p.add_argument('--ranges', help='JSON [[f0,f1],...] of frame indices to key; other frames are written black (fast)')
     p.add_argument('--look', choices=['plain', 'interior'], default='plain',
                    help='interior: subject midtone lift + soft key light on the head, background -10%%, light wrap')
     a = p.parse_args()
@@ -59,9 +67,15 @@ def main():
     bg = np.asarray(Image.open(a.bg).convert('RGB').resize((W, H))).astype(np.float32)
     n = W * H * 3
     inp, out = sys.stdin.buffer, sys.stdout.buffer
+    import json
+    R = json.load(open(a.ranges)) if a.ranges else None
+    black = bytes(n); idx = -1
     while True:
         buf = inp.read(n)
         if len(buf) < n: break
+        idx += 1
+        if R is not None and not any(f0 <= idx <= f1 for f0, f1 in R):
+            out.write(black); continue
         fr = np.frombuffer(buf, np.uint8).reshape(H, W, 3)
         fg, al = key_frame(fr, a.lo, a.hi)
         if a.look == 'interior' and not a.alpha_out:
