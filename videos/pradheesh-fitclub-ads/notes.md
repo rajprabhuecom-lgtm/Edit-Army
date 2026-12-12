@@ -55,6 +55,13 @@ calendar, FAIL card, days5, zoomgrid, families, Day-5 body age, no-sacrifice, �
 and must be empty before rendering (all three ads pass).
 Trade-off: the ₹99, link and WhatsApp lines open on a full-screen card (he glances at the paper there in every take) and then cut to his face.
 
+## v4 (12 Dec 2026): client review fixes
+
+- Removed practice repeats: Day 5 now starts on the second "அஞ்சாவது நாள்" (C0074 336.65); Ad 2 alarm line on the second "காலைல alarm" (C0075 64.60); Ad 3 hook on the real "திருச்சியில்" (C0076 32.55; 30.97-31.75 is a practice word whose tail was the stray "a" sound).
+- Studio voice: mix.py VOICE=studio (denoise, mud cut, presence, exciter + air, compression, de-ess).
+- BGM: client track (Drive, saved as assets/bgm_client.mp3), from 1:00, looped on the beat (32 beats = 30.37 s) with crossfades, 1-4 kHz pocket cut for the voice, -29 LUFS, ducked under the voice, mixed after the 1.3x speed-up so it plays at its natural tempo. Render: BGM_FILE=... BGM_SS=60 BGM_LOOP=30.37 GRADE=warm render_ad.sh.
+- Lengths: 54.2 s (Ad 1), 53.4 s (Ad 2), 54.9 s (Ad 3); -14 LUFS.
+
 ## v3 (12 Dec 2026): sharp cut edges, warm interior, colour grade
 
 - Client asked for colour grading, a background like their reference (warm room: arched niches, downlights, shallow focus) and every word sharp at the cut (Ad 3 "Trichy" was clipped).
