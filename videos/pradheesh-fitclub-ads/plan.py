@@ -40,9 +40,9 @@ SHARED = [
       vis=[('zoomgrid', 'full', 285.86, 290.50, dict())]),
  dict(take=(c74, 311.40, 315.00), cap=[(311.40, 315.00, [['உங்கள', 'மாதிரியே'], ['நிறைய', 'திருச்சில', 'இருக்குற'], ['*PEOPLE-உம்', 'அங்க', 'இருப்பாங்க']])],
       vis=[('together', 'full', 311.40, 315.00, dict(cues=[311.60, 313.70], title='உங்கள மாதிரியே<br><span class="g">TRICHY FAMILIES</span>', tsz=84))]),
- dict(take=(c74, 335.80, 340.50), cap=[(335.80, 340.50, [['^5-வது', 'நாள்', 'நீங்களும்'], ['உங்க', '*FAMILY-யோட'], ['FITNESS CENTRE-க்கு', 'வாங்க']])],
+ dict(take=(c74, 336.65, 340.50), cap=[(336.65, 340.50, [['^5-வது', 'நாள்', 'நீங்களும்'], ['உங்க', '*FAMILY-யோட'], ['FITNESS CENTRE-க்கு', 'வாங்க']])],
       vis=[('bodyage', 'full', 338.90, 346.10, dict(cues=[342.40, 339.20]))],
-      gfx=[('badge', 335.80, 338.90, {'html': '📍 5-வது நாள் · FITNESS CENTRE', 'y': 240, 'bg': 'var(--em)', 'fg': '#04110c', 'size': 52})]),
+      gfx=[('badge', 336.65, 338.90, {'html': '📍 5-வது நாள் · FITNESS CENTRE', 'y': 240, 'bg': 'var(--em)', 'fg': '#04110c', 'size': 52})]),
  dict(take=(c74, 341.66, 346.10), cap=[(341.66, 346.10, [['உங்களோட', '!BODY AGE', 'VS', '*REAL AGE'], ['^NUMBER-ஆ', 'பாக்கலாம்']])]),
  dict(take=(c74, 371.00, 376.60), cap=[(371.00, 376.60, [['!GYM', 'வேண்டாம்'], ['!TRAVEL', 'வேண்டாம்'], ['*BEGINNER-ஆ', 'இருந்தாலும்'], ['பரவாயில்ல']])],
       vis=[('nosac', 'full', 371.00, 376.60, dict(cues=[373.10, 374.10, 375.00]))]),
@@ -80,12 +80,12 @@ AD_LINES = {
   TOG,
   dict(take=(c75, 49.00, 51.80), cap=[(49.00, 51.80, [['அந்த', 'நாள்', 'ஏன்'], ['^வரலைன்னு', 'தெரியுமா?']])],
        gfx=[('badge', 49.00, 51.80, {'html': '🤔 அந்த நாள் ஏன் வரல?', 'y': 240, 'bg': 'var(--yl)', 'fg': '#000', 'size': 62})]),
-  dict(take=(c75, 62.78, 70.38), cap=[(62.78, 66.90, [['காலைல', '^ALARM', 'அடிச்சோனே'], ['எழுப்ப', '!ஆளில்ல']]), (66.90, 70.38, [['ஆனா', 'உங்க', 'கூட'], ['ஒரு', '*GROUP', 'இருந்தா'], ['நீங்களே', 'எந்திருச்சு', 'வந்துருவீங்க']])],
-       vis=[('alarm', 'full', 62.78, 66.90, dict(cues=[64.40, 65.20, 65.84]))],
+  dict(take=(c75, 64.60, 70.38), cap=[(64.60, 66.90, [['காலைல', '^ALARM', 'அடிச்சோனே'], ['எழுப்ப', '!ஆளில்ல']]), (66.90, 70.38, [['ஆனா', 'உங்க', 'கூட'], ['ஒரு', '*GROUP', 'இருந்தா'], ['நீங்களே', 'எந்திருச்சு', 'வந்துருவீங்க']])],
+       vis=[('alarm', 'full', 64.60, 66.90, dict(cues=[64.80, 65.40, 65.90]))],
        gfx=[('text', 66.90, 70.38, {'html': '👥 <span class="g">GROUP</span> இருந்தா<br>நீங்களே எழுந்துருவீங்க', 'y': 210, 'size': 80})]),
  ] + CLUB74,
  'ad3': [
-  dict(take=(c76, 31.45, 37.22), cap=[(31.45, 35.08, [['திருச்சில'], ['*GYM FEES', 'கட்டிட்டு'], ['ஒரு', 'மாசம்', 'கூட']]), (35.08, 37.22, [['!CORRECT-ஆ', 'போக', 'முடியலைன்னு'], ['FEEL', 'பண்றீங்களா?']])],
+  dict(take=(c76, 32.55, 37.22), cap=[(32.55, 35.08, [['திருச்சில'], ['*GYM FEES', 'கட்டிட்டு'], ['ஒரு', 'மாசம்', 'கூட']]), (35.08, 37.22, [['!CORRECT-ஆ', 'போக', 'முடியலைன்னு'], ['FEEL', 'பண்றீங்களா?']])],
        vis=[('receipt', 'full', 35.00, 37.95, dict(cues=[35.90]))],
        gfx=[('badge', 33.10, 35.00, {'html': '💸 GYM FEES', 'y': 240, 'bg': 'var(--yl)', 'fg': '#000', 'size': 66})]),
   TOG,
@@ -113,7 +113,7 @@ HOP = 0.01
 rms = np.sqrt(np.convolve(aud ** 2, np.ones(int(0.02 * SR)) / (0.02 * SR), 'same')[::int(HOP * SR)] + 1e-10)
 db = 20 * np.log10(rms)
 EDGE_WARN = []
-HARD_STARTS = {135.90, 236.90, 489.80, round((14860 + 2836) / 30 + 31.45, 2)}   # joined-source times; the last is C0076 31.45                                   # verified by ear: cut sits in the dip between two words
+HARD_STARTS = {135.90, 236.90, 489.80}   # joined-source (C0074) times                                   # verified by ear: cut sits in the dip between two words
 def speech_runs(a, b, gap=0.30, pre=0.07, post=0.12):
     """Speech inside a take, with sharp edges: a word that starts before a / ends after b is followed outward to
     its real onset / decay (up to 0.6 s), and padding only ever covers silence, so no word is clipped and no
