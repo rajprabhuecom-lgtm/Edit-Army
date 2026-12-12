@@ -1,0 +1,758 @@
+{
+ "src": "/tmp/claude-0/s/767102065207/scratchpad/s4/src/session.mp4",
+ "src16k": "/tmp/claude-0/s/767102065207/scratchpad/s4/src/audio16k.wav",
+ "drive_source": "https://drive.google.com/file/d/1OZ-OhdvUxtbZh7EgxzETmBHmiZJQzHWt/view",
+ "date_label": "Session 4 · Live Q&A · 12 Dec 2026",
+ "course": "Tamil AI Powerhouse · Session 4 · Live Q&A (12 Dec 2026)",
+ "silence": {
+  "db": -38,
+  "min": 1.0,
+  "pad": 0.3
+ },
+ "src_duration": 3148.6,
+ "redact": [],
+ "layout": [
+  [
+   0,
+   12,
+   0,
+   0,
+   1920,
+   1080
+  ],
+  [
+   12,
+   43,
+   0,
+   174,
+   1920,
+   732
+  ],
+  [
+   43,
+   368,
+   0,
+   0,
+   1920,
+   1080
+  ],
+  [
+   368,
+   398,
+   0,
+   262,
+   1920,
+   556
+  ],
+  [
+   398,
+   539,
+   0,
+   86,
+   1920,
+   908
+  ],
+  [
+   539,
+   1196,
+   0,
+   0,
+   1920,
+   1080
+  ],
+  [
+   1196,
+   1230,
+   0,
+   262,
+   1920,
+   556
+  ],
+  [
+   1230,
+   1239,
+   1274,
+   174,
+   646,
+   732
+  ],
+  [
+   1239,
+   1832,
+   0,
+   134,
+   1920,
+   812
+  ],
+  [
+   1832,
+   1836,
+   0,
+   0,
+   1920,
+   1080
+  ],
+  [
+   1836,
+   1854,
+   0,
+   174,
+   1920,
+   732
+  ],
+  [
+   1854,
+   2027,
+   0,
+   174,
+   1920,
+   732
+  ],
+  [
+   2027,
+   2032,
+   0,
+   262,
+   1920,
+   556
+  ],
+  [
+   2032,
+   2301,
+   0,
+   0,
+   1920,
+   1080
+  ],
+  [
+   2301,
+   2386,
+   0,
+   174,
+   1920,
+   732
+  ],
+  [
+   2386,
+   2600,
+   0,
+   174,
+   1920,
+   732
+  ],
+  [
+   2600,
+   2606,
+   0,
+   0,
+   1920,
+   1080
+  ],
+  [
+   2606,
+   2610,
+   0,
+   262,
+   1920,
+   556
+  ],
+  [
+   2610,
+   2616,
+   1274,
+   174,
+   646,
+   732
+  ],
+  [
+   2616,
+   2949,
+   0,
+   130,
+   1920,
+   816
+  ],
+  [
+   2949,
+   2997,
+   0,
+   262,
+   1920,
+   556
+  ],
+  [
+   2997,
+   3148.6,
+   0,
+   0,
+   1920,
+   1080
+  ]
+ ],
+ "lessons": [
+  {
+   "n": 1,
+   "title": "Welcome: how this Q&A works and what to implement",
+   "sub": "Session 4 opening",
+   "start": 22,
+   "end": 345,
+   "cuts": [
+    [
+     188,
+     245
+    ]
+   ],
+   "desc": "What this Q&A covers, why daily implementation matters, and the automations coming next.",
+   "callouts": [
+    {
+     "t": 27,
+     "kind": "KEY",
+     "text": "Today: your implementation questions, answered live",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 88,
+     "kind": "KEY",
+     "text": "Take action and get 10x support from the community",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 131,
+     "kind": "KEY",
+     "text": "WhatsApp + VimanaOS + Claude are connected",
+     "small": "Now you just type what you want in Claude",
+     "dur": 5.0
+    },
+    {
+     "t": 160,
+     "kind": "TIP",
+     "text": "Coming up: WhatsApp, Instagram and calendar automations",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 270,
+     "kind": "KEY",
+     "text": "What we expect: consistency in implementation",
+     "small": "",
+     "dur": 4.5
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Member Q&A: build a WhatsApp welcome series with Claude",
+   "sub": "A jewellery shop example",
+   "start": 355,
+   "end": 612,
+   "cuts": [],
+   "desc": "A member asks Claude for a warm daily welcome series for a gold shop's new customers, and approves it before anything is created.",
+   "callouts": [
+    {
+     "t": 386,
+     "kind": "STEP",
+     "text": "Share your screen with your Claude chat open",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 451,
+     "kind": "DEMO",
+     "text": "Prompt: Create a welcome series for customers who buy from my gold shop",
+     "small": "One warm message every day",
+     "dur": 7
+    },
+    {
+     "t": 487,
+     "kind": "TIP",
+     "text": "Tell it what to include: years in business, collections, why it helps",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 507,
+     "kind": "KEY",
+     "text": "Write: create it here first, I will approve it",
+     "small": "Only then create the templates in VimanaOS",
+     "dur": 7
+    },
+    {
+     "t": 587,
+     "kind": "KEY",
+     "text": "Result: a ready welcome sequence for new customers",
+     "small": "",
+     "dur": 5.0
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Make the prompt your own: your business, your language",
+   "sub": "Copy, change, approve",
+   "start": 612,
+   "end": 889,
+   "cuts": [],
+   "desc": "How to turn the gold-shop prompt into one for your own business, and how to ask for Tamil-first messages.",
+   "callouts": [
+    {
+     "t": 616,
+     "kind": "STEP",
+     "text": "Copy the prompt into Claude",
+     "small": "Add: Give me the same kind of prompt for my business",
+     "dur": 7
+    },
+    {
+     "t": 668,
+     "kind": "KEY",
+     "text": "Work that used to cost thousands, done just by speaking",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 690,
+     "kind": "STEP",
+     "text": "Tell Claude what to change until you are happy",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 721,
+     "kind": "QUESTION",
+     "text": "Following along? Type F in the chat",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 765,
+     "kind": "TIP",
+     "text": "Add your WhatsApp community joining link to the messages",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 840,
+     "kind": "TIP",
+     "text": "Want Tamil? Ask for about 80% Tamil and 20% English",
+     "small": "",
+     "dur": 6
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "The 5-step plan: from welcome series to automation",
+   "sub": "Write it down",
+   "start": 889,
+   "end": 1063,
+   "cuts": [],
+   "desc": "The five steps every member follows: draft the series, finalise it, create templates in VimanaOS, give Claude the template IDs, then build the workflow.",
+   "callouts": [
+    {
+     "t": 917,
+     "kind": "KEY",
+     "text": "Templates must be approved before they can be sent",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 990,
+     "kind": "STEP",
+     "text": "1. Ask Claude for your welcome series",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 1000,
+     "kind": "STEP",
+     "text": "2. Evaluate and finalise the messages",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 1017,
+     "kind": "STEP",
+     "text": "3. Create the templates in VimanaOS",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 1028,
+     "kind": "STEP",
+     "text": "4. Give Claude the approved template IDs",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 1041,
+     "kind": "STEP",
+     "text": "5. Build the workflow: day 1, day 2, day 3 go out automatically",
+     "small": "",
+     "dur": 6
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Will my WhatsApp number get banned?",
+   "sub": "Member question",
+   "start": 1063,
+   "end": 1187,
+   "cuts": [],
+   "desc": "Why sending through the official WhatsApp Business API keeps your number safe, and what is coming next on the green tick.",
+   "callouts": [
+    {
+     "t": 1068,
+     "kind": "QUESTION",
+     "text": "Will my WhatsApp number get banned?",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 1076,
+     "kind": "KEY",
+     "text": "We send through the official WhatsApp Business account",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 1093,
+     "kind": "TIP",
+     "text": "Green tick verification: covered in a coming session",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 1153,
+     "kind": "TIP",
+     "text": "Questions after class? Post them in the community channel",
+     "small": "",
+     "dur": 5.0
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Live: connect a custom domain to your VimanaOS website",
+   "sub": "A member fixes it on screen",
+   "start": 1187,
+   "end": 1830,
+   "cuts": [
+    [
+     1262,
+     1321
+    ],
+    [
+     1585,
+     1640
+    ]
+   ],
+   "desc": "A member connects their own domain to a VimanaOS site: site settings, the domain hub, and connecting the custom domain.",
+   "callouts": [
+    {
+     "t": 1323,
+     "kind": "STEP",
+     "text": "VimanaOS → Lead Generation → Sites → open your site",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 1382,
+     "kind": "STEP",
+     "text": "Site settings → Domain",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 1494,
+     "kind": "KEY",
+     "text": "Error: add the domain in the domain hub to go live",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 1505,
+     "kind": "STEP",
+     "text": "Manage domains → Featured domains",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 1556,
+     "kind": "TIP",
+     "text": "Domain linked to an old site? Disconnect it first",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 1694,
+     "kind": "STEP",
+     "text": "Click Connect custom domain and pick your site",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 1808,
+     "kind": "TIP",
+     "text": "Or ask Claude: Go to VimanaOS and make my website live",
+     "small": "",
+     "dur": 6
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "WhatsApp connected? Now write and finalise your templates",
+   "sub": "Member check-in",
+   "start": 1830,
+   "end": 2030,
+   "cuts": [],
+   "desc": "A member's WhatsApp is connected in VimanaOS; the next step is a welcome series in Claude, finalised into templates.",
+   "callouts": [
+    {
+     "t": 1879,
+     "kind": "STEP",
+     "text": "Dashboard → Lead Automation → WABA (Official)",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 1899,
+     "kind": "KEY",
+     "text": "Number connected: you are ready to send",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 1923,
+     "kind": "KEY",
+     "text": "Send messages your customers actually want",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 1966,
+     "kind": "STEP",
+     "text": "Finalise in Claude → create templates in VimanaOS → workflow",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 2026,
+     "kind": "KEY",
+     "text": "You are a real action figure!",
+     "small": "",
+     "dur": 4
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "Birthday and anniversary messages, and template approval",
+   "sub": "Member question",
+   "start": 2030,
+   "end": 2214,
+   "cuts": [],
+   "desc": "Think like a business owner: collect birth and anniversary dates, send personal messages, and check that templates are approved.",
+   "callouts": [
+    {
+     "t": 2048,
+     "kind": "QUESTION",
+     "text": "How do I check approvals from Claude?",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 2134,
+     "kind": "KEY",
+     "text": "Claude is the AI: your job is the thinking",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 2150,
+     "kind": "DEMO",
+     "text": "Idea: collect birth and anniversary dates",
+     "small": "Then send a personal message on the day",
+     "dur": 7
+    },
+    {
+     "t": 2186,
+     "kind": "STEP",
+     "text": "Check the template's approval before using it",
+     "small": "",
+     "dur": 5.0
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title": "Coming soon: goal framework and the community app",
+   "sub": "Announcement",
+   "start": 2214,
+   "end": 2297,
+   "cuts": [],
+   "desc": "A goal framework for every member, and a Tamil AI Powerhouse community app coming within two weeks.",
+   "callouts": [
+    {
+     "t": 2224,
+     "kind": "KEY",
+     "text": "Goal framework: reach your goals in a set time",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 2258,
+     "kind": "KEY",
+     "text": "Coming: the Tamil AI Powerhouse community app",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 2278,
+     "kind": "TIP",
+     "text": "Launch within 2 weeks",
+     "small": "",
+     "dur": 5.0
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "title": "Login trouble? Try incognito and clear your cookies",
+   "sub": "Member question",
+   "start": 2297,
+   "end": 2595,
+   "cuts": [
+    [
+     2513,
+     2545
+    ]
+   ],
+   "desc": "A member cannot log in; the fix is incognito mode and clearing cookies, then logging in to the community to watch every session.",
+   "callouts": [
+    {
+     "t": 2309,
+     "kind": "QUESTION",
+     "text": "I can't log in. What do I do?",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 2337,
+     "kind": "STEP",
+     "text": "Open the login page in an incognito window",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 2368,
+     "kind": "KEY",
+     "text": "Usually the cause: browser cookies and cache",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 2474,
+     "kind": "TIP",
+     "text": "Log in to the community to watch every session",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 2580,
+     "kind": "KEY",
+     "text": "Take it seriously: spend time on it daily",
+     "small": "",
+     "dur": 5.0
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "title": "Make your website live on your own domain: DNS with Claude",
+   "sub": "A member fixes it on screen",
+   "start": 2595,
+   "end": 2950,
+   "cuts": [],
+   "desc": "A member asks Claude to put their site live on a custom domain, then works through the DNS records at the domain provider.",
+   "callouts": [
+    {
+     "t": 2615,
+     "kind": "DEMO",
+     "text": "Prompt: Go to VimanaOS and make my website live using my custom domain",
+     "small": "",
+     "dur": 7
+    },
+    {
+     "t": 2709,
+     "kind": "KEY",
+     "text": "Your own domain makes your website faster",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 2748,
+     "kind": "TIP",
+     "text": "Stuck? Clear your cookies and reload",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 2797,
+     "kind": "STEP",
+     "text": "Claude explains the DNS records to set at your registrar",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 2907,
+     "kind": "STEP",
+     "text": "3 steps: delete old records, add new ones, keep the rest",
+     "small": "",
+     "dur": 6
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "title": "Wrap-up: the next 3 days, referrals and your review",
+   "sub": "Session 4 close",
+   "start": 2950,
+   "end": 3146,
+   "cuts": [],
+   "desc": "Implement in the next three days, share the community with friends, and send a video review.",
+   "callouts": [
+    {
+     "t": 3011,
+     "kind": "KEY",
+     "text": "The next 3 days are crucial: implement",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 3053,
+     "kind": "TIP",
+     "text": "Share the community link with friends and relatives",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 3098,
+     "kind": "TIP",
+     "text": "Send a video review of the community",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 3130,
+     "kind": "KEY",
+     "text": "See you Thursday in the next session",
+     "small": "",
+     "dur": 4.5
+    }
+   ]
+  }
+ ]
+}
