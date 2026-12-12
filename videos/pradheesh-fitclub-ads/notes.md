@@ -55,6 +55,14 @@ calendar, FAIL card, days5, zoomgrid, families, Day-5 body age, no-sacrifice, â‚
 and must be empty before rendering (all three ads pass).
 Trade-off: the â‚¹99, link and WhatsApp lines open on a full-screen card (he glances at the paper there in every take) and then cut to his face.
 
+## v3 (12 Dec 2026): sharp cut edges, warm interior, colour grade
+
+- Client asked for colour grading, a background like their reference (warm room: arched niches, downlights, shallow focus) and every word sharp at the cut (Ad 3 "Trichy" was clipped).
+- Backdrop: `assets/bg_interior.png` from `engine/base/interior_bg.py`; keyed with `KEY_LOOK=interior` (subject lift, key light on the head, light wrap) and only the frames the ads use (`KEY_RANGES`).
+- Grade: `GRADE=warm` in comp.py (warm curves, +7% contrast, +8% saturation, vignette).
+- Cuts: `speech_runs` follows a word across a take edge to its true onset/decay and pads only over silence. Where a practice repeat runs straight into the real line, the start is a verified hard start (`HARD_STARTS`, each checked by transcribing the clip): 135.90, 236.90, 283.80, 489.80 (C0074), 31.45 (C0076). Final ads transcribed end to end: no clipped or repeated words.
+- Lengths: 54.8 s (Ad 1), 54.9 s (Ad 2), 56.0 s (Ad 3).
+
 ## Edit decisions
 
 - Best take per line picked from Whisper large-v3 word timings (`transcripts/*_win.json`, transcribed in short windows; whole-file passes hallucinated on the noisy stretches). Every cut is then tightened against the audio and pauses inside a take are removed (`plan.py`, `speech_runs`).
