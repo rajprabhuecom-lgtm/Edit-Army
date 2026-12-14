@@ -61,7 +61,7 @@ Trade-off: the ₹99, link and WhatsApp lines open on a full-screen card (he gla
 - Studio voice: mix.py VOICE=studio (denoise, mud cut, presence, exciter + air, compression, de-ess).
 - BGM: client track (Drive, saved as assets/bgm_client.mp3), from 1:00, looped on the beat (32 beats = 30.37 s) with crossfades, 1-4 kHz pocket cut for the voice, -29 LUFS, ducked under the voice, mixed after the 1.3x speed-up so it plays at its natural tempo. Render: BGM_FILE=... BGM_SS=60 BGM_LOOP=30.37 GRADE=warm render_ad.sh.
 - Lengths: 54.2 s (Ad 1), 53.4 s (Ad 2), 54.9 s (Ad 3); -14 LUFS.
-- v5 balance (14 Dec): softer voice chain (no exciter), BGM_LUFS=-15, VOICE_GAIN=-2, light 1.8:1 ducking: music about 2 dB under the voice.
+- v5 balance (14 Dec): softer voice chain (no exciter), BGM_LUFS=-17 (client asked for slightly less BGM), VOICE_GAIN=-2, light 1.8:1 ducking: music about 4 dB under the voice.
 
 ## v3 (12 Dec 2026): sharp cut edges, warm interior, colour grade
 
