@@ -17,9 +17,11 @@ sf.write(D + 'voice_cut.wav', out[:int(total * SR)], SR)
 # 2. voice chain + two-pass loudnorm
 # VOICE=studio (default): light denoise, mud/box cut, presence lift, harmonic exciter + air shelf for crisp consonants,
 # 3.5:1 compression and de-essing. VOICE=basic: the earlier chain.
-chain = ('afftdn=nf=-40:nr=6,highpass=f=85,equalizer=f=220:t=q:w=1.0:g=-2.5,equalizer=f=480:t=q:w=1.2:g=-1.5,'
-         'equalizer=f=3200:t=q:w=1.4:g=3,aexciter=amount=2.5:drive=7:freq=3500:blend=0,highshelf=f=7500:g=5,'
-         'acompressor=threshold=-20dB:ratio=3.5:attack=5:release=80:makeup=3dB,deesser=i=0.5:m=0.5:f=0.5')
+chain = ('afftdn=nf=-38:nr=10:tn=1,highpass=f=80,equalizer=f=230:t=q:w=1.0:g=-2,equalizer=f=500:t=q:w=1.2:g=-1,'
+         'equalizer=f=2800:t=q:w=1.6:g=1.5,highshelf=f=8000:g=1.5,'
+         'acompressor=threshold=-22dB:ratio=2.5:attack=8:release=120:makeup=2dB,deesser=i=0.55:m=0.6:f=0.5')
+# warm-clear 'studio' voice (v5): stronger denoise, mud cut, gentle presence and air (no exciter - it read as harsh/noisy),
+# soft 2.5:1 compression, firmer de-essing.
 if os.environ.get('VOICE') == 'basic':
     chain = 'highpass=f=80,acompressor=threshold=0.1:ratio=3:attack=10:release=120:makeup=2,deesser=i=0.4,equalizer=f=4000:t=q:w=1.2:g=2.5'
 r = subprocess.run(f'ffmpeg -y -i {D}voice_cut.wav -af "{chain},loudnorm=I=-14:TP=-1.5:LRA=11:print_format=json" -f null -', shell=True, capture_output=True, text=True).stderr

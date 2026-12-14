@@ -19,7 +19,7 @@ y = y[:int(LEN * SR)]
 f_in, f_out = int(0.4 * SR), int(1.8 * SR)
 y[:f_in] *= np.linspace(0, 1, f_in)[:, None]; y[-f_out:] *= np.linspace(1, 0, f_out)[:, None]
 sf.write(tmp, y, SR)
-eq = 'highpass=f=60,equalizer=f=2400:t=q:w=1.1:g=-7,equalizer=f=1200:t=q:w=1.0:g=-3'
+eq = 'highpass=f=50,equalizer=f=2400:t=q:w=1.2:g=-3.5'                # light voice pocket; music stays full
 r = subprocess.run(f'ffmpeg -i "{tmp}" -af "{eq},ebur128" -f null -', shell=True, capture_output=True, text=True).stderr
 g = LUFS - float(re.findall(r'I:\s+(-?[\d.]+) LUFS', r)[-1])
 subprocess.run(f'ffmpeg -v error -y -i "{tmp}" -af "{eq},volume={g:.2f}dB" -ar {SR} "{out}"', shell=True, check=True)
