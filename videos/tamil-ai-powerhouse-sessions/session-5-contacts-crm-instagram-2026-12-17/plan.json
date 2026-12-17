@@ -1,0 +1,1094 @@
+{
+ "src": "/tmp/claude-0/s/767102065207/scratchpad/s5/src/session.mp4",
+ "src16k": "/tmp/claude-0/s/767102065207/scratchpad/s5/src/audio16k.wav",
+ "drive_source": "https://drive.google.com/file/d/1wi5ZeJNjdXljnkyZEyybCKOsceG0XLW6/view",
+ "date_label": "Session 5 · Contacts, CRM & Instagram · 17 Dec 2026",
+ "course": "Tamil AI Powerhouse · Session 5 · Contacts, CRM & Instagram Posters (17 Dec 2026)",
+ "silence": {
+  "db": -38,
+  "min": 1.0,
+  "pad": 0.3
+ },
+ "src_duration": 5718.08,
+ "redact": [],
+ "layout": [
+  [
+   0,
+   1,
+   0,
+   140,
+   1206,
+   914
+  ],
+  [
+   1,
+   5,
+   0,
+   140,
+   2406,
+   914
+  ],
+  [
+   5,
+   382,
+   128,
+   0,
+   2142,
+   1200
+  ],
+  [
+   382,
+   586,
+   764,
+   0,
+   1642,
+   1200
+  ],
+  [
+   586,
+   949,
+   128,
+   0,
+   2142,
+   1200
+  ],
+  [
+   949,
+   953,
+   2176,
+   0,
+   230,
+   766
+  ],
+  [
+   953,
+   1695,
+   16,
+   0,
+   2390,
+   1200
+  ],
+  [
+   1695,
+   1864,
+   128,
+   0,
+   2142,
+   1200
+  ],
+  [
+   1864,
+   1874,
+   2176,
+   0,
+   230,
+   766
+  ],
+  [
+   1874,
+   1890,
+   16,
+   0,
+   2390,
+   1200
+  ],
+  [
+   1890,
+   2345,
+   128,
+   0,
+   2142,
+   1200
+  ],
+  [
+   2345,
+   2356,
+   2176,
+   0,
+   230,
+   766
+  ],
+  [
+   2356,
+   2395,
+   16,
+   0,
+   2390,
+   1200
+  ],
+  [
+   2395,
+   2476,
+   128,
+   0,
+   2142,
+   1200
+  ],
+  [
+   2476,
+   2514,
+   0,
+   252,
+   2406,
+   686
+  ],
+  [
+   2514,
+   2675,
+   0,
+   4,
+   2406,
+   1182
+  ],
+  [
+   2675,
+   2685,
+   0,
+   252,
+   2406,
+   686
+  ],
+  [
+   2685,
+   2689,
+   128,
+   0,
+   2142,
+   1200
+  ],
+  [
+   2689,
+   2699,
+   0,
+   252,
+   2406,
+   686
+  ],
+  [
+   2699,
+   2872,
+   0,
+   8,
+   2406,
+   1178
+  ],
+  [
+   2872,
+   2900,
+   0,
+   252,
+   2406,
+   686
+  ],
+  [
+   2900,
+   3215,
+   128,
+   0,
+   2278,
+   1200
+  ],
+  [
+   3215,
+   3843,
+   0,
+   0,
+   2406,
+   1200
+  ],
+  [
+   3843,
+   3947,
+   128,
+   0,
+   2142,
+   1200
+  ],
+  [
+   3947,
+   3954,
+   2128,
+   0,
+   278,
+   918
+  ],
+  [
+   3954,
+   4330,
+   0,
+   0,
+   2406,
+   1200
+  ],
+  [
+   4330,
+   4698,
+   128,
+   0,
+   2142,
+   1200
+  ],
+  [
+   4698,
+   4707,
+   2176,
+   0,
+   230,
+   762
+  ],
+  [
+   4707,
+   4776,
+   16,
+   0,
+   2390,
+   1200
+  ],
+  [
+   4776,
+   5141,
+   128,
+   0,
+   2142,
+   1200
+  ],
+  [
+   5141,
+   5267,
+   0,
+   0,
+   2406,
+   1200
+  ],
+  [
+   5267,
+   5443,
+   0,
+   252,
+   2406,
+   686
+  ],
+  [
+   5443,
+   5448,
+   128,
+   0,
+   2142,
+   1200
+  ],
+  [
+   5448,
+   5590,
+   0,
+   252,
+   2406,
+   686
+  ],
+  [
+   5590,
+   5718.08,
+   128,
+   0,
+   2142,
+   1200
+  ]
+ ],
+ "lessons": [
+  {
+   "n": 1,
+   "title": "Welcome: turn your phone contacts into customers",
+   "sub": "Session 5 opening",
+   "start": 21,
+   "end": 299,
+   "cuts": [],
+   "desc": "Why your phone contacts are your first market, and what this session builds: contacts → CRM → offer posters → Instagram and WhatsApp.",
+   "callouts": [
+    {
+     "t": 36,
+     "kind": "KEY",
+     "text": "Thousands of contacts on your phone, all mixed together",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 102,
+     "kind": "STEP",
+     "text": "Today: split your contacts and load them into a CRM",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 132,
+     "kind": "KEY",
+     "text": "CRM = Customer Relationship Management",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 150,
+     "kind": "KEY",
+     "text": "Your first marketing: tell existing customers your offer",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 180,
+     "kind": "TIP",
+     "text": "Part 2: Claude posts to your Instagram for you",
+     "small": "",
+     "dur": 5.0
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Export your phone contacts as a VCF file",
+   "sub": "Live on a phone screen",
+   "start": 299,
+   "end": 660,
+   "cuts": [
+    [
+     314,
+     356
+    ]
+   ],
+   "desc": "Step by step on an Android phone: Contacts → Organize → Export to file, choosing the account, to get a .vcf file.",
+   "callouts": [
+    {
+     "t": 402,
+     "kind": "STEP",
+     "text": "Open the Contacts app",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 451,
+     "kind": "STEP",
+     "text": "Tap Organize, then scroll down",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 461,
+     "kind": "STEP",
+     "text": "Tap Export to file",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 542,
+     "kind": "STEP",
+     "text": "Pick your main account (and SIMs if needed), then Export",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 557,
+     "kind": "KEY",
+     "text": "You get a .vcf file with all your contacts",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 606,
+     "kind": "TIP",
+     "text": "Send the file to your computer by WhatsApp or email",
+     "small": "",
+     "dur": 5.0
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "The 6-step implementation path",
+   "sub": "Where this fits",
+   "start": 660,
+   "end": 847,
+   "cuts": [],
+   "desc": "The offer-poster idea, and the six steps every member completes: VimanaOS + Claude, website, landing page, domain, WhatsApp, welcome series.",
+   "callouts": [
+    {
+     "t": 665,
+     "kind": "KEY",
+     "text": "Professional posters for your business, made by Claude",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 732,
+     "kind": "STEP",
+     "text": "1. Log in to VimanaOS and connect Claude",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 747,
+     "kind": "STEP",
+     "text": "2–3. Build and upload your website and landing page",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 766,
+     "kind": "STEP",
+     "text": "4. Buy your domain and connect it",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 778,
+     "kind": "STEP",
+     "text": "5–6. Connect WhatsApp, then launch your welcome series",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 827,
+     "kind": "TIP",
+     "text": "Stuck? Bring it to the weekly Q&A",
+     "small": "",
+     "dur": 5.0
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Upload your contacts to Claude and sort them",
+   "sub": "Live in Claude",
+   "start": 847,
+   "end": 1260,
+   "cuts": [
+    [
+     1183,
+     1245
+    ]
+   ],
+   "desc": "Upload the .vcf file into a Claude project, see what it holds, and ask Claude to separate business, family and community contacts.",
+   "callouts": [
+    {
+     "t": 896,
+     "kind": "STEP",
+     "text": "Claude → new project → upload the .vcf file",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 975,
+     "kind": "KEY",
+     "text": "Claude first reads the file and asks what you want to do",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 1023,
+     "kind": "TIP",
+     "text": "Speak your prompts with Wispr Flow",
+     "small": "Shortcut: Ctrl + Windows",
+     "dur": 6
+    },
+    {
+     "t": 1059,
+     "kind": "KEY",
+     "text": "One list holds business, personal and corporate numbers",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 1081,
+     "kind": "STEP",
+     "text": "Ask Claude to split family, business and community contacts",
+     "small": "",
+     "dur": 6
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Add the Offer Poster Engine skill to Claude",
+   "sub": "Install a skill",
+   "start": 1260,
+   "end": 1432,
+   "cuts": [],
+   "desc": "Download the Offer Poster Engine skill from the community resources and upload it in Claude: Plugins → Add → Skills → Upload.",
+   "callouts": [
+    {
+     "t": 1313,
+     "kind": "KEY",
+     "text": "The Offer Poster Engine skill",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 1324,
+     "kind": "STEP",
+     "text": "Download the skill file from the resources",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 1346,
+     "kind": "STEP",
+     "text": "Claude → Plugins → Add",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 1370,
+     "kind": "STEP",
+     "text": "Skills → Upload → pick the file",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 1407,
+     "kind": "KEY",
+     "text": "Skill uploaded: a very simple step",
+     "small": "",
+     "dur": 5.0
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "The prompt: a contact group and a New Year CRM pipeline",
+   "sub": "Prompt bank",
+   "start": 1432,
+   "end": 1690,
+   "cuts": [
+    [
+     1577,
+     1661
+    ]
+   ],
+   "desc": "The two-step prompt: create a business contact group in VimanaOS, then a CRM pipeline with stages for a New Year campaign.",
+   "callouts": [
+    {
+     "t": 1461,
+     "kind": "TIP",
+     "text": "All prompts are in the shared Google Doc",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 1485,
+     "kind": "STEP",
+     "text": "Step 1: create a Business Contacts group in VimanaOS",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 1513,
+     "kind": "STEP",
+     "text": "Step 2: create a CRM pipeline with stages",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 1537,
+     "kind": "KEY",
+     "text": "Use it for a New Year campaign to all your contacts",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 1667,
+     "kind": "TIP",
+     "text": "Copy the prompt from the document and paste it",
+     "small": "",
+     "dur": 5.0
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Recap: the steps so far, and why existing customers buy first",
+   "sub": "Step by step",
+   "start": 1690,
+   "end": 1860,
+   "cuts": [],
+   "desc": "A recap of export → upload → split → CRM → WhatsApp outreach, and why selling to people who already know you is easiest.",
+   "callouts": [
+    {
+     "t": 1705,
+     "kind": "STEP",
+     "text": "1. Export the .vcf file from your phone",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 1715,
+     "kind": "STEP",
+     "text": "2. Upload it to Claude and split the contacts",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 1752,
+     "kind": "STEP",
+     "text": "3. Load them into VimanaOS and reach them on WhatsApp",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 1813,
+     "kind": "KEY",
+     "text": "People who already know you buy more easily",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 1833,
+     "kind": "DEMO",
+     "text": "Example: a shop sends existing customers a New Year coupon",
+     "small": "",
+     "dur": 6
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "AI scam awareness: fake video calls and fake documents",
+   "sub": "Protect your family",
+   "start": 1860,
+   "end": 2340,
+   "cuts": [],
+   "desc": "New AI tools can copy a face and voice on a video call or fake a document. Be alert, and warn your family.",
+   "callouts": [
+    {
+     "t": 1904,
+     "kind": "KEY",
+     "text": "Most important: awareness",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 2054,
+     "kind": "KEY",
+     "text": "Scammers can fake a known face and voice on a video call",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 2163,
+     "kind": "TIP",
+     "text": "Be cautious with urgent calls asking for money",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 2213,
+     "kind": "KEY",
+     "text": "Documents can now be faked too",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 2264,
+     "kind": "TIP",
+     "text": "Tell your family about this",
+     "small": "",
+     "dur": 5.0
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title": "Live: connect Instagram to VimanaOS",
+   "sub": "A member connects on screen",
+   "start": 2340,
+   "end": 2905,
+   "cuts": [
+    [
+     2652,
+     2690
+    ]
+   ],
+   "desc": "Members connect their Instagram account in VimanaOS: Settings → App Store → Social media, log in with Facebook, and choose the page.",
+   "callouts": [
+    {
+     "t": 2388,
+     "kind": "STEP",
+     "text": "Open Instagram and VimanaOS side by side",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 2606,
+     "kind": "STEP",
+     "text": "VimanaOS → Settings → App Store",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 2616,
+     "kind": "STEP",
+     "text": "Social media → connect Instagram",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 2646,
+     "kind": "TIP",
+     "text": "Log in with Facebook",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 2776,
+     "kind": "STEP",
+     "text": "Choose 'Opt in to current page only', then Continue",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 2856,
+     "kind": "KEY",
+     "text": "Connected: the Meta connector is live",
+     "small": "",
+     "dur": 5.0
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "title": "Why post every day: AI search and NAP",
+   "sub": "Name, address, phone number",
+   "start": 2905,
+   "end": 3190,
+   "cuts": [],
+   "desc": "People now ask ChatGPT, Perplexity, Claude and Gemini for local businesses. Daily posts with consistent name, address and phone help AI find you.",
+   "callouts": [
+    {
+     "t": 2963,
+     "kind": "KEY",
+     "text": "People search on AI tools, not just Google",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 3011,
+     "kind": "KEY",
+     "text": "ChatGPT, Perplexity, Claude and Gemini read social media",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 3077,
+     "kind": "KEY",
+     "text": "NAP: name, address, phone number",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 3088,
+     "kind": "TIP",
+     "text": "Keep your NAP the same everywhere online",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 3133,
+     "kind": "KEY",
+     "text": "Consistent posts bring organic enquiries",
+     "small": "",
+     "dur": 5.0
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "title": "Live: create a New Year offer poster and post it to Instagram",
+   "sub": "The skill in action",
+   "start": 3190,
+   "end": 3880,
+   "cuts": [],
+   "desc": "Call the Offer Poster Engine skill, answer its questions about your offer, ask for English copy, approve the poster and post it to Instagram through VimanaOS.",
+   "callouts": [
+    {
+     "t": 3232,
+     "kind": "STEP",
+     "text": "New chat → type / and pick Offer Poster Engine",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 3271,
+     "kind": "TIP",
+     "text": "Use the prompts from the prompt bank",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 3396,
+     "kind": "KEY",
+     "text": "The skill builds the offer first: dream outcome, audience, bonuses",
+     "small": "",
+     "dur": 6
+    },
+    {
+     "t": 3473,
+     "kind": "TIP",
+     "text": "Use your photo and logo from memory",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 3617,
+     "kind": "STEP",
+     "text": "Ask: I need it in English, for my clients",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 3634,
+     "kind": "STEP",
+     "text": "Approve, then it uploads to VimanaOS and posts to Instagram",
+     "small": "",
+     "dur": 6
+    },
+    {
+     "t": 3828,
+     "kind": "KEY",
+     "text": "Posted to Instagram in about 36 seconds",
+     "small": "",
+     "dur": 5.0
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "title": "Bulk outreach: contacts into the CRM, replies tracked",
+   "sub": "Campaign set-up",
+   "start": 3880,
+   "end": 4114,
+   "cuts": [],
+   "desc": "Upload business contacts into the VimanaOS CRM for a New Year campaign and track each one: not contacted, replied, call booked, not interested.",
+   "callouts": [
+    {
+     "t": 3900,
+     "kind": "QUESTION",
+     "text": "Ready? Type R in the chat",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 3976,
+     "kind": "STEP",
+     "text": "Upload your contacts to the VimanaOS CRM",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 3998,
+     "kind": "STEP",
+     "text": "Create a New Year campaign",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 4003,
+     "kind": "KEY",
+     "text": "Track each contact: not contacted → replied → call booked",
+     "small": "",
+     "dur": 6
+    },
+    {
+     "t": 4089,
+     "kind": "TIP",
+     "text": "The prompt is in the prompt bank",
+     "small": "",
+     "dur": 5.0
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "title": "WhatsApp templates: start small and add a call button",
+   "sub": "Avoid getting blocked",
+   "start": 4140,
+   "end": 4690,
+   "cuts": [],
+   "desc": "Create a WhatsApp template from your poster and offer, wait for approval, send to 10 then 20 contacts first, and add a Call button.",
+   "callouts": [
+    {
+     "t": 4161,
+     "kind": "STEP",
+     "text": "Poster + WhatsApp template from the same offer",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 4195,
+     "kind": "KEY",
+     "text": "Template approval takes about 3 to 6 hours",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 4211,
+     "kind": "TIP",
+     "text": "Send to 10 contacts first, then 20, then more",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 4221,
+     "kind": "KEY",
+     "text": "Thousands at once can get your number blocked",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 4245,
+     "kind": "KEY",
+     "text": "Start with a conversation starter: a poster and New Year wishes",
+     "small": "",
+     "dur": 6
+    },
+    {
+     "t": 4539,
+     "kind": "TIP",
+     "text": "Add a Call button to the template",
+     "small": "",
+     "dur": 5.0
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "title": "Review: the poster, the template and the CRM pipeline",
+   "sub": "What Claude built",
+   "start": 4690,
+   "end": 4993,
+   "cuts": [],
+   "desc": "Look at what Claude created: the community poster, the WhatsApp template waiting for approval, and the CRM with its campaign stages.",
+   "callouts": [
+    {
+     "t": 4720,
+     "kind": "KEY",
+     "text": "Poster ready for the community campaign",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 4741,
+     "kind": "STEP",
+     "text": "Template created: now wait for approval",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 4789,
+     "kind": "STEP",
+     "text": "Flow: export → Claude → VimanaOS → poster → template",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 4858,
+     "kind": "KEY",
+     "text": "Say yes: a contact group and CRM are created",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 4877,
+     "kind": "KEY",
+     "text": "Different stages for your New Year wishes campaign",
+     "small": "",
+     "dur": 6
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "title": "Every channel, and AI agents: member Q&A",
+   "sub": "WhatsApp, Instagram, LinkedIn, email",
+   "start": 4993,
+   "end": 5440,
+   "cuts": [
+    [
+     5193,
+     5226
+    ]
+   ],
+   "desc": "Reaching clients on WhatsApp, Instagram, LinkedIn and email, the AI agents already built, and members' questions about automatic posting.",
+   "callouts": [
+    {
+     "t": 4998,
+     "kind": "KEY",
+     "text": "One message across WhatsApp, Instagram, LinkedIn and email",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 5034,
+     "kind": "TIP",
+     "text": "AI agents: covered in future sessions",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 5116,
+     "kind": "KEY",
+     "text": "Agents built so far: WhatsApp, Instagram, website, landing page",
+     "small": "",
+     "dur": 6
+    },
+    {
+     "t": 5278,
+     "kind": "QUESTION",
+     "text": "Does automatic posting cost more?",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 5420,
+     "kind": "KEY",
+     "text": "Keep your NAP correct in every caption",
+     "small": "",
+     "dur": 5.0
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "title": "Wrap-up: next session, referrals and your review",
+   "sub": "Session 5 close",
+   "start": 5440,
+   "end": 5718,
+   "cuts": [],
+   "desc": "What's next (AI video editing and voice), a request to share the community and send a video review, and what AI makes possible.",
+   "callouts": [
+    {
+     "t": 5524,
+     "kind": "TIP",
+     "text": "Next session: AI video editing, voice and background noise",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 5600,
+     "kind": "TIP",
+     "text": "Share the community with friends and business owners",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 5619,
+     "kind": "TIP",
+     "text": "Send a short video review",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 5680,
+     "kind": "KEY",
+     "text": "AI is powerful: build it, implement it",
+     "small": "",
+     "dur": 4.5
+    }
+   ]
+  }
+ ]
+}
