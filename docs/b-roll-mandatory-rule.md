@@ -53,6 +53,10 @@ Built so far in the overlay engine (see the doc **B-ROLL ANIMATION ENGINE**):
 | `scan` | (v6) "15 min check + 20 min with coach": scan card with timer ring + 1-on-1 card |
 | `norules` | (v6) "No strict diet, no gym": cards stamped NO |
 | `offercard` | (v6) End card with offer text from the plan (l1/l2/l3/btn/l4/loc) |
+| `famage` | (v7) Family hook: paper-age cards (you / amma) vs FAMILY BODY AGE card that spins to ?? |
+| `famscan` | (v7) Family walks into the centre; each member's Body Age is scanned and ticked |
+| `bonus` | (v7) Gold bonus stack, three rows, per-row stamp (`stamps`), parametric title/foot |
+| `symptoms` (v7) | Now takes `rows`, `title`, `foot` and `mini` kinds bat/zz/wl/knee |
 | `vid` (v5) | Real or AI video clip as B-roll (full or split), with timed chips / big number overlay. Clip is composited by `comp.py` |
 | `questions` (v5) | "Your BMI? Mother's BMR? Wife's body fat?": 3 question cards + "தெரியாது?" stamp |
 | `checkup` (v5) | Day 3 centre visit: family walks in, BMI / BMR / FAT % rows tick |
