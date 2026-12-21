@@ -53,6 +53,11 @@ Built so far in the overlay engine (see the doc **B-ROLL ANIMATION ENGINE**):
 | `scan` | (v6) "15 min check + 20 min with coach": scan card with timer ring + 1-on-1 card |
 | `norules` | (v6) "No strict diet, no gym": cards stamped NO |
 | `offercard` | (v6) End card with offer text from the plan (l1/l2/l3/btn/l4/loc) |
+| `itlife` | (v7) Laptop with code lines, YEARS IN IT counter, GOOD SALARY chip, body-age gauge on ?? |
+| `agefast` | (v7) ME normal clock vs MY BODY clock spinning fast (body ageing faster) |
+| `tune` | (v7) FOOD / HABITS sliders sliding red to green, then a TUNED stamp |
+| `kgdown` | (v7) Falling weight graph + -N KG counter (spoken number only) + sleep-back chip |
+| `photos` | (v7) Client-supplied before/after photos cycling in a white frame, labelled CLIENT RESULTS • RESULTS VARY |
 | `vid` (v5) | Real or AI video clip as B-roll (full or split), with timed chips / big number overlay. Clip is composited by `comp.py` |
 | `questions` (v5) | "Your BMI? Mother's BMR? Wife's body fat?": 3 question cards + "தெரியாது?" stamp |
 | `checkup` (v5) | Day 3 centre visit: family walks in, BMI / BMR / FAT % rows tick |

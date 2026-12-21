@@ -30,6 +30,7 @@ engine/
                                alarm sleepback twocountry indiacities sleepcurve care + client endcard
   v5-family-health/            Coach Muthu (31 Oct 2026): engine.html (v3 + Tamil font) + render.js (Node Playwright)
   v6-body-age/                 Coach Muthu (21 Dec 2026): v5 + bodyage, symptoms, scan, norules, offercard scenes
+  v7-coach-story/              Coach Muthu Ad 2 (21 Dec 2026): v6 + itlife, agefast, tune, kgdown, photos scenes
                                + comp.py with video B-roll support. New: vid questions checkup mappin days client endcard
 videos/                        One folder per video (see videos/README.md)
 ```
