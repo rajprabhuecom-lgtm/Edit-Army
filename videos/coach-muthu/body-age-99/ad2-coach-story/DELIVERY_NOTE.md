@@ -6,14 +6,14 @@ File: coach_muthu_ad2_coach_story_99.mp4 - 1080x1920, 30 fps, 45.9 s, H.264 + AA
 - Source: raw take IMG_3393 (121.5 s). Only on-camera coach speech kept (15 lines, 19 cuts); every teleprompter read-out, retake and pause removed.
 - The coach's own wording and order are used (he says "Jey Nutrition centre", "No strict diet, no gym needed", "Just ₹99", the Guduvanchery / Nellikuppam Road / SRM School address).
 - Captions: Tamil + English, Alex Amos-style 1-3 word chunks with green/yellow/red keyword highlights.
-- Animated B-roll on 68% of the runtime (split screen, coach always visible):
+- Animated B-roll on 68% of the runtime (split screen with the coach visible, full screen for the photos):
   1. IT life: laptop, "18 YEARS IN IT" counter, GOOD SALARY chip, body-age gauge on "??"
   2. Symptoms board: sleep, 4 மணிக்கே tired battery, weight creeping up
   3. ME clock vs MY BODY clock spinning faster (body ageing faster)
   4. FOOD / HABITS sliders tuned red to green
   5. His result: falling weight graph, "-16 KG", sleep came back
   6. Jey Nutrition Centre: 15 MIN body age check + 20 MIN one-to-one with coach
-  7. "8 YEARS COACHING": the client before/after photos from Drive, labelled "CLIENT RESULTS • RESULTS VARY PERSON TO PERSON"
+  7. "8 YEARS COACHING": all 6 client before/after photos from Drive, full screen and large (about 1 s each), labelled "CLIENT RESULTS • RESULTS VARY PERSON TO PERSON"
   8. STRICT DIET / GYM cards stamped "NO"
 - On-face text: "18 YEARS IN IT" hook, "JUST ₹99", BOOK NOW button, location badge.
 - End card: FAMILY BODY AGE CHECK ₹99 · 15 MIN CHECK • 20 MIN 1-ON-1 COACHING · BOOK NOW · Opp. SRM School, Nellikuppam Road · Jey Nutrition Centre, Guduvanchery.

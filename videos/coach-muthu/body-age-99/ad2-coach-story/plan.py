@@ -34,7 +34,7 @@ def s2o(t):
 def o2s(t):
     i = max(0, bisect.bisect_right(ostarts, t) - 1); return keep[i][0] + (t - ostarts[i])
 
-IMG = ['img/t1.jpg', 'img/t2.jpg', 'img/t3.jpg']   # client before/after photos from the Drive "Tranformation Images" folder (ones with labels/disclaimers)
+IMG = [f'img/t{i}.jpg' for i in range(1, 7)]   # all 6 client before/after photos from the Drive "Tranformation Images" folder
 # B-roll: (id, s0, s1, scene, layout, extra, keyword). 'cues' are SOURCE times, converted to scene-relative output time.
 BROLL = [
  ('B01', 10.55, 14.60, 'itlife', 'split', dict(cues=[10.62, 11.35, 12.75]), '"18 years in IT, good salary - but my body age?"'),
@@ -44,7 +44,7 @@ BROLL = [
  ('B04', 42.24, 44.58, 'tune', 'split', dict(cues=[42.35, 43.30]), '"I tuned my food and my habits"'),
  ('B05', 47.44, 52.28, 'kgdown', 'split', dict(cues=[47.52, 51.15], kg=16), '"16 kilo weight loss, sleep came back"'),
  ('B06', 62.16, 74.50, 'scan', 'split', dict(cues=[62.60, 71.30], title='<span class="y">JEY NUTRITION</span> CENTRE'), '"body age in 15 minutes, then 20 minutes one-to-one"'),
- ('B07', 79.22, 91.04, 'photos', 'split', dict(imgs=IMG, per=2.15, title='<span class="y">8 YEARS</span> COACHING'), '"8 years wellness coaching - food and habits"'),
+ ('B07', 79.22, 91.04, 'photos', 'full', dict(imgs=IMG, per=1.06, size=880, ftop=170, ly=1075, lfs=34, ttop=50, title='<span class="y">8 YEARS</span> COACHING'), '"8 years wellness coaching - food and habits"'),
  ('B08', 91.66, 95.72, 'norules', 'split', dict(cues=[91.85, 93.55], foot=''), '"no strict diet, no gym needed"'),
 ]
 GFX = [

@@ -472,9 +472,9 @@ S.kgdown=(it)=>{const kg=it.kg||16;const el=mk(stage(it,`<div class="ttl stroke 
   const n=Math.round(kg*ease((t-.3)/1.0));const k=q(el,'.kg');k.textContent='-'+n;k.style.transform=`scale(${t>1.3?pop(t-1.3,.3):1})`;popIn(q(el,'.sb'),dt-cu[1])}}};
 
 /* photos: client before/after photos cycling in a frame with a results-may-vary label. it.imgs = paths relative to engine.html */
-S.photos=(it)=>{const im=it.imgs||[];const el=mk(stage(it,`<div class="ttl stroke t1" style="top:24px;font-size:66px">${it.title||'<span class="y">REAL</span> TRANSFORMATIONS'}</div>
-  ${im.map((s,i)=>`<div class="ph card" style="left:${540-240}px;top:112px;width:480px;height:480px;padding:10px;background:#fff;border-color:#fff;overflow:hidden"><img src="${s}" style="width:100%;height:100%;object-fit:contain;background:#fff;border-radius:22px"></div>`).join('')}
-  <div class="lb" style="position:absolute;left:0;right:0;top:${it.ly||604}px;text-align:center;z-index:6"><span class="chip" style="background:var(--ob);border:4px solid var(--em);color:var(--pl);font-size:30px">${it.label||'CLIENT RESULTS • RESULTS VARY PERSON TO PERSON'}</span></div>`));
+S.photos=(it)=>{const im=it.imgs||[];const el=mk(stage(it,`<div class="ttl stroke t1" style="top:${it.ttop||24}px;font-size:66px">${it.title||'<span class="y">REAL</span> TRANSFORMATIONS'}</div>
+  ${im.map((s,i)=>`<div class="ph card" style="left:${540-(it.size||480)/2}px;top:${it.ftop||112}px;width:${it.size||480}px;height:${it.size||480}px;padding:10px;background:#fff;border-color:#fff;overflow:hidden"><img src="${s}" style="width:100%;height:100%;object-fit:contain;background:#fff;border-radius:22px"></div>`).join('')}
+  <div class="lb" style="position:absolute;left:0;right:0;top:${it.ly||604}px;text-align:center;z-index:6"><span class="chip" style="background:var(--ob);border:4px solid var(--em);color:var(--pl);font-size:${it.lfs||30}px">${it.label||'CLIENT RESULTS • RESULTS VARY PERSON TO PERSON'}</span></div>`));
  const per=it.per||2.2;
  return {el,upd(dt){popIn(q(el,'.t1'),dt);const ph=qa(el,'.ph');const k=Math.min(ph.length-1,Math.floor(dt/per));
   ph.forEach((x,i)=>{const t=dt-i*per;const on=i==k;x.style.display=(i==k||i==k-1)?'block':'none';
