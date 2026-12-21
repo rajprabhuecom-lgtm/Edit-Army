@@ -1,0 +1,841 @@
+{
+ "src": "/tmp/claude-0/s/767102065207/scratchpad/s6/src/session.mp4",
+ "src16k": "/tmp/claude-0/s/767102065207/scratchpad/s6/src/audio16k.wav",
+ "drive_source": "https://drive.google.com/file/d/1WdyTMcQG6bDSVeiyTtLFmeAA9JrkInNH/view",
+ "date_label": "Session 6 · Live Q&A · 21 Dec 2026",
+ "course": "Tamil AI Powerhouse · Session 6 · Live Q&A (21 Dec 2026)",
+ "silence": {
+  "db": -38,
+  "min": 1.0,
+  "pad": 0.3
+ },
+ "src_duration": 4220.24,
+ "redact": [],
+ "layout": [
+  [
+   0,
+   78,
+   0,
+   42,
+   2200,
+   1248
+  ],
+  [
+   78,
+   84,
+   1914,
+   0,
+   286,
+   644
+  ],
+  [
+   84,
+   269,
+   0,
+   0,
+   2200,
+   1232
+  ],
+  [
+   269,
+   305,
+   0,
+   42,
+   2200,
+   1248
+  ],
+  [
+   305,
+   410,
+   6,
+   354,
+   2188,
+   628
+  ],
+  [
+   410,
+   416,
+   0,
+   42,
+   2200,
+   1248
+  ],
+  [
+   416,
+   429,
+   6,
+   354,
+   2188,
+   628
+  ],
+  [
+   429,
+   449,
+   0,
+   42,
+   2200,
+   1248
+  ],
+  [
+   449,
+   458,
+   6,
+   354,
+   2188,
+   628
+  ],
+  [
+   458,
+   467,
+   1874,
+   482,
+   326,
+   372
+  ],
+  [
+   467,
+   1444,
+   0,
+   134,
+   2200,
+   1068
+  ],
+  [
+   1444,
+   1450,
+   0,
+   42,
+   2200,
+   1248
+  ],
+  [
+   1450,
+   1478,
+   6,
+   354,
+   2194,
+   628
+  ],
+  [
+   1478,
+   2316,
+   0,
+   42,
+   2200,
+   1248
+  ],
+  [
+   2316,
+   2346,
+   6,
+   18,
+   2194,
+   1256
+  ],
+  [
+   2346,
+   2350,
+   6,
+   354,
+   2188,
+   628
+  ],
+  [
+   2350,
+   2358,
+   1554,
+   298,
+   646,
+   736
+  ],
+  [
+   2358,
+   2428,
+   6,
+   354,
+   2188,
+   628
+  ],
+  [
+   2428,
+   2434,
+   54,
+   126,
+   2146,
+   1088
+  ],
+  [
+   2434,
+   2580,
+   0,
+   122,
+   2200,
+   1092
+  ],
+  [
+   2580,
+   2628,
+   0,
+   66,
+   2200,
+   1204
+  ],
+  [
+   2628,
+   2635,
+   0,
+   66,
+   2200,
+   1200
+  ],
+  [
+   2635,
+   2647,
+   0,
+   66,
+   2200,
+   1200
+  ],
+  [
+   2647,
+   2756,
+   0,
+   66,
+   2200,
+   1204
+  ],
+  [
+   2756,
+   2777,
+   0,
+   122,
+   2200,
+   1092
+  ],
+  [
+   2777,
+   2783,
+   6,
+   354,
+   2188,
+   628
+  ],
+  [
+   2783,
+   2792,
+   0,
+   42,
+   2200,
+   1248
+  ],
+  [
+   2792,
+   3100,
+   6,
+   354,
+   2188,
+   628
+  ],
+  [
+   3100,
+   4220.24,
+   0,
+   42,
+   2200,
+   1248
+  ]
+ ],
+ "lessons": [
+  {
+   "n": 1,
+   "title": "Welcome: the 5 core values of Tamil AI Powerhouse",
+   "sub": "Session 6 opening",
+   "start": 18,
+   "end": 282,
+   "cuts": [
+    [
+     47,
+     68
+    ]
+   ],
+   "desc": "What this Q&A covers (websites, WhatsApp automation, contacts in VimanaOS) and the community's five core values.",
+   "callouts": [
+    {
+     "t": 28,
+     "kind": "KEY",
+     "text": "Today: websites, WhatsApp automation and your contacts",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 96,
+     "kind": "STEP",
+     "text": "1. Lifelong learner",
+     "small": "New AI updates arrive every week",
+     "dur": 5.0
+    },
+    {
+     "t": 153,
+     "kind": "STEP",
+     "text": "2. Long-term thinking",
+     "small": "A clear vision for the next 5–10 years",
+     "dur": 5.0
+    },
+    {
+     "t": 178,
+     "kind": "STEP",
+     "text": "3. Fast implementer",
+     "small": "Ideas only count once they are put into action",
+     "dur": 5.0
+    },
+    {
+     "t": 217,
+     "kind": "STEP",
+     "text": "4. Feedback-driven",
+     "small": "Use feedback to get better every week",
+     "dur": 5.0
+    },
+    {
+     "t": 244,
+     "kind": "STEP",
+     "text": "5. Habit design",
+     "small": "Make growth a daily habit",
+     "dur": 5.0
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Member Q&A: turn 370 contacts into a loyalty programme",
+   "sub": "Live in VimanaOS",
+   "start": 468,
+   "end": 716,
+   "cuts": [],
+   "desc": "A member's contacts are already in VimanaOS lead management. Use them for a WhatsApp welcome sequence, a loyalty programme, referrals and a free e-book.",
+   "callouts": [
+    {
+     "t": 488,
+     "kind": "STEP",
+     "text": "VimanaOS → Lead Management → your contacts",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 500,
+     "kind": "STEP",
+     "text": "First, put the contacts into a contact group",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 519,
+     "kind": "KEY",
+     "text": "Send every contact in the group a WhatsApp message",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 527,
+     "kind": "TIP",
+     "text": "Invite existing customers to a loyalty programme",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 538,
+     "kind": "TIP",
+     "text": "Loyalty members bring referrals: thank them with a gift",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 627,
+     "kind": "KEY",
+     "text": "A message sequence: day 1, day 2, day 3 …",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 669,
+     "kind": "TIP",
+     "text": "Tie campaigns to the season: New Year, Pongal",
+     "small": "",
+     "dur": 5.0
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Check your WhatsApp welcome sequence and templates",
+   "sub": "Member Q&A",
+   "start": 855,
+   "end": 1000,
+   "cuts": [],
+   "desc": "Open the welcome sequence Claude wrote, check each message and its WhatsApp template, and confirm before it goes live.",
+   "callouts": [
+    {
+     "t": 868,
+     "kind": "STEP",
+     "text": "Open the welcome sequence and check where it starts",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 885,
+     "kind": "STEP",
+     "text": "Ask Claude for the message templates",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 964,
+     "kind": "KEY",
+     "text": "Message 1 greets each contact by name, from your business",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 990,
+     "kind": "ANSWER",
+     "text": "Ready: the sequence is set up and confirmed",
+     "small": "",
+     "dur": 5.0
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Prompt Claude for 5 WhatsApp workflows that bring repeat orders",
+   "sub": "Context, role, format",
+   "start": 1014,
+   "end": 1430,
+   "cuts": [],
+   "desc": "A spoken prompt asks Claude, as a 30-year business strategist, for five WhatsApp workflows for known contacts. Then: why context, role and format matter, the five ideas, and how to send templates safely.",
+   "callouts": [
+    {
+     "t": 1029,
+     "kind": "STEP",
+     "text": "Speak the prompt: 5 WhatsApp workflows for my contact group",
+     "small": "",
+     "dur": 6
+    },
+    {
+     "t": 1076,
+     "kind": "TIP",
+     "text": "Give Claude a role: a strategist with 30 years' experience",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 1172,
+     "kind": "KEY",
+     "text": "Every prompt needs 3 things",
+     "small": "Context · Role · Format",
+     "dur": 6
+    },
+    {
+     "t": 1241,
+     "kind": "ANSWER",
+     "text": "Idea 1: a partners club for your known contacts",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 1275,
+     "kind": "ANSWER",
+     "text": "Idea 2: a New Year / Pongal reconnect message",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 1294,
+     "kind": "ANSWER",
+     "text": "Idea 3: a customer referral reward",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 1321,
+     "kind": "STEP",
+     "text": "Review each WhatsApp template, then send it for Meta approval",
+     "small": "",
+     "dur": 6
+    },
+    {
+     "t": 1389,
+     "kind": "TIP",
+     "text": "Send slowly: a few messages a day, then a few more",
+     "small": "",
+     "dur": 5.0
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Member Q&A: load 5,425 business contacts into VimanaOS",
+   "sub": "Live in Claude",
+   "start": 1452,
+   "end": 1940,
+   "cuts": [
+    [
+     1484,
+     1513
+    ],
+    [
+     1620,
+     1737
+    ],
+    [
+     1782,
+     1810
+    ]
+   ],
+   "desc": "A member uploads a contacts file in Claude, then asks Claude how many contacts reached VimanaOS, in which groups and which CRM.",
+   "callouts": [
+    {
+     "t": 1514,
+     "kind": "STEP",
+     "text": "In Claude, open your earlier chat and upload the contacts file",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 1606,
+     "kind": "KEY",
+     "text": "5,425 business contacts found in the file",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 1749,
+     "kind": "STEP",
+     "text": "Ask: how many contacts are in VimanaOS, and in which groups?",
+     "small": "",
+     "dur": 6
+    },
+    {
+     "t": 1859,
+     "kind": "ANSWER",
+     "text": "16 contact groups, created in the CRM",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 1877,
+     "kind": "KEY",
+     "text": "Each upload file takes up to 500 contacts",
+     "small": "So big categories are split into 2–3 groups",
+     "dur": 6
+    },
+    {
+     "t": 1893,
+     "kind": "TIP",
+     "text": "Contacts with no business keywords were left out",
+     "small": "",
+     "dur": 5.0
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Dictate a prompt: 5 personal WhatsApp workflows for known contacts",
+   "sub": "Member Q&A",
+   "start": 1940,
+   "end": 2303,
+   "cuts": [
+    [
+     2224,
+     2250
+    ]
+   ],
+   "desc": "Speak a prompt that asks Claude for five personal, caring WhatsApp workflows for close business contacts, then turn the best idea into Meta templates.",
+   "callouts": [
+    {
+     "t": 1949,
+     "kind": "STEP",
+     "text": "Tell Claude what is in your contact list",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 1962,
+     "kind": "STEP",
+     "text": "Ask it, as a business strategist, for a New Year roadmap",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 2005,
+     "kind": "KEY",
+     "text": "Keep the messages personal: empathy and care first",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 2100,
+     "kind": "STEP",
+     "text": "Pick one idea, write the messages, then make Meta templates",
+     "small": "",
+     "dur": 6
+    },
+    {
+     "t": 2185,
+     "kind": "TIP",
+     "text": "Review and correct each message before you approve it",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 2267,
+     "kind": "KEY",
+     "text": "Your contacts are a gold mine",
+     "small": "",
+     "dur": 5.0
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Download the Offer Poster skill from the LMS and add it to Claude",
+   "sub": "Member Q&A on an iPad",
+   "start": 2305,
+   "end": 2780,
+   "cuts": [
+    [
+     2318,
+     2428
+    ],
+    [
+     2557,
+     2607
+    ]
+   ],
+   "desc": "Where to find the Offer Poster Engine skill in the community LMS (week 3, lesson 5 resources) and how to upload it in Claude as a plugin.",
+   "callouts": [
+    {
+     "t": 2471,
+     "kind": "STEP",
+     "text": "Open the community LMS",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 2518,
+     "kind": "STEP",
+     "text": "Week 3 → Contacts, CRM, Instagram post → Lesson 5",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 2536,
+     "kind": "STEP",
+     "text": "Open Resources and download the skill file",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 2675,
+     "kind": "STEP",
+     "text": "Claude → Plugins → Upload plugin",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 2703,
+     "kind": "STEP",
+     "text": "Choose the file from your Downloads",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 2758,
+     "kind": "TIP",
+     "text": "Then create an offer for your other contacts",
+     "small": "",
+     "dur": 5.0
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "Member Q&A: Claude's free limit, and connecting an existing domain",
+   "sub": "Domains and DNS",
+   "start": 2783,
+   "end": 3100,
+   "cuts": [
+    [
+     2805,
+     2833
+    ]
+   ],
+   "desc": "Why a paid Claude plan matters for this work, and how to point a domain that already has a website at VimanaOS: the CNAME and A records, with Claude guiding each change.",
+   "callouts": [
+    {
+     "t": 2853,
+     "kind": "ANSWER",
+     "text": "The free plan runs out fast: a paid plan gets the work done",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 2914,
+     "kind": "KEY",
+     "text": "Connecting a domain uses two records",
+     "small": "CNAME and A",
+     "dur": 6
+    },
+    {
+     "t": 2947,
+     "kind": "TIP",
+     "text": "An old website on the domain? Its records must be changed first",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 3010,
+     "kind": "STEP",
+     "text": "Show Claude a screenshot of your DNS page",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 3047,
+     "kind": "ANSWER",
+     "text": "Claude tells you which value to delete and which to add",
+     "small": "",
+     "dur": 6
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title": "Proactive AI: let an assistant prepare the work before you ask",
+   "sub": "Next session and AI assistants",
+   "start": 3101,
+   "end": 3756,
+   "cuts": [
+    [
+     3632,
+     3660
+    ]
+   ],
+   "desc": "The next session (AI video with your own face and voice), then the difference between reactive chatbots and a proactive assistant on your phone that prepares meetings, research and follow-ups.",
+   "callouts": [
+    {
+     "t": 3150,
+     "kind": "KEY",
+     "text": "Next session: AI video with your own face and voice",
+     "small": "Thursday",
+     "dur": 6
+    },
+    {
+     "t": 3258,
+     "kind": "KEY",
+     "text": "A proactive agent does the work before you ask",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 3271,
+     "kind": "DEMO",
+     "text": "Example: meeting notes → research → a report ready for the client",
+     "small": "",
+     "dur": 6
+    },
+    {
+     "t": 3508,
+     "kind": "KEY",
+     "text": "Reactive: chat apps answer only when you ask",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 3521,
+     "kind": "KEY",
+     "text": "Proactive: the assistant watches and prepares for you",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 3610,
+     "kind": "TIP",
+     "text": "Use AI to grow revenue, not for things that don't matter",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 3726,
+     "kind": "STEP",
+     "text": "Install the app on your phone and log in with your Claude account",
+     "small": "",
+     "dur": 6
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "title": "Is it safe to give AI your data? And apps built by AI",
+   "sub": "Member question and wrap-up",
+   "start": 3756,
+   "end": 4215,
+   "cuts": [
+    [
+     4141,
+     4171
+    ]
+   ],
+   "desc": "A member asks whether sharing personal data with AI is a risk, and whether apps built by AI are hard to fix later. How AI is changing work, where to draw the line on personal data, and the wrap-up.",
+   "callouts": [
+    {
+     "t": 3760,
+     "kind": "QUESTION",
+     "text": "Is giving AI more personal data a risk?",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 3765,
+     "kind": "QUESTION",
+     "text": "If AI builds my app, can I fix errors later?",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 3905,
+     "kind": "KEY",
+     "text": "Use AI fully for business, set limits for personal life",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 3913,
+     "kind": "TIP",
+     "text": "Keep personal WhatsApp, bank, email and logins away from AI",
+     "small": "",
+     "dur": 6
+    },
+    {
+     "t": 3962,
+     "kind": "ANSWER",
+     "text": "Business connectors are fine: they grow the business",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 3974,
+     "kind": "ANSWER",
+     "text": "Yes: apps built with AI are best fixed with AI too",
+     "small": "",
+     "dur": 5.0
+    },
+    {
+     "t": 4206,
+     "kind": "KEY",
+     "text": "Let's grow together",
+     "small": "",
+     "dur": 5.0
+    }
+   ]
+  }
+ ]
+}
