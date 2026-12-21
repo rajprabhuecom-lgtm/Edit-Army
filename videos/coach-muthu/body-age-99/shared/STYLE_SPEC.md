@@ -10,7 +10,8 @@ Every ad thread follows this file. Repo rules in `CLAUDE.md` and `docs/b-roll-*.
 | Raw takes (4K HEVC MOV, 30 fps, portrait via rotation tag) | User's PC: `C:\Users\HP\Downloads\IMG_3392.MOV`, `IMG_3393.MOV`, `IMG_3394.MOV` |
 | Stageable parts (stream copy, 65 s each, under 400 MB) | `C:\Users\HP\Downloads\coach_muthu_work\IMG_339x_part0.mov`, `_part1.mov` |
 | 16 kHz mono audio | same folder, `IMG_339x_16k.wav` |
-| Whisper transcripts (Tamil, large-v3) | `/mnt/project-files/coach-muthu/transcripts/IMG_339x.json` |
+| Take to ad mapping | IMG_3392 = Ad 1 Body Age, IMG_3393 = Ad 2 Coach's IT story, IMG_3394 = Ad 3 Whole Family (checked from the first 25 s of each) |
+| First-25 s transcripts | `/mnt/project-files/coach-muthu/transcripts/` (full transcripts: each ad thread makes its own) |
 | Reference ads (2), contact sheets, SFX event maps | `/mnt/project-files/coach-muthu/shared/reference/` |
 | Scripts PDF | `/mnt/project-files/coach-muthu/shared/scripts/coach-muthu-3-ad-scripts.pdf` |
 | Before/after photos (6) | `/mnt/project-files/coach-muthu/shared/transformation-images/` (Drive folder has 7) |
@@ -20,6 +21,12 @@ Device limits (user's PC via device tools): one call runs 180 s max, background 
 when the call ends, 2 cores. Staging: 400 MB per file, 500 MB per call. So stage the `_part` files
 one at a time, then do all heavy work in the container. HuggingFace is blocked; transcribe with
 sherpa-onnx + Whisper large-v3 int8 from the sherpa-onnx GitHub release (`whisper_tx.py` here).
+It is slow on 4 cores (~6 min per 25 s chunk) and stops at 6 tokens/s on dense Tamil: use
+10-15 s chunks cut at silences, or raise `max_tokens_per_second`. Whisper loops ("die die die")
+on prompter/music stretches: treat those as cut candidates. Takes contain repeated lines
+(retakes after the prompter): keep the cleanest one.
+Wardrobe on these takes is a cream shirt (not the black tees in the PDF); frames checked show
+the coach alone, so confirm whether Vijimuthu is on camera in IMG_3394 before planning Ad 3.
 
 ## Prabhuraj's rules (answers, Dec 21 2026)
 
