@@ -1,0 +1,59 @@
+<!doctype html>
+<!-- v7 session overview slides ("00 · What was done"). Landscape 1920x1080.
+     show(cfg) draws one static slide. Modes: cover | lessons | bullets | close -->
+<html><head><meta charset="utf-8">
+<link rel="stylesheet" href="../../brand/tamil-ai-powerhouse/brand.css">
+<style>
+html,body{margin:0;width:1920px;height:1080px;overflow:hidden;font-family:Mont,sans-serif;color:var(--wh);background:#080A0D}
+.full{position:absolute;inset:0;background:radial-gradient(1300px 760px at 50% 40%,#10201c 0%,#0b1013 48%,#080A0D 100%)}
+.grid{position:absolute;inset:0;background-image:linear-gradient(rgba(0,200,150,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(0,200,150,.06) 1px,transparent 1px);background-size:64px 64px}
+.abs{position:absolute}
+.brand{left:110px;top:70px;display:flex;align-items:center;gap:20px}
+.brand .nm{font-weight:900;font-size:28px;letter-spacing:2px}
+.brand .nm b{color:var(--em)} .brand .nm i{font-style:normal;font-family:Anton;color:var(--ye);letter-spacing:4px;font-weight:400}
+.kick{font-weight:900;font-size:28px;letter-spacing:5px;color:var(--em)}
+.h1{font-weight:900;font-size:84px;line-height:1.06;letter-spacing:-.5px;max-width:1650px}
+.h2{font-weight:900;font-size:58px;line-height:1.1}
+.sub{font-weight:700;font-size:36px;color:#C9D3DD;line-height:1.35;max-width:1600px}
+.chips{display:flex;gap:18px;flex-wrap:wrap}
+.chip{padding:14px 28px;border-radius:999px;font-weight:900;font-size:30px;letter-spacing:1px;background:rgba(0,200,150,.14);border:2px solid rgba(0,200,150,.55)}
+.chip.y{background:rgba(255,214,10,.12);border-color:rgba(255,214,10,.6)}
+.rows{display:flex;flex-direction:column;gap:18px}
+.row{display:flex;align-items:center;gap:26px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);border-radius:18px;padding:12px 26px 12px 12px}
+.row img{width:224px;height:126px;object-fit:cover;border-radius:12px}
+.row .n{font-family:Anton;font-size:48px;color:var(--ye);width:90px;text-align:center}
+.row .t{flex:1;font-weight:900;font-size:36px;line-height:1.2}
+.row .d{font-weight:900;font-size:30px;color:var(--em)}
+.bl{display:flex;flex-direction:column;gap:22px;max-width:1660px}
+.b{display:flex;gap:22px;font-weight:700;font-size:36px;line-height:1.32}
+.b:before{content:'';flex:0 0 16px;height:16px;border-radius:50%;margin-top:14px;background:var(--c,#00C896);box-shadow:0 0 14px var(--c,#00C896)}
+.foot{left:110px;bottom:56px;font-weight:700;font-size:24px;color:var(--mu);letter-spacing:2px}
+</style></head><body><div id="st"></div>
+<script>
+let ICON='';
+async function loadIcon(){const r=await fetch('../../brand/tamil-ai-powerhouse/logo.svg');const s=await r.text();
+ const d=new DOMParser().parseFromString(s,'image/svg+xml');const defs=d.querySelector('defs').outerHTML;const g=d.querySelector('#tap-icon');g.removeAttribute('transform');
+ ICON=`<svg viewBox="-10 -10 320 340" xmlns="http://www.w3.org/2000/svg">${defs}${g.outerHTML}</svg>`;}
+const brand=()=>`<div class="abs brand"><div style="width:74px;height:80px">${ICON}</div><div class=nm>TAMIL <b>AI</b> <i>POWERHOUSE</i></div></div>`;
+async function show(C){await loadIcon();const st=document.getElementById('st');
+ let h=`<div class=full></div><div class=grid></div>${brand()}<div class="abs foot">${C.foot||''}</div>`;
+ if(C.mode==='cover'){
+  h+=`<div class=abs style="left:110px;top:290px"><div class=kick>${C.kick}</div>
+   <div class=h1 style="margin-top:22px">${C.title}</div><div class=sub style="margin-top:28px">${C.sub}</div>
+   <div class=chips style="margin-top:46px">${C.chips.map((c,i)=>`<div class="chip ${i%2?'y':''}">${c}</div>`).join('')}</div></div>`;
+ }
+ if(C.mode==='lessons'){
+  h+=`<div class=abs style="left:110px;top:170px;width:1700px"><div class=kick>${C.kick}</div>
+   <div class=rows style="margin-top:26px">${C.rows.map(r=>`<div class=row>${r.img?`<img src="${r.img}">`:''}<div class=n>${r.n}</div><div class=t>${r.t}</div><div class=d>${r.d}</div></div>`).join('')}</div></div>`;
+ }
+ if(C.mode==='bullets'){
+  h+=`<div class=abs style="left:110px;top:200px"><div class=kick>${C.kick}</div><div class=h2 style="margin:20px 0 40px">${C.title}</div>
+   <div class=bl>${C.items.map(b=>`<div class=b style="--c:${C.color||'#00C896'}">${b}</div>`).join('')}</div></div>`;
+ }
+ if(C.mode==='close'){
+  h+=`<div class=abs style="left:0;width:1920px;top:330px;text-align:center"><div style="width:150px;height:160px;margin:0 auto">${ICON}</div>
+   <div class=h1 style="margin:40px auto 0">${C.title}</div><div class=sub style="margin:24px auto 0">${C.sub}</div></div>`;
+ }
+ st.innerHTML=h; await Promise.all([...document.images].map(i=>i.complete?1:new Promise(r=>{i.onload=i.onerror=r})));
+}
+</script></body></html>
