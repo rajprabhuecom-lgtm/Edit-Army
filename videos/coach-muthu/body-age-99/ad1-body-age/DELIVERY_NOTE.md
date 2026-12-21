@@ -20,3 +20,10 @@ File: coach_muthu_ad1_body_age_99.mp4 - 1080x1920, 30 fps, 34.6 s, H.264 + AAC, 
 - "Jey Nutrition centre" is what the coach says on camera. The script said "fitness centre".
 - The 0:00 hook starts straight on "உங்க birthday படி..." (no intro).
 - For Meta, the ad makes no health claim; "No strict diet, no gym needed" is the coach's own line.
+
+## v2 (Dec 21): before/after photos added
+- File: coach_muthu_ad1_body_age_99_v2.mp4 (34.6 s, -14 LUFS). Also in PC Downloads\coach_muthu_work\.
+- Where: 0:17 to 0:22, full-screen "8 YEARS • REAL RESULTS" scene while the coach says "8 years wellness coaching... food... habits".
+- All 6 photos from the Tranformation Images folder, shown one by one (slide-in, gold flash, shine sweep, 1/6 counter, swipe SFX on each).
+- "RESULTS VARY FROM PERSON TO PERSON" stays on screen the whole time; the client's own disclaimers inside the photos are kept as-is. No numbers added beyond what the photos already show.
+- Replaced the v1 "8 YEARS" text and "FOOD + HABITS" badge in that stretch. Everything else is unchanged.

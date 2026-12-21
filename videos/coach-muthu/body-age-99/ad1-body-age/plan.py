@@ -37,12 +37,13 @@ BROLL = [
  ('B01', 8.30, 17.30, 'bodyage', 'split', dict(cues=[8.55, 11.00]), '"birthday age 40 - but your body age?"'),
  ('B02', 31.40, 44.55, 'symptoms', 'split', dict(cues=[31.55, 36.65, 42.30], ftc=43.40), '"tired at 4, poor sleep, weight creeping up"'),
  ('B03', 54.20, 79.35, 'scan', 'split', dict(cues=[56.40, 77.50]), '"Guduvanchery centre: 15 min body check, 20 min with me"'),
+ ('B05', 83.10, 94.50, 'beforeafter', 'full', dict(ocues=[0.12, 1.30, 2.25, 3.15, 4.05, 4.95],
+        imgs=[f'ba/{i}.jpg' for i in range(1, 7)], title='<span class="y">8 YEARS</span> • REAL RESULTS', disc='RESULTS VARY FROM PERSON TO PERSON'),
+  '"8 years of wellness coaching, food + habits" -> real client before/after photos'),
  ('B04', 98.05, 100.30, 'norules', 'split', dict(cues=[98.25, 99.20], ftc=99.75), '"no strict diet, no gym needed"'),
 ]
 GFX = [
  ('badge', 7.10, 8.30, {'html': '🎂 AGE 40?', 'y': 230, 'bg': 'var(--yl)', 'fg': '#000', 'size': 76}),
- ('text', 83.14, 85.42, {'html': '<span class="y">8 YEARS</span><br>WELLNESS COACHING', 'y': 200, 'size': 86}),
- ('badge', 87.70, 94.44, {'html': '🍲 FOOD + 🔁 HABITS', 'y': 230, 'bg': 'var(--em)', 'fg': '#04110c', 'size': 62}),
  ('flash', 103.18, 103.33, {}),
  ('text', 103.18, 104.85, {'html': 'JUST <span class="y">₹99</span>', 'y': 210, 'size': 170}),
  ('cta', 107.82, 111.10, {'label': '👇 BOOK NOW', 'badge': '📅 FIX YOUR APPOINTMENT', 'y': 1060}),
@@ -86,6 +87,9 @@ def build():
         if 'cues' in ex:
             c = ex.pop('cues'); d['cues'] = rel(c)
             if sc in CUE_SFX: sfx += [(x + (0.35 if sc == 'norules' else 0), CUE_SFX[sc]) for x in c]
+        if 'ocues' in ex:   # cues given directly in scene-relative output time
+            c = ex.pop('ocues'); d['cues'] = c
+            sfx += [(o0 + x, 'swipe', 1) for x in c[1:]]
         if 'ftc' in ex: d['ftc'] = rel([ex.pop('ftc')])[0]
         d.update(ex); items.append(d)
         sfx.append((o0 - 0.12, 'whoosh', 1))
