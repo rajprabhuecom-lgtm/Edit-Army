@@ -48,6 +48,11 @@ Built so far in the overlay engine (see the doc **B-ROLL ANIMATION ENGINE**):
 | `transform` | "Your experience → 3-day event" before/after cards |
 | `chart` | "More walk-ins": bars growing |
 | `pin` | "Next pin, fast": rocket climbing a rank ladder |
+| `bodyage` | (v6) "Birthday age vs body age": birth certificate AGE 40 vs spinning body-age gauge landing on ?? |
+| `symptoms` | (v6) "Tired / no sleep / weight up": battery draining, Zzz, rising line chart |
+| `scan` | (v6) "15 min check + 20 min with coach": scan card with timer ring + 1-on-1 card |
+| `norules` | (v6) "No strict diet, no gym": cards stamped NO |
+| `offercard` | (v6) End card with offer text from the plan (l1/l2/l3/btn/l4/loc) |
 | `vid` (v5) | Real or AI video clip as B-roll (full or split), with timed chips / big number overlay. Clip is composited by `comp.py` |
 | `questions` (v5) | "Your BMI? Mother's BMR? Wife's body fat?": 3 question cards + "தெரியாது?" stamp |
 | `checkup` (v5) | Day 3 centre visit: family walks in, BMI / BMR / FAT % rows tick |
