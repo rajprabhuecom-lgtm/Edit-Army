@@ -41,6 +41,9 @@ def o2s(t):
     i = max(0, bisect.bisect_right(ostarts, t) - 1); return keep[i][0] + (t - ostarts[i])
 
 # B-roll: (id, s0, s1, scene, layout, extra, keyword). 'cues' are SOURCE times, converted to scene-relative output time.
+# client before/after photos from the Drive "Tranformation Images" folder (all carry before/after labels; the scene adds a results-vary chip)
+IMG = ['img/t1.jpg', 'img/t2.jpg', 'img/t3.jpg', 'img/t4.jpg', 'img/t5.jpg']
+
 BROLL = [
  ('B01', 6.30, 18.20, 'famage', 'split', dict(cues=[7.20, 8.75, 14.30]), '"birth certificate: you 40, amma 65 - family\'s real age?"'),
  ('B02', 24.42, 33.30, 'symptoms', 'split', dict(cues=[24.60, 26.10, 30.60], ftc=32.20, mini=['knee', 'bat', 'wl'],
@@ -52,13 +55,12 @@ BROLL = [
    title='கூடவே <span class="y">🎁 BONUS</span>',
    rows=[['📋', 'FAMILY REPORT CARD', ''], ['🍛', '7-DAY FAMILY PLATE PLAN', ''], ['🔁', '21 நாள் கழிச்சு RE-CHECK', '']]),
    '"report card, 7-day family plate plan, free re-check after 21 days"'),
+ ('B06', 59.44, 78.75, 'photos', 'split', dict(imgs=IMG, per=1.9, sz=540, top=90, ly=640, title='<span class="y">REAL</span> RESULTS',
+        label='CLIENT RESULTS • RESULTS MAY VARY PERSON TO PERSON'), '"20 min with me, 8 years coaching, I guide your family habits" - client before/after photos'),
  ('B05', 102.24, 104.57, 'norules', 'split', dict(cues=[102.40, 103.40], ftc=104.00), '"no strict diet, no gym needed"'),
 ]
 GFX = [
  ('badge', 5.39, 6.30, {'html': '📜 BIRTH CERTIFICATE AGE', 'y': 230, 'bg': 'var(--yl)', 'fg': '#000', 'size': 60}),
- ('text', 59.49, 62.46, {'html': '<span class="y">20 MIN</span><br>WITH COACH MUTHU', 'y': 210, 'size': 96}),
- ('text', 67.39, 69.58, {'html': '<span class="y">8 YEARS</span><br>WELLNESS COACHING', 'y': 210, 'size': 86}),
- ('badge', 74.35, 78.70, {'html': '👨‍👩‍👧 FAMILY HABITS → ✓ GUIDE', 'y': 230, 'bg': 'var(--em)', 'fg': '#04110c', 'size': 56}),
  ('flash', 106.93, 107.08, {}),
  ('text', 106.93, 108.05, {'html': 'JUST <span class="y">₹99</span>', 'y': 210, 'size': 170}),
  ('cta', 111.09, 114.40, {'label': '👇 BOOK NOW', 'badge': '📅 FIX YOUR APPOINTMENT', 'y': 1060}),
@@ -84,7 +86,7 @@ CAP = [
  (111.09, 114.40, [['இப்பவே', 'கீழ', '^LINK-ஐ'], ['CLICK', 'பண்ணி'], ['*APPOINTMENT', 'FIX', 'பண்ணுங்க']]),
  (119.73, 125.90, [['நம்ம', '*JEY NUTRITION', 'CENTRE'], ['^குடுவாஞ்சேரி'], ['நெல்லிக்குப்பம்', 'ROAD-ல'], ['*SRM SCHOOL', 'OPPOSITE'], ['வாங்க', '^நேர்ல', 'பார்க்கலாம்']]),
 ]
-PUNCH = [(5.3, 6.3, 1.14), (59.4, 62.5, 1.10), (67.3, 69.6, 1.14), (74.3, 78.7, 1.06),
+PUNCH = [(5.3, 6.3, 1.14),
          (106.9, 108.1, 1.20), (111.0, 114.5, 1.06), (119.7, 125.9, 1.10)]
 DESAT = []
 MUSIC = [(5.3, 47.9, 'tech'), (47.9, END, 'uplift')]
@@ -103,6 +105,7 @@ def build():
             c = ex.pop('cues'); d['cues'] = rel(c)
             if sc in CUE_SFX: sfx += [(x + (0.35 if sc == 'norules' else (0.4 if sc == 'bonus' else 0)), CUE_SFX[sc]) for x in c]
         if 'ftc' in ex: d['ftc'] = rel([ex.pop('ftc')])[0]
+        if sc == 'photos': sfx += [(o0 + k * ex['per'], 'swipe', 1) for k in range(1, len(ex['imgs']))]
         d.update(ex); items.append(d)
         sfx.append((o0 - 0.12, 'whoosh', 1))
     for ty, s0, s1, ex in GFX:

@@ -402,6 +402,17 @@ S.norules=(it)=>{const R=[['🥗','STRICT DIET'],['🏋️','GYM']];let c='';
  return {el,upd(dt){popIn(q(el,'.t1'),dt);qa(el,'.nr').forEach((x,i)=>{const t=dt-cu[i];x.style.opacity=clamp(t/.06);x.style.transform=`translateY(${(1-ease(t/.3))*400}px)`;
   const n=q(x,'.no');const ts=t-.35;n.style.opacity=clamp(ts/.04);n.style.transform=`scale(${ts<0?3:lerp(3,1,ease(ts/.14))})`});popIn(q(el,'.ft'),dt-(it.ftc||cu[1]+.9))}}};
 
+/* photos: client before/after photos cycling in a frame with a results-may-vary label. it.imgs = paths relative to engine.html */
+S.photos=(it)=>{const im=it.imgs||[];const el=mk(stage(it,`<div class="ttl stroke t1" style="top:24px;font-size:66px">${it.title||'<span class="y">REAL</span> TRANSFORMATIONS'}</div>
+  ${im.map((s,i)=>`<div class="ph card" style="left:${540-(it.sz||480)/2}px;top:${it.top||112}px;width:${it.sz||480}px;height:${it.sz||480}px;padding:10px;background:#fff;border-color:#fff;overflow:hidden"><img src="${s}" style="width:100%;height:100%;object-fit:contain;background:#fff;border-radius:22px"></div>`).join('')}
+  <div class="lb" style="position:absolute;left:0;right:0;top:${it.ly||604}px;text-align:center;z-index:6"><span class="chip" style="background:var(--ob);border:4px solid var(--em);color:var(--pl);font-size:30px">${it.label||'CLIENT RESULTS • RESULTS VARY PERSON TO PERSON'}</span></div>`));
+ const per=it.per||2.2;
+ return {el,upd(dt){popIn(q(el,'.t1'),dt);const ph=qa(el,'.ph');const k=Math.min(ph.length-1,Math.floor(dt/per));
+  ph.forEach((x,i)=>{const t=dt-i*per;const on=i==k;x.style.display=(i==k||i==k-1)?'block':'none';
+   if(on){x.style.opacity=clamp(t/.08);x.style.transform=`translateX(${(1-ease(t/.35))*(i%2?-900:900)}px) rotate(${(i%2?-1:1)*(1-ease(t/.35))*8}deg) scale(${1+.04*clamp(t/per)})`}
+   else{const to=dt-k*per;x.style.opacity=1-clamp(to/.2);x.style.transform=`translateX(${ease(to/.3)*(i%2?900:-900)}px)`}});
+  popIn(q(el,'.lb'),dt-.4)}}};
+
 /* endcard with offer text from the plan (defaults keep the v5 look) */
 S.offercard=(it)=>{const el=mk(`<div class="stage full" style="display:flex;flex-direction:column;align-items:center;justify-content:center"><div class="grid"></div><div class="glow" style="top:300px"></div>
   <div class="e1" style="position:relative;font-size:150px">${it.icon||'🧬'}</div>
