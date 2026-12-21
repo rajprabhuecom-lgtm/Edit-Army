@@ -9,6 +9,7 @@ Every recorded community session has its own folder here. The layout mirrors the
 | `session-3-whatsapp-automation-2026-12-10/` | Session 3 · WhatsApp Automation Setup (10 Dec 2026) | 17 · 75:38 | Session 3 · WhatsApp Automation Setup |
 | `session-4-live-qa-2026-12-12/` | Session 4 · Live Q&A (12 Dec 2026) | 12 · 46:10 | Session 4 · Live Q&A (12 Dec 2026) |
 | `session-5-contacts-crm-instagram-2026-12-17/` | Session 5 · Contacts, CRM & Instagram Posters (17 Dec 2026) | 16 · 88:10 | Session 5 · Contacts, CRM & Instagram Posters (17 Dec 2026) |
+| `session-6-live-qa-2026-12-21/` | Session 6 · Live Q&A (21 Dec 2026) | 10 · 54:34 (+ overview) | Session 6 Q&A |
 
 Each session folder holds: `plan.json` (lesson cuts, titles, callouts), `report.json` (what was removed and why), `final/` (lesson MP4s + thumbnails), `course.json/csv`, `COURSE.md`, `vault_links.json`, `SessionN_Session_Plan.pdf` and `notes.md`.
 
