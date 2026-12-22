@@ -42,16 +42,19 @@ def sc(typ, a, b, cues=(), **k):
 def ov(typ, a, b, **k): sc(typ, a, b, **k); items[-1]['ovl'] = 1
 END_T = 38.76
 ov('badge', 1.98, 3.78, y=170, html="📍 ALANDUR PARENTS!", size=60)
-sc('rank', 3.82, 7.02, [4.92, 5.88], title="உங்க CHILD <span class=y>TOP RANK</span>")
+# tuition footage is used once (land_a); every other clip is our own 3D animation (engine broll3d.py)
+sc('footage', 3.82, 5.20, [3.82], clip='exam', tag="📝 EXAM TIME")
+sc('rank', 5.20, 7.02, [5.24, 5.88], title="உங்க CHILD <span class=y>TOP RANK</span>")
 ov('badge', 7.5, 9.18, y=170, html="🎯 GOLDEN CHANCE", bg="var(--cy)", rot=2, size=58)
 sc('footage', 9.22, 10.6, [9.24], clip='land_a', tag="SMART LEARNERS' ACADEMY", fs=50)
 sc('classes', 10.68, 13.74, [11.10, 11.98, 12.70], title="<span class=y>12TH STD</span> வரை", frm=6)
 sc('years', 13.78, 16.2, [13.78], title="<span class=y>TEACHING</span> EXPERIENCE", n=20, plus='+', unit='YEARS')
-sc('footage', 16.32, 18.7, [16.36], clip='port_a', full=1, tag="✨ QUALITY COACHING")
-sc('rows', 18.84, 22.8, [18.86, 20.80, 21.80], title="எங்க <span class=y>SPECIALITY</span>", rh=134,
-   rows=[["❄️","SPACIOUS AC CLASSROOM",41],["📚","EVERY SUBJECT",52],["👩‍🏫","SEPARATE STAFF",52]])
-sc('footage', 22.86, 25.1, [22.88], clip='land_b', tag="👥 SMALL BATCHES")
-sc('footage', 25.14, 27.8, [25.46], clip='port_b', full=1, tag="❤️ SPECIAL CARE")
+sc('footage', 16.32, 18.7, [16.36], clip='coaching', full=1, tag="✨ QUALITY COACHING")
+sc('footage', 18.84, 20.68, [18.86], clip='classroom', tag="❄️ SPACIOUS AC CLASSROOM", fs=46)
+sc('rows', 20.68, 22.8, [20.80, 21.80], title="எங்க <span class=y>SPECIALITY</span>", rh=134,
+   rows=[["📚","EVERY SUBJECT",52],["👩‍🏫","SEPARATE STAFF",52]])
+sc('footage', 22.86, 25.1, [22.88], clip='batch', tag="👥 SMALL BATCHES")
+sc('footage', 25.14, 27.8, [25.46], clip='care', full=1, tag="❤️ SPECIAL CARE")
 ov('badge', 28.0, 31.2, y=170, html="🏅 LAST 5 YEARS", size=62)
 sc('results', 31.32, 35.0, [31.34, 32.54], title="<span class=y>5 YEARS</span> RESULTS")
 ov('badge', 35.1, 36.4, y=170, html="CHILD SUCCESS 🎓", bg="var(--gr)", rot=2, size=58)

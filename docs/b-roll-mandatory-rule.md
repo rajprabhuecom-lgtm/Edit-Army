@@ -61,6 +61,8 @@ Built so far in the overlay engine (see the doc **B-ROLL ANIMATION ENGINE**):
 | `results` (v8) | Top rank holders + centum (100/100 mark) cards, spoken claims only |
 | `discount` (v8) | Class chips, then the big % off card |
 | `footage` (v8) | Client's own footage, split panel or full screen, with a tag chip |
+| `exam`, `classroom`, `batch` (v8 `broll3d.py`) | 3D clips for the split panel: writing an exam, an AC classroom, a small batch around the teacher |
+| `coaching`, `care` (v8 `broll3d.py`) | 3D clips, full screen: teaching at the board, one-to-one help with a rising heart |
 | `badge`, `cta`, `endcard` (v8) | Overlays above the head, CTA button, tuition end card |
  
 On-face graphics: `text` slam, `badge`, `price` (strike-through anchor + count-up), `stamp` (guarantee), `cta` (pulsing button, arrow and guarantee badge), `endcard`.

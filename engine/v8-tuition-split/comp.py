@@ -1,5 +1,6 @@
 """comp.py TL.json FG.mkv BG.png BROLL.mp4 OVERLAY_DIR OUT_DIR WORKER WORKERS [frame,frame]
-Speaker (bgra, new background) + split / full layout + client B-roll + overlay PNGs. Text never meets the face:
+Speaker (bgra, new background) + split / full layout + B-roll + overlay PNGs. A clip is either a cut of BROLL.mp4 (clips)
+or a folder of broll3d.py frames at $B3D/<clip>/%04d.png (every 2nd frame is enough, the rest is flow-interpolated). Text never meets the face:
 the head is tracked from the matte and parked under the badge (full) or under the panel (split)."""
 import sys, json, subprocess, numpy as np, cv2, os
 tl, fgp, bgp, brp, ovd, out, wk, wn = sys.argv[1:9]; wk, wn = int(wk), int(wn)
@@ -12,7 +13,7 @@ def dec(path, fmt, w, h, c, vf=''):
     open(f'{raw}.{os.getpid()}', 'wb').write(r); os.replace(f'{raw}.{os.getpid()}', raw)
     return np.frombuffer(r, np.uint8).reshape(-1, h, w, c)
 FG = dec(fgp, 'bgra', W, H, 4); BR = dec(brp, 'bgr24', 1024, 576, 3); BG = cv2.imread(bgp)
-clips = dict(land_a=(0.25, 0, 1.0), port_a=(3.75, 1, 1.0), land_b=(11.5, 0, .93), port_b=(6.2, 1, 1.0))
+clips = dict(land_a=(0.25, 0, 1.0)); B3D = os.environ.get('B3D', 'b3d')
 # speaker grade: lift, warm up, a little saturation (uint8 LUTs)
 x = np.arange(256) / 255.; lift = lambda g, m: np.clip((x ** g) * 255 * m, 0, 255).astype(np.uint8)
 LUT = np.dstack([lift(.88, .95), lift(.85, 1.0), lift(.81, 1.05)])
@@ -45,7 +46,20 @@ def face(f, split):
 def blend(b, fg, a):
     a = cv2.merge([a, a, a]); return cv2.add(cv2.multiply(fg, a, scale=1 / 255), cv2.multiply(b, 255 - a, scale=1 / 255))
 blut = np.dstack([lift(.86, 1.0), lift(.84, 1.03), lift(.82, 1.06)])
+dis = cv2.DISOpticalFlow_create(cv2.DISOPTICAL_FLOW_PRESET_MEDIUM)
+def clip3d(it, t):
+    d = f"{B3D}/{it['clip']}"; ks = sorted(int(n[:4]) for n in os.listdir(d)); q = min(ks[-1], round((t - it['t0']) * 30)); rd = lambda k: cv2.imread(f'{d}/{k:04d}.png')
+    a = max(k for k in ks if k <= q); im = rd(a)
+    if a != q:
+        b = min(k for k in ks if k > q); u = (q - a) / (b - a); nx = rd(b); g = [cv2.cvtColor(v, cv2.COLOR_BGR2GRAY) for v in (im, nx)]; h, w = g[0].shape
+        X, Y = np.meshgrid(np.arange(w, dtype=np.float32), np.arange(h, dtype=np.float32)); wp = lambda s, fl, k: cv2.remap(s, X - fl[..., 0] * k, Y - fl[..., 1] * k, cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE)
+        im = cv2.addWeighted(wp(im, dis.calc(g[0], g[1], None), u), 1 - u, wp(nx, dis.calc(g[1], g[0], None), 1 - u), u, 0)
+    im = cv2.addWeighted(im, 1.14, im, 0, -20); return cv2.addWeighted(im, 1.22, cv2.cvtColor(cv2.cvtColor(im, cv2.COLOR_BGR2GRAY), cv2.COLOR_GRAY2BGR), -.22, 0)
 def broll(it, t, full):
+    if it['clip'] not in clips:
+        im = clip3d(it, t); w, h = (1080, 1920) if full else (1080, 856); ih, iw = im.shape[:2]; z = max(w / iw, h / ih) * (1.005 + .08 * (1 - ease((t - it['t0']) / .2)))
+        r = cv2.warpAffine(im, np.float32([[z, 0, w / 2 - iw / 2 * z], [0, z, h / 2 - ih / 2 * z]]), (w, h), flags=cv2.INTER_CUBIC)
+        return cv2.addWeighted(r, 1.35, cv2.GaussianBlur(r, (0, 0), 1.6), -.35, 0)
     st, port, sp = clips[it['clip']]; im = BR[min(len(BR) - 1, int((st + (t - it['t0']) * sp) * 30))]
     if port: im = cv2.rotate(im, cv2.ROTATE_90_CLOCKWISE)
     w, h = (1080, 1920) if full else (1080, 856); ih, iw = im.shape[:2]

@@ -34,7 +34,7 @@ cues.append((next(i['t0'] for i in tl['items'] if i['type'] == 'results'), 'hit'
 fx = np.zeros(n + 3 * SR)
 for t, x in cues: add(fx, snd(x) * L[x], max(0, t))
 sf.write(W + 'sfx.wav', fx[:n].astype(np.float32), SR)
-r = next(i['t0'] for i in tl['items'] if i.get('clip') == 'port_b')
+r = next(i['t0'] for i in tl['items'] if i.get('clip') == 'care')
 bg = build_bgm([(0, r, 'tech'), (r, total, 'uplift')], total, dict(tech=117, uplift=117)); bg = np.asarray(bg)[:n]; bg = bg / (np.abs(bg).max() + 1e-9) * .7
 bg[-int(.8 * SR):] *= (np.linspace(1, 0, int(.8 * SR)) if bg.ndim == 1 else np.linspace(1, 0, int(.8 * SR))[:, None]); sf.write(W + 'bgm.wav', bg.astype(np.float32), SR)
 g = -32 - lufs(W + 'bgm.wav')
