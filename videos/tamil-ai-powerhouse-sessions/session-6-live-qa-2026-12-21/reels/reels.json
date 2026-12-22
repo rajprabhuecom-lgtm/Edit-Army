@@ -59,8 +59,8 @@
    "title": "ChatGPT waits for you. A proactive AI works before you ask.",
    "segs": [
     {
-     "in": 3505,
-     "out": 3523,
+     "in": 3507,
+     "out": 3521,
      "mode": "cam",
      "crop": [
       700,
@@ -90,8 +90,8 @@
       1232
      ],
      "zoom": [
-      1.03,
-      1.1
+      1.0,
+      1.06
      ],
      "icrop": [
       610,
@@ -102,28 +102,7 @@
     },
     {
      "in": 3315,
-     "out": 3345,
-     "mode": "cam",
-     "crop": [
-      700,
-      50,
-      692,
-      1232
-     ],
-     "zoom": [
-      1.06,
-      1.0
-     ],
-     "icrop": [
-      610,
-      120,
-      880,
-      700
-     ]
-    },
-    {
-     "in": 3600,
-     "out": 3632,
+     "out": 3341,
      "mode": "cam",
      "crop": [
       700,
@@ -133,7 +112,7 @@
      ],
      "zoom": [
       1.0,
-      1.1
+      1.06
      ],
      "icrop": [
       610,
@@ -145,163 +124,131 @@
    ],
    "cues": [
     {
-     "r": 0.1,
+     "r": 0.0,
      "type": "headline",
-     "text": "CHATGPT IS *REACTIVE*",
-     "dur": 3.4
+     "text": "CHATGPT JUST *WAITS*",
+     "dur": 2.4
     },
     {
-     "t": 3507,
+     "t": 3508,
      "type": "vs",
      "left": [
       "REACTIVE",
-      "ChatGPT, Grok, Meta AI wait for your question"
+      "ChatGPT · Grok · Meta AI wait for your question"
      ],
      "right": [
       "PROACTIVE",
-      "Works before you even ask"
+      "Works *before* you ask"
      ],
-     "dur": 5.2
+     "dur": 4.5
     },
     {
-     "t": 3515,
-     "type": "caption",
-     "text": "They only *answer* when you ask",
-     "dur": 2.6
-    },
-    {
-     "t": 3519,
-     "type": "caption",
-     "text": "Proactive AI *thinks ahead*",
-     "dur": 2.6
+     "t": 3517,
+     "type": "slam",
+     "text": "THIS ONE _THINKS AHEAD_",
+     "dur": 1.6
     },
     {
      "t": 3256,
-     "type": "headline",
+     "type": "slam",
      "text": "WHAT IS A *PROACTIVE* AGENT?",
-     "dur": 3.0
+     "dur": 1.8
     },
     {
-     "t": 3262,
-     "type": "caption",
-     "text": "Let me show a *real example*",
-     "dur": 2.6
+     "t": 3260,
+     "type": "emoji",
+     "e": "🤖",
+     "dur": 1.6,
+     "x": 740,
+     "y": 150
+    },
+    {
+     "t": 3264,
+     "type": "slam",
+     "text": "REAL EXAMPLE 👇",
+     "dur": 1.6
     },
     {
      "t": 3266,
-     "type": "caption",
-     "text": "Before I meet a *client*…",
-     "dur": 2.6
+     "type": "slam",
+     "text": "BEFORE A *CLIENT* MEETING",
+     "dur": 1.6
     },
     {
-     "t": 3271,
-     "type": "card",
-     "eyebrow": "REAL EXAMPLE",
-     "title": "Meeting → AI",
-     "rows": [
+     "t": 3270,
+     "type": "chat",
+     "name": "Claude · your assistant",
+     "icon": "✳️",
+     "msgs": [
       {
-       "icon": "📝",
-       "text": "Meeting *notes* go to AI"
+       "text": "📝 Meeting notes received"
       },
       {
-       "icon": "🔌",
-       "text": "*AI connectors* do the rest"
+       "text": "🔌 Connectors: on",
+       "me": true
+      },
+      {
+       "text": "Preparing your brief…"
       }
      ],
      "dur": 5
     },
     {
      "t": 3283,
-     "type": "caption",
-     "text": "It works while I do other things",
-     "dur": 3
+     "type": "slam",
+     "text": "IT WORKS _WHILE YOU DON'T_",
+     "dur": 1.8
     },
     {
      "t": 3315,
-     "type": "caption",
-     "text": "First, it *observes*",
-     "dur": 2.6
+     "type": "slam",
+     "text": "FIRST, IT *OBSERVES*",
+     "dur": 1.6
     },
     {
      "t": 3320,
-     "type": "card",
-     "eyebrow": "IT PREPARES",
-     "title": "Before the next meeting",
-     "rows": [
-      {
-       "icon": "💬",
-       "text": "What to *talk* about"
-      },
-      {
-       "icon": "❓",
-       "text": "What to *ask* the client"
-      },
-      {
-       "icon": "🔎",
-       "text": "What to *research*"
-      }
+     "type": "icons",
+     "items": [
+      [
+       "💬",
+       "What to *talk*"
+      ],
+      [
+       "❓",
+       "What to *ask*"
+      ],
+      [
+       "🔎",
+       "What to *research*"
+      ]
      ],
-     "dur": 6.5
-    },
-    {
-     "t": 3332,
-     "type": "caption",
-     "text": "What to do in the *market*",
-     "dur": 2.6
-    },
-    {
-     "t": 3336,
-     "type": "caption",
-     "text": "A *colourful document*, ready for you",
      "dur": 3.2
     },
     {
-     "t": 3341,
-     "type": "caption",
-     "text": "Before you even ask",
-     "dur": 2.4
+     "t": 3332,
+     "type": "slam",
+     "text": "AND THE *MARKET*",
+     "dur": 1.6
     },
     {
-     "t": 3600,
-     "type": "caption",
-     "text": "This is for your *business*",
-     "dur": 2.6
+     "t": 3335,
+     "type": "emoji",
+     "e": "📄",
+     "dur": 1.8,
+     "x": 740,
+     "y": 150
     },
     {
-     "t": 3604,
-     "type": "caption",
-     "text": "Not boring busywork",
-     "dur": 2.6
+     "t": 3336,
+     "type": "slam",
+     "text": "A _COLOURFUL REPORT_, READY",
+     "dur": 1.8
     },
     {
-     "t": 3610,
-     "type": "caption",
-     "text": "Use AI to *increase revenue*",
-     "dur": 3
-    },
-    {
-     "t": 3616,
-     "type": "caption",
-     "text": "Ordering vegetables with AI?",
-     "dur": 2.6
-    },
-    {
-     "t": 3621,
-     "type": "caption",
-     "text": "Nice idea, but…",
-     "dur": 2.6
-    },
-    {
-     "t": 3625,
-     "type": "caption",
-     "text": "*Totally irrelevant*",
-     "dur": 2.6
-    },
-    {
-     "t": 3628,
-     "type": "headline",
-     "text": "GROW YOUR *BUSINESS*",
-     "dur": 2.6
+     "t": 3339,
+     "type": "slam",
+     "text": "BEFORE YOU EVEN *ASK*",
+     "dur": 1.6
     }
    ],
    "cta": {
@@ -313,27 +260,6 @@
    "slug": "never-give-ai-these-3-things",
    "title": "Never give AI these 3 things.",
    "segs": [
-    {
-     "in": 3756,
-     "out": 3765,
-     "mode": "cam",
-     "crop": [
-      700,
-      50,
-      692,
-      1232
-     ],
-     "zoom": [
-      1.05,
-      1.13
-     ],
-     "icrop": [
-      610,
-      120,
-      880,
-      700
-     ]
-    },
     {
      "in": 3920,
      "out": 3944,
@@ -357,7 +283,7 @@
     },
     {
      "in": 3897,
-     "out": 3920,
+     "out": 3913,
      "mode": "cam",
      "crop": [
       700,
@@ -366,8 +292,8 @@
       1232
      ],
      "zoom": [
-      1.05,
-      1.0
+      1.0,
+      1.06
      ],
      "icrop": [
       610,
@@ -400,16 +326,10 @@
    ],
    "cues": [
     {
-     "r": 0.1,
+     "r": 0.0,
      "type": "headline",
-     "text": "IS AI *SAFE* WITH YOUR DATA?",
-     "dur": 3.4
-    },
-    {
-     "t": 3760,
-     "type": "caption",
-     "text": "A member asked: *is it a risk?*",
-     "dur": 3
+     "text": "NEVER GIVE AI *THESE 3*",
+     "dur": 2.6
     },
     {
      "t": 3920,
@@ -436,66 +356,100 @@
        "t": 3933
       }
      ],
-     "dur": 6.5
+     "dur": 7
     },
     {
-     "t": 3938,
-     "type": "caption",
-     "text": "Keep them *offline*",
-     "dur": 2.6
+     "t": 3922,
+     "type": "slam",
+     "text": "PERSONAL WHATSAPP? ~OFF~",
+     "dur": 1.6
+    },
+    {
+     "t": 3927,
+     "type": "slam",
+     "text": "BANK + EMAIL? ~NEVER~",
+     "dur": 1.6
+    },
+    {
+     "t": 3933,
+     "type": "slam",
+     "text": "LOGINS? ~KEEP THEM LOCAL~",
+     "dur": 2
+    },
+    {
+     "t": 3939,
+     "type": "stamp",
+     "text": "🔒 PRIVATE",
+     "dur": 1.8
     },
     {
      "t": 3897,
-     "type": "caption",
-     "text": "AI *grows your business*",
-     "dur": 2.6
+     "type": "slam",
+     "text": "AI _GROWS_ YOUR BUSINESS",
+     "dur": 1.6
+    },
+    {
+     "t": 3900,
+     "type": "emoji",
+     "e": "📈",
+     "dur": 1.6,
+     "x": 740,
+     "y": 150
     },
     {
      "t": 3905,
-     "type": "caption",
-     "text": "But personal data?",
-     "dur": 2.6
+     "type": "slam",
+     "text": "BUT PERSONAL DATA?",
+     "dur": 1.6
     },
     {
      "t": 3908,
-     "type": "caption",
-     "text": "Set a *limit*",
-     "dur": 2.6
+     "type": "slam",
+     "text": "SET A *LIMIT*",
+     "dur": 1.6
     },
     {
      "t": 3913,
-     "type": "caption",
-     "text": "Personal WhatsApp ≠ business WhatsApp",
-     "dur": 3.2
+     "type": "slam",
+     "text": "PERSONAL ≠ BUSINESS",
+     "dur": 1.4
     },
     {
      "t": 3944,
-     "type": "caption",
-     "text": "Personal: *limits*",
-     "dur": 2.6
+     "type": "slam",
+     "text": "PERSONAL = *LIMITS*",
+     "dur": 1.6
     },
     {
      "t": 3952,
-     "type": "card",
-     "eyebrow": "BUSINESS SIDE",
-     "title": "Use AI fully",
-     "rows": [
-      {
-       "icon": "⚙️",
-       "text": "Business *connectors*"
-      },
-      {
-       "icon": "📈",
-       "text": "*Grow* with every tool"
-      }
+     "type": "icons",
+     "items": [
+      [
+       "⚙️",
+       "Business *connectors*"
+      ],
+      [
+       "🤖",
+       "AI *agents*"
+      ],
+      [
+       "📈",
+       "More *revenue*"
+      ]
      ],
-     "dur": 5
+     "dur": 3.2
     },
     {
-     "t": 3961,
-     "type": "headline",
-     "text": "USE AI TO *GROW*",
-     "dur": 2.6
+     "t": 3958,
+     "type": "slam",
+     "text": "BUSINESS = _USE AI FULLY_",
+     "dur": 1.8
+    },
+    {
+     "t": 3962,
+     "type": "slam",
+     "text": "THAT'S HOW YOU *GROW*",
+     "dur": 1.6
     }
    ],
    "cta": {
@@ -508,7 +462,7 @@
    "title": "Every prompt needs 3 things: context, role, format.",
    "segs": [
     {
-     "in": 1158,
+     "in": 1168,
      "out": 1190,
      "mode": "inset",
      "crop": [
@@ -522,23 +476,6 @@
       760,
       1000,
       562
-     ]
-    },
-    {
-     "in": 1029,
-     "out": 1060,
-     "mode": "screen",
-     "crop": [
-      300,
-      140,
-      1300,
-      1052
-     ],
-     "tile": [
-      1880,
-      486,
-      320,
-      180
      ]
     },
     {
@@ -595,89 +532,97 @@
    ],
    "cues": [
     {
-     "r": 0.1,
+     "r": 0.0,
      "type": "headline",
-     "text": "EVERY PROMPT NEEDS *3 THINGS*",
-     "dur": 3.4
-    },
-    {
-     "t": 1163,
-     "type": "caption",
-     "text": "3 things in *every* prompt",
+     "text": "YOUR PROMPT IS MISSING *3 THINGS*",
      "dur": 2.6
     },
     {
-     "t": 1170,
-     "type": "card",
-     "eyebrow": "THE FORMULA",
-     "title": "1 · Context",
-     "rows": [
-      {
-       "icon": "🧭",
-       "text": "*Context* is the key"
-      }
+     "t": 1168,
+     "type": "slam",
+     "text": "ALL 3 _MATTER_",
+     "dur": 1.6
+    },
+    {
+     "t": 1172,
+     "type": "icons",
+     "items": [
+      [
+       "🧭",
+       "*Context*"
+      ],
+      [
+       "🎭",
+       "Role"
+      ],
+      [
+       "📋",
+       "Format"
+      ]
      ],
-     "dur": 4.5
+     "dur": 3.2
+    },
+    {
+     "t": 1174,
+     "type": "slam",
+     "text": "1 · _CONTEXT_ IS THE KEY",
+     "dur": 1.8
     },
     {
      "t": 1184,
-     "type": "caption",
-     "text": "2 · *Role*",
-     "dur": 2.6
-    },
-    {
-     "t": 1030,
-     "type": "caption",
-     "text": "Watch: a real prompt",
-     "dur": 2.4
-    },
-    {
-     "t": 1034,
-     "type": "caption",
-     "text": "Speak it, *don't type*",
-     "dur": 2.6
-    },
-    {
-     "t": 1040,
-     "type": "caption",
-     "text": "Goal: *more revenue*",
-     "dur": 2.6
-    },
-    {
-     "t": 1056,
-     "type": "caption",
-     "text": "*5 WhatsApp workflows*",
-     "dur": 2.6
-    },
-    {
-     "t": 1062,
-     "type": "caption",
-     "text": "For all my contacts",
-     "dur": 2.4
+     "type": "slam",
+     "text": "2 · *ROLE*",
+     "dur": 1.6
     },
     {
      "t": 1077,
-     "type": "caption",
-     "text": "Role: *30-year* strategist",
-     "dur": 3
+     "type": "slam",
+     "text": "ROLE: *30-YEAR* STRATEGIST",
+     "dur": 1.8
+    },
+    {
+     "t": 1082,
+     "type": "emoji",
+     "e": "🧠",
+     "dur": 1.6,
+     "x": 760,
+     "y": 1230
     },
     {
      "t": 1084,
-     "type": "caption",
-     "text": "Read every marketing book",
-     "dur": 2.8
+     "type": "slam",
+     "text": "READ EVERY *MARKETING BOOK*",
+     "dur": 1.8
     },
     {
      "t": 1092,
-     "type": "caption",
-     "text": "Knows every *marketing tactic*",
-     "dur": 3
+     "type": "slam",
+     "text": "KNOWS EVERY _TACTIC_",
+     "dur": 1.6
     },
     {
      "t": 1191,
+     "type": "slam",
+     "text": "ROLE + _EXPERIENCE_",
+     "dur": 1.6
+    },
+    {
+     "t": 1199,
+     "type": "slam",
+     "text": "READ THE *BOOKS*",
+     "dur": 1.6
+    },
+    {
+     "t": 1202,
+     "type": "slam",
+     "text": "3 · *FORMAT*",
+     "dur": 1.6
+    },
+    {
+     "t": 1214,
      "type": "card",
      "eyebrow": "THE FORMULA",
-     "title": "Context · Role · Format",
+     "title": "Every prompt",
      "rows": [
       {
        "icon": "🧭",
@@ -685,32 +630,20 @@
       },
       {
        "icon": "🎭",
-       "text": "Role: *30 years* experience"
+       "text": "Role"
       },
       {
        "icon": "📋",
-       "text": "*Format* of the answer"
+       "text": "*Format*"
       }
      ],
-     "dur": 6.5
-    },
-    {
-     "t": 1214,
-     "type": "caption",
-     "text": "In *every* prompt",
-     "dur": 2.6
-    },
-    {
-     "t": 1218,
-     "type": "caption",
-     "text": "All 3 are *mandatory*",
-     "dur": 2.6
+     "dur": 5
     },
     {
      "t": 1224,
-     "type": "headline",
-     "text": "*100%* MANDATORY",
-     "dur": 2.6
+     "type": "stamp",
+     "text": "100% MANDATORY",
+     "dur": 2
     }
    ],
    "cta": {
@@ -741,7 +674,7 @@
     },
     {
      "in": 2001,
-     "out": 2045,
+     "out": 2030,
      "mode": "inset",
      "crop": [
       1880,
@@ -776,91 +709,105 @@
    ],
    "cues": [
     {
-     "r": 0.1,
+     "r": 0.0,
      "type": "headline",
-     "text": "YOUR CONTACTS ARE A *GOLD MINE*",
-     "dur": 3.6
+     "text": "YOUR PHONE IS A *GOLD MINE*",
+     "dur": 2.6
     },
     {
-     "t": 2267,
+     "t": 2266,
      "type": "stamp",
      "text": "💰 GOLD MINE",
-     "dur": 2.4
+     "dur": 1.8
     },
     {
      "t": 2271,
-     "type": "caption",
-     "text": "And it's *crucial*",
-     "dur": 2.6
+     "type": "slam",
+     "text": "IT'S _CRUCIAL_",
+     "dur": 1.6
     },
     {
      "t": 2275,
-     "type": "caption",
-     "text": "The right time? *New Year*",
-     "dur": 2.6
+     "type": "slam",
+     "text": "THE RIGHT TIME? *NEW YEAR*",
+     "dur": 1.8
     },
     {
      "t": 2001,
-     "type": "headline",
-     "text": "HOW TO *WRITE* THE MESSAGE",
-     "dur": 2.8
+     "type": "slam",
+     "text": "HOW TO WRITE IT",
+     "dur": 1.6
     },
     {
      "t": 2005,
-     "type": "card",
-     "eyebrow": "FIRST MESSAGE",
-     "title": "Keep it personal",
-     "rows": [
+     "type": "chat",
+     "name": "WhatsApp",
+     "icon": "💬",
+     "msgs": [
       {
-       "icon": "❤️",
-       "text": "*Empathy* and care"
+       "text": "Hi! Happy New Year 🎉"
       },
       {
-       "icon": "🤝",
-       "text": "Close business contacts"
+       "text": "Thank you for trusting us all these years ❤️"
       },
       {
-       "icon": "🌱",
-       "text": "Grow the *relationship*"
+       "text": "Thank you so much! 😊",
+       "me": true
       }
      ],
-     "dur": 6.5
+     "dur": 6
+    },
+    {
+     "t": 2015,
+     "type": "slam",
+     "text": "CLOSE _BUSINESS_ CONTACTS",
+     "dur": 1.6
+    },
+    {
+     "t": 2020,
+     "type": "slam",
+     "text": "GREAT *RELATIONSHIPS*",
+     "dur": 1.6
+    },
+    {
+     "t": 2024,
+     "type": "emoji",
+     "e": "🤝",
+     "dur": 1.6,
+     "x": 760,
+     "y": 430
     },
     {
      "t": 2028,
-     "type": "caption",
-     "text": "First message: *relationship*",
-     "dur": 2.6
-    },
-    {
-     "t": 2033,
-     "type": "caption",
-     "text": "Then they know your business",
-     "dur": 3
-    },
-    {
-     "t": 2041,
-     "type": "caption",
-     "text": "Personal connection + *care*",
-     "dur": 3
+     "type": "slam",
+     "text": "FIRST MESSAGE = *CARE*",
+     "dur": 1.6
     },
     {
      "t": 2279,
-     "type": "caption",
-     "text": "Doing business this New Year?",
-     "dur": 3
+     "type": "slam",
+     "text": "DOING BUSINESS THIS *NEW YEAR*?",
+     "dur": 1.8
     },
     {
      "t": 2283,
-     "type": "caption",
-     "text": "Create an *offer*",
-     "dur": 2.6
+     "type": "slam",
+     "text": "CREATE AN _OFFER_",
+     "dur": 1.6
+    },
+    {
+     "t": 2285,
+     "type": "emoji",
+     "e": "🎁",
+     "dur": 1.6,
+     "x": 760,
+     "y": 430
     },
     {
      "t": 2287,
-     "type": "caption",
-     "text": "Use *business automation*",
-     "dur": 3
+     "type": "slam",
+     "text": "USE *AUTOMATION*",
+     "dur": 1.6
     }
    ],
    "cta": {
@@ -875,23 +822,6 @@
     {
      "in": 516,
      "out": 540,
-     "mode": "screen",
-     "crop": [
-      4,
-      300,
-      1300,
-      860
-     ],
-     "tile": [
-      1880,
-      486,
-      320,
-      180
-     ]
-    },
-    {
-     "in": 478,
-     "out": 516,
      "mode": "screen",
      "crop": [
       4,
@@ -926,108 +856,93 @@
    ],
    "cues": [
     {
-     "r": 0.1,
+     "r": 0.0,
      "type": "headline",
      "text": "*370* CONTACTS DOING NOTHING?",
-     "dur": 3.4
+     "dur": 2.6
     },
     {
      "t": 519,
-     "type": "caption",
-     "text": "Send a WhatsApp to *all of them*",
-     "dur": 3
+     "type": "bignum",
+     "to": 370,
+     "label": "CONTACTS · ONE *WHATSAPP* EACH",
+     "dur": 2.6,
+     "y": 1150
+    },
+    {
+     "t": 523,
+     "type": "slam",
+     "text": "MESSAGE _ALL OF THEM_",
+     "dur": 1.6
     },
     {
      "t": 527,
-     "type": "caption",
-     "text": "Invite them to a *loyalty programme*",
-     "dur": 3.2
+     "type": "slam",
+     "text": "INVITE TO A *LOYALTY* PROGRAMME",
+     "dur": 1.8
     },
     {
      "t": 533,
-     "type": "caption",
-     "text": "Existing customers *buy first*",
-     "dur": 3
-    },
-    {
-     "t": 478,
-     "type": "headline",
-     "text": "BUILT *LIVE* ON THE CALL",
-     "dur": 2.6
-    },
-    {
-     "t": 482,
-     "type": "caption",
-     "text": "Step 1: the contacts",
-     "dur": 2.6
-    },
-    {
-     "t": 488,
-     "type": "caption",
-     "text": "Into *lead management*",
-     "dur": 2.6
-    },
-    {
-     "t": 498,
-     "type": "card",
-     "eyebrow": "IN VIMANAOS",
-     "title": "Lead management",
-     "rows": [
-      {
-       "icon": "👥",
-       "text": "Create a *contact group*"
-      },
-      {
-       "icon": "💬",
-       "text": "WhatsApp automation"
-      }
-     ],
-     "dur": 5
-    },
-    {
-     "t": 509,
-     "type": "caption",
-     "text": "370 contacts, *ready*",
-     "dur": 2.6
+     "type": "slam",
+     "text": "CUSTOMERS _BUY FIRST_",
+     "dur": 1.6
     },
     {
      "t": 540,
-     "type": "card",
-     "eyebrow": "THE LOYALTY LOOP",
-     "title": "Customers bring customers",
-     "rows": [
-      {
-       "icon": "🎁",
-       "text": "A *gift* for every referral"
-      },
-      {
-       "icon": "📘",
-       "text": "A free *e-book* to share"
-      },
-      {
-       "icon": "🔁",
-       "text": "A closed *loyalty loop*"
-      }
+     "type": "slam",
+     "text": "JOINED? THEY *REFER*",
+     "dur": 1.6
+    },
+    {
+     "t": 544,
+     "type": "icons",
+     "items": [
+      [
+       "🎁",
+       "A *gift*"
+      ],
+      [
+       "📘",
+       "Free *e-book*"
+      ],
+      [
+       "🔁",
+       "Loyalty *loop*"
+      ]
      ],
-     "dur": 6.5
+     "dur": 3.6
+    },
+    {
+     "t": 552,
+     "type": "slam",
+     "text": "GIVE AN _E-BOOK_",
+     "dur": 1.6
     },
     {
      "t": 558,
-     "type": "caption",
-     "text": "Share value, *not ads*",
-     "dur": 2.6
+     "type": "slam",
+     "text": "SHARE *VALUE*, NOT ADS",
+     "dur": 1.6
+    },
+    {
+     "t": 562,
+     "type": "emoji",
+     "e": "🔁",
+     "dur": 1.6,
+     "x": 760,
+     "y": 1230
     },
     {
      "t": 568,
-     "type": "caption",
-     "text": "Customers keep coming back",
-     "dur": 3
+     "type": "slam",
+     "text": "CLOSE THE _LOYALTY LOOP_",
+     "dur": 1.8
     },
     {
      "t": 575,
-     "type": "headline",
-     "text": "THE MOST *IMPORTANT* POINT",
-     "dur": 2.6
+     "type": "stamp",
+     "text": "⭐ MOST IMPORTANT",
+     "dur": 1.8
     }
    ],
    "cta": {
@@ -1058,7 +973,7 @@
     },
     {
      "in": 1229,
-     "out": 1275,
+     "out": 1270,
      "mode": "inset",
      "crop": [
       1880,
@@ -1093,34 +1008,42 @@
    ],
    "cues": [
     {
-     "r": 0.1,
+     "r": 0.0,
      "type": "headline",
      "text": "NEW YEAR + PONGAL *WHATSAPP* IDEAS",
-     "dur": 3.6
+     "dur": 2.6
+    },
+    {
+     "t": 1276,
+     "type": "emoji",
+     "e": "🎉",
+     "dur": 1.6,
+     "x": 760,
+     "y": 430
     },
     {
      "t": 1278,
-     "type": "caption",
-     "text": "Reconnect after a job",
-     "dur": 2.6
+     "type": "slam",
+     "text": "RECONNECT _AFTER A JOB_",
+     "dur": 1.8
     },
     {
      "t": 1286,
-     "type": "caption",
-     "text": "A *pre-summer* check-up message",
-     "dur": 3
+     "type": "slam",
+     "text": "PRE-SUMMER *CHECK-UP*",
+     "dur": 1.8
     },
     {
-     "t": 1230,
-     "type": "headline",
+     "t": 1229,
+     "type": "slam",
      "text": "ALL FROM *ONE PROMPT*",
-     "dur": 2.6
+     "dur": 1.6
     },
     {
      "t": 1234,
-     "type": "caption",
-     "text": "For the contacts in your group",
-     "dur": 3
+     "type": "slam",
+     "text": "FOR YOUR _CONTACT GROUP_",
+     "dur": 1.6
     },
     {
      "t": 1240,
@@ -1130,49 +1053,53 @@
      "rows": [
       {
        "icon": "🤝",
-       "text": "Open a *club* for contacts"
+       "text": "Open a *club*"
       },
       {
        "icon": "📝",
-       "text": "Day 0: a *thank-you* note"
+       "text": "Day 0: *thank-you* note"
       },
       {
        "icon": "📄",
-       "text": "Day 2: your *rate card*"
+       "text": "Day 2: *rate card*"
       }
      ],
-     "dur": 6.5
+     "dur": 6
     },
     {
-     "t": 1262,
-     "type": "caption",
-     "text": "Day 0: thank you",
-     "dur": 2.6
+     "t": 1256,
+     "type": "chat",
+     "name": "WhatsApp",
+     "icon": "💬",
+     "msgs": [
+      {
+       "text": "Day 0 · Thank you for being with us 🙏"
+      },
+      {
+       "text": "Day 2 · Here is our new rate card 📄"
+      }
+     ],
+     "dur": 4.5
     },
     {
-     "t": 1266,
-     "type": "caption",
-     "text": "Day 2: rate card",
-     "dur": 2.6
-    },
-    {
-     "t": 1270,
-     "type": "caption",
-     "text": "Simple and personal",
-     "dur": 2.4
+     "t": 1264,
+     "type": "slam",
+     "text": "SIMPLE. _PERSONAL._",
+     "dur": 1.4
     },
     {
      "t": 1292,
-     "type": "card",
-     "eyebrow": "IDEA 4",
-     "title": "Referrals",
-     "rows": [
-      {
-       "icon": "🎁",
-       "text": "Customer *referral reward*"
-      }
-     ],
-     "dur": 4
+     "type": "slam",
+     "text": "IDEA 4: *REFERRAL REWARD*",
+     "dur": 1.8
+    },
+    {
+     "t": 1296,
+     "type": "emoji",
+     "e": "🎁",
+     "dur": 1.6,
+     "x": 760,
+     "y": 430
     }
    ],
    "cta": {
@@ -1203,7 +1130,24 @@
     },
     {
      "in": 1304,
-     "out": 1389,
+     "out": 1330,
+     "mode": "inset",
+     "crop": [
+      1880,
+      486,
+      320,
+      180
+     ],
+     "rect": [
+      40,
+      760,
+      1000,
+      562
+     ]
+    },
+    {
+     "in": 1338,
+     "out": 1365,
      "mode": "inset",
      "crop": [
       1880,
@@ -1221,105 +1165,128 @@
    ],
    "cues": [
     {
-     "r": 0.1,
+     "t": 1389,
      "type": "vs",
      "left": [
       "DON'T",
-      "Message your whole list at once"
+      "Message the *whole list* at once"
      ],
      "right": [
       "DO",
-      "10 a day, then 15, then 20"
+      "10 → 15 → 20 a day"
      ],
-     "dur": 5.2
+     "dur": 4.2
+    },
+    {
+     "t": 1392,
+     "type": "slam",
+     "text": "DAY 1: *10*",
+     "dur": 1.2
+    },
+    {
+     "t": 1394,
+     "type": "slam",
+     "text": "DAY 2: *15*",
+     "dur": 1.2
     },
     {
      "t": 1396,
-     "type": "caption",
-     "text": "Day 1: 10 · Day 2: 15 · Day 3: 20",
-     "dur": 3.4
+     "type": "slam",
+     "text": "DAY 3: *20*",
+     "dur": 1.4
     },
     {
      "t": 1400,
-     "type": "caption",
-     "text": "Until the whole group is done",
-     "dur": 3
+     "type": "slam",
+     "text": "TILL THE _WHOLE GROUP_",
+     "dur": 1.6
     },
     {
      "t": 1304,
-     "type": "headline",
+     "type": "slam",
      "text": "DO THIS *FIRST*",
-     "dur": 2.4
+     "dur": 1.6
     },
     {
      "t": 1308,
-     "type": "caption",
-     "text": "Create the *WhatsApp templates*",
-     "dur": 3
+     "type": "slam",
+     "text": "CREATE _WHATSAPP TEMPLATES_",
+     "dur": 1.8
+    },
+    {
+     "t": 1310,
+     "type": "emoji",
+     "e": "✍️",
+     "dur": 1.6,
+     "x": 760,
+     "y": 430
     },
     {
      "t": 1312,
-     "type": "caption",
-     "text": "Then *review* them yourself",
-     "dur": 3
+     "type": "slam",
+     "text": "REVIEW THEM *YOURSELF*",
+     "dur": 1.6
     },
     {
      "t": 1321,
-     "type": "caption",
-     "text": "Pick the best templates",
-     "dur": 2.6
+     "type": "slam",
+     "text": "PICK THE _BEST_",
+     "dur": 1.6
     },
     {
-     "t": 1332,
-     "type": "caption",
-     "text": "AI writes them *personally*",
-     "dur": 2.8
+     "t": 1326,
+     "type": "slam",
+     "text": "AI WRITES *PERSONALLY*",
+     "dur": 1.6
     },
     {
      "t": 1338,
-     "type": "card",
-     "eyebrow": "MAKE THEM HUMAN",
-     "title": "Empathy messages",
-     "rows": [
-      {
-       "icon": "❤️",
-       "text": "*Empathy* in every line"
-      },
-      {
-       "icon": "🤗",
-       "text": "Show you *care*"
-      }
+     "type": "slam",
+     "text": "ADD *EMPATHY*",
+     "dur": 1.6
+    },
+    {
+     "t": 1341,
+     "type": "icons",
+     "items": [
+      [
+       "❤️",
+       "*Empathy*"
+      ],
+      [
+       "🤗",
+       "Care"
+      ],
+      [
+       "✅",
+       "Meta *approval*"
+      ]
      ],
-     "dur": 5
+     "dur": 3.6
+    },
+    {
+     "t": 1350,
+     "type": "slam",
+     "text": "CUSTOMERS _FEEL CARED FOR_",
+     "dur": 1.8
     },
     {
      "t": 1354,
-     "type": "caption",
-     "text": "Make the template *better*",
-     "dur": 2.6
+     "type": "slam",
+     "text": "MAKE IT *BETTER*",
+     "dur": 1.6
     },
     {
      "t": 1359,
-     "type": "card",
-     "eyebrow": "THEN",
-     "title": "Approval",
-     "rows": [
-      {
-       "icon": "✅",
-       "text": "Send to *Meta* for approval"
-      },
-      {
-       "icon": "⚙️",
-       "text": "CRM *workflow* sends it"
-      }
-     ],
-     "dur": 5.2
+     "type": "stamp",
+     "text": "✅ META APPROVED",
+     "dur": 1.8
     },
     {
-     "t": 1377,
-     "type": "caption",
-     "text": "Automation does the sending",
-     "dur": 3
+     "t": 1362,
+     "type": "slam",
+     "text": "THEN _AUTOMATE_",
+     "dur": 1.4
     }
    ],
    "cta": {
@@ -1367,7 +1334,24 @@
     },
     {
      "in": 1846,
-     "out": 1905,
+     "out": 1880,
+     "mode": "screen",
+     "crop": [
+      380,
+      180,
+      1300,
+      900
+     ],
+     "tile": [
+      1880,
+      486,
+      320,
+      180
+     ]
+    },
+    {
+     "in": 1885,
+     "out": 1900,
      "mode": "screen",
      "crop": [
       380,
@@ -1385,96 +1369,91 @@
    ],
    "cues": [
     {
-     "r": 0.2,
+     "r": 0.0,
+     "type": "headline",
+     "text": "*5,425* CONTACTS. ONE PROMPT.",
+     "dur": 2.4
+    },
+    {
+     "t": 1827,
      "type": "bignum",
      "to": 5425,
-     "label": "PHONE CONTACTS · SORTED BY *CLAUDE*",
-     "dur": 3.2
+     "label": "CONTACTS · SORTED BY *CLAUDE*",
+     "dur": 3,
+     "y": 1150
     },
     {
      "t": 1836,
-     "type": "caption",
-     "text": "All of them *already added*",
-     "dur": 3
-    },
-    {
-     "t": 1842,
-     "type": "caption",
-     "text": "Now, where did they go?",
-     "dur": 2.6
+     "type": "slam",
+     "text": "ALL _ALREADY ADDED_",
+     "dur": 1.6
     },
     {
      "t": 1749,
-     "type": "headline",
+     "type": "slam",
      "text": "ONE *QUESTION* TO CLAUDE",
-     "dur": 2.8
+     "dur": 1.8
     },
     {
      "t": 1752,
-     "type": "caption",
-     "text": "\"How many contacts are in *VimanaOS*?\"",
-     "dur": 3.2
-    },
-    {
-     "t": 1764,
-     "type": "caption",
-     "text": "\"Which groups? Which CRM?\"",
-     "dur": 3
+     "type": "chat",
+     "name": "Claude",
+     "icon": "✳️",
+     "msgs": [
+      {
+       "text": "How many contacts are in VimanaOS?",
+       "me": true
+      },
+      {
+       "text": "Which groups? Which CRM?",
+       "me": true
+      }
+     ],
+     "dur": 4.5
     },
     {
      "t": 1771,
-     "type": "caption",
-     "text": "\"Give me all the details\"",
-     "dur": 2.6
+     "type": "slam",
+     "text": "GIVE ME _ALL DETAILS_",
+     "dur": 1.4
     },
     {
      "t": 1847,
-     "type": "caption",
-     "text": "Inside the VimanaOS *sub-account*",
-     "dur": 3
-    },
-    {
-     "t": 1852,
-     "type": "caption",
-     "text": "Imported into the *CRM*",
-     "dur": 2.6
+     "type": "slam",
+     "text": "INTO THE *CRM*",
+     "dur": 1.6
     },
     {
      "t": 1859,
      "type": "bignum",
      "to": 16,
      "label": "CONTACT *GROUPS*",
-     "dur": 3.2
+     "dur": 2.6,
+     "y": 1150
     },
     {
      "t": 1863,
-     "type": "caption",
-     "text": "Steel & Metals 1 and 2…",
-     "dur": 2.6
+     "type": "slam",
+     "text": "STEEL · METAL · _TRADING_",
+     "dur": 1.8
     },
     {
      "t": 1877,
-     "type": "caption",
-     "text": "Up to *500 contacts* per file",
-     "dur": 3
+     "type": "slam",
+     "text": "UP TO *500* PER FILE",
+     "dur": 1.6
     },
     {
      "t": 1885,
-     "type": "caption",
-     "text": "Big categories split into 2–3 groups",
-     "dur": 3.2
+     "type": "slam",
+     "text": "NO BUSINESS KEYWORD? ~OUT~",
+     "dur": 1.8
     },
     {
      "t": 1893,
-     "type": "caption",
-     "text": "No business keyword? *Left out*",
-     "dur": 3.2
-    },
-    {
-     "t": 1899,
-     "type": "caption",
-     "text": "Only *business* contacts go in",
-     "dur": 3
+     "type": "slam",
+     "text": "ONLY _BUSINESS_ CONTACTS",
+     "dur": 1.8
     }
    ],
    "cta": {
@@ -1504,8 +1483,8 @@
      ]
     },
     {
-     "in": 2471,
-     "out": 2518,
+     "in": 2482,
+     "out": 2500,
      "mode": "screen",
      "crop": [
       4,
@@ -1540,103 +1519,91 @@
    ],
    "cues": [
     {
-     "r": 0.1,
+     "r": 0.0,
      "type": "headline",
-     "text": "INSIDE OUR *LMS*",
-     "dur": 2.8
+     "text": "INSIDE OUR *AI* COMMUNITY",
+     "dur": 2.4
     },
     {
      "t": 2518,
-     "type": "caption",
-     "text": "Week 3: *Contacts, CRM, Instagram*",
-     "dur": 3
+     "type": "slam",
+     "text": "WEEK 3: _CONTACTS + CRM_",
+     "dur": 1.8
     },
     {
      "t": 2524,
-     "type": "caption",
-     "text": "Every week has its *tasks*",
-     "dur": 2.8
+     "type": "slam",
+     "text": "EVERY WEEK = *TASKS*",
+     "dur": 1.6
     },
     {
      "t": 2528,
-     "type": "caption",
-     "text": "Upload contacts…",
-     "dur": 2.2
+     "type": "slam",
+     "text": "UPLOAD _CONTACTS_",
+     "dur": 1.6
     },
     {
      "t": 2530,
-     "type": "caption",
-     "text": "Add the *Offer Poster* skill",
-     "dur": 2.8
+     "type": "slam",
+     "text": "ADD THE *POSTER* SKILL",
+     "dur": 1.6
     },
     {
      "t": 2534,
-     "type": "caption",
-     "text": "Lesson 5 → *Resources*",
-     "dur": 2.6
-    },
-    {
-     "t": 2471,
-     "type": "headline",
-     "text": "OUR LEARNING *SYSTEM*",
-     "dur": 2.6
+     "type": "slam",
+     "text": "LESSON 5 → _RESOURCES_",
+     "dur": 1.6
     },
     {
      "t": 2482,
-     "type": "caption",
-     "text": "Log in to the member site",
-     "dur": 2.6
+     "type": "icons",
+     "items": [
+      [
+       "📚",
+       "Weekly *lessons*"
+      ],
+      [
+       "🧩",
+       "AI *skills*"
+      ],
+      [
+       "🎥",
+       "Live *Q&A*"
+      ]
+     ],
+     "dur": 3.8
     },
     {
      "t": 2490,
-     "type": "card",
-     "eyebrow": "TAMIL AI POWERHOUSE",
-     "title": "What members get",
-     "rows": [
-      {
-       "icon": "📚",
-       "text": "Lessons every *week*"
-      },
-      {
-       "icon": "🧩",
-       "text": "Ready-made *AI skills*"
-      },
-      {
-       "icon": "🎥",
-       "text": "*Live Q&A* recordings"
-      }
-     ],
-     "dur": 6.5
-    },
-    {
-     "t": 2508,
-     "type": "caption",
-     "text": "Week 2, week 3…",
-     "dur": 2.4
-    },
-    {
-     "t": 2514,
-     "type": "caption",
-     "text": "All in one place",
-     "dur": 2.4
+     "type": "slam",
+     "text": "LOG IN TO _THE MEMBER SITE_",
+     "dur": 1.8
     },
     {
      "t": 2675,
-     "type": "caption",
-     "text": "Then in Claude: *Plugins*",
-     "dur": 3
+     "type": "slam",
+     "text": "THEN IN CLAUDE: *PLUGINS*",
+     "dur": 1.8
+    },
+    {
+     "t": 2680,
+     "type": "emoji",
+     "e": "🧩",
+     "dur": 1.6,
+     "x": 760,
+     "y": 1230
     },
     {
      "t": 2688,
-     "type": "caption",
-     "text": "*Upload* the skill",
-     "dur": 2.6
+     "type": "slam",
+     "text": "_UPLOAD_ THE SKILL",
+     "dur": 1.6
     },
     {
      "t": 2703,
-     "type": "caption",
-     "text": "Choose the file → *done*",
-     "dur": 2.6
+     "type": "slam",
+     "text": "DONE ✅",
+     "dur": 1.4
     }
    ],
    "cta": {
@@ -1667,7 +1634,7 @@
     },
     {
      "in": 2914,
-     "out": 2960,
+     "out": 2950,
      "mode": "duo",
      "crop": [
       12,
@@ -1683,25 +1650,8 @@
      ]
     },
     {
-     "in": 2971,
-     "out": 3010,
-     "mode": "duo",
-     "crop": [
-      12,
-      360,
-      1084,
-      612
-     ],
-     "tile": [
-      1100,
-      360,
-      1088,
-      612
-     ]
-    },
-    {
-     "in": 3010,
-     "out": 3039,
+     "in": 2998,
+     "out": 3025,
      "mode": "duo",
      "crop": [
       12,
@@ -1719,117 +1669,101 @@
    ],
    "cues": [
     {
-     "r": 0.1,
+     "r": 0.0,
      "type": "headline",
-     "text": "DON'T BREAK YOUR *WEBSITE*",
-     "dur": 3.2
+     "text": "DON'T *BREAK* YOUR WEBSITE",
+     "dur": 2.4
     },
     {
      "t": 3042,
-     "type": "caption",
-     "text": "Which value to *delete*, which to *add*",
-     "dur": 3.4
+     "type": "slam",
+     "text": "WHAT TO ~DELETE~, WHAT TO _ADD_",
+     "dur": 2
     },
     {
      "t": 3047,
-     "type": "caption",
-     "text": "Claude *guides* you",
-     "dur": 2.4
+     "type": "slam",
+     "text": "CLAUDE *GUIDES* YOU",
+     "dur": 1.6
     },
     {
      "t": 2914,
-     "type": "headline",
-     "text": "WATCH *CLOSELY*",
-     "dur": 2.4
+     "type": "slam",
+     "text": "WATCH _CLOSELY_",
+     "dur": 1.6
     },
     {
      "t": 2920,
-     "type": "caption",
-     "text": "Connecting *any* domain",
-     "dur": 2.6
+     "type": "slam",
+     "text": "CONNECTING A *DOMAIN*",
+     "dur": 1.6
     },
     {
      "t": 2922,
-     "type": "caption",
-     "text": "Already have a website?",
-     "dur": 2.6
+     "type": "slam",
+     "text": "ALREADY HAVE A _WEBSITE_?",
+     "dur": 1.8
     },
     {
      "t": 2929,
      "type": "card",
-     "eyebrow": "CONNECTING A DOMAIN",
-     "title": "Two DNS records",
+     "eyebrow": "DNS",
+     "title": "Two records",
      "rows": [
       {
        "icon": "🔗",
-       "text": "*CNAME* record"
+       "text": "*CNAME*"
       },
       {
        "icon": "🅰️",
        "text": "*A* record"
       }
      ],
-     "dur": 5
+     "dur": 4.5
     },
     {
      "t": 2942,
-     "type": "caption",
-     "text": "Website already connected?",
-     "dur": 2.6
+     "type": "slam",
+     "text": "OLD SITE CONNECTED?",
+     "dur": 1.6
     },
     {
-     "t": 2954,
-     "type": "caption",
-     "text": "Old records must *change first*",
-     "dur": 3
-    },
-    {
-     "t": 2971,
-     "type": "caption",
-     "text": "So how do you do it?",
-     "dur": 2.4
-    },
-    {
-     "t": 2980,
-     "type": "caption",
-     "text": "Domain → add the name",
-     "dur": 2.6
+     "t": 2947,
+     "type": "stamp",
+     "text": "⚠️ CHANGE FIRST",
+     "dur": 1.8
     },
     {
      "t": 2998,
-     "type": "headline",
+     "type": "slam",
      "text": "TAKE A *SCREENSHOT*",
-     "dur": 2.6
+     "dur": 1.6
     },
     {
      "t": 3002,
-     "type": "caption",
-     "text": "Of your domain's *DNS page*",
-     "dur": 2.8
+     "type": "emoji",
+     "e": "📸",
+     "dur": 1.6,
+     "x": 760,
+     "y": 1230
     },
     {
-     "t": 3013,
-     "type": "caption",
-     "text": "DNS values",
-     "dur": 2.2
+     "t": 3010,
+     "type": "slam",
+     "text": "OF YOUR _DNS PAGE_",
+     "dur": 1.6
     },
     {
      "t": 3018,
-     "type": "caption",
-     "text": "Show it to *Claude*",
-     "dur": 2.4
+     "type": "slam",
+     "text": "SHOW IT TO *CLAUDE*",
+     "dur": 1.6
     },
     {
      "t": 3020,
-     "type": "caption",
-     "text": "Connect to *VimanaOS*",
-     "dur": 2.4
-    },
-    {
-     "t": 3033,
-     "type": "caption",
-     "text": "Tell Claude what you want",
-     "dur": 2.6
+     "type": "slam",
+     "text": "CONNECT TO _VIMANAOS_",
+     "dur": 1.8
     }
    ],
    "cta": {
@@ -1852,8 +1786,8 @@
       1232
      ],
      "zoom": [
-      1.04,
-      1.12
+      1.0,
+      1.06
      ],
      "icrop": [
       610,
@@ -1874,7 +1808,7 @@
      ],
      "zoom": [
       1.0,
-      1.08
+      1.06
      ],
      "icrop": [
       610,
@@ -1946,7 +1880,7 @@
      ],
      "zoom": [
       1.0,
-      1.08
+      1.06
      ],
      "icrop": [
       610,
@@ -1975,94 +1909,92 @@
    ],
    "cues": [
     {
-     "r": 0.1,
+     "r": 0.0,
      "type": "headline",
-     "text": "THIS IS A *LIVE* Q&A",
-     "dur": 3.2
+     "text": "THIS IS A *LIVE* AI CLASS",
+     "dur": 2.4
     },
     {
      "t": 4206,
-     "type": "caption",
-     "text": "Let's *grow together*",
-     "dur": 2.6
+     "type": "slam",
+     "text": "LET'S _GROW TOGETHER_",
+     "dur": 1.6
     },
     {
      "t": 4210,
-     "type": "caption",
-     "text": "A big *profitable* venture",
-     "dur": 2.6
+     "type": "slam",
+     "text": "A BIG *PROFITABLE* VENTURE",
+     "dur": 1.6
     },
     {
      "t": 302,
-     "type": "caption",
-     "text": "Members join *live*",
-     "dur": 2.6
+     "type": "slam",
+     "text": "MEMBERS JOIN *LIVE*",
+     "dur": 1.6
     },
     {
-     "t": 307,
-     "type": "caption",
-     "text": "Happy evening! 👋",
-     "dur": 2.2
+     "t": 305,
+     "type": "emoji",
+     "e": "👋",
+     "dur": 1.4,
+     "x": 740,
+     "y": 150
     },
     {
      "t": 1028,
-     "type": "caption",
-     "text": "Share your *screen*",
-     "dur": 2.4
+     "type": "slam",
+     "text": "SHARE YOUR _SCREEN_",
+     "dur": 1.4
     },
     {
      "t": 1032,
-     "type": "caption",
-     "text": "Speak your prompt",
-     "dur": 2.2
+     "type": "slam",
+     "text": "SPEAK YOUR *PROMPT*",
+     "dur": 1.4
     },
     {
      "t": 1143,
-     "type": "caption",
-     "text": "We build it *with you*",
-     "dur": 2.8
+     "type": "slam",
+     "text": "WE BUILD IT _WITH YOU_",
+     "dur": 1.8
     },
     {
      "t": 1150,
-     "type": "caption",
-     "text": "Top 5 ideas, live",
-     "dur": 2.4
+     "type": "slam",
+     "text": "TOP 5 IDEAS, *LIVE*",
+     "dur": 1.6
     },
     {
-     "t": 1828,
-     "type": "caption",
-     "text": "Real results on *your* business",
-     "dur": 3
-    },
-    {
-     "t": 1836,
-     "type": "caption",
-     "text": "5,425 contacts sorted",
-     "dur": 2.6
+     "t": 1830,
+     "type": "bignum",
+     "to": 5425,
+     "label": "CONTACTS SORTED · *LIVE*",
+     "dur": 2.6,
+     "y": 1150
     },
     {
      "t": 2787,
-     "type": "caption",
-     "text": "Every member gets *answers*",
-     "dur": 2.8
+     "type": "slam",
+     "text": "EVERY MEMBER GETS _ANSWERS_",
+     "dur": 1.8
     },
     {
      "t": 2794,
-     "type": "caption",
-     "text": "No question is too small",
-     "dur": 2.6
+     "type": "slam",
+     "text": "NO QUESTION TOO *SMALL*",
+     "dur": 1.6
     },
     {
      "t": 3002,
-     "type": "caption",
-     "text": "Step by step, *together*",
-     "dur": 2.6
+     "type": "slam",
+     "text": "STEP BY STEP",
+     "dur": 1.4
     },
     {
      "t": 3008,
-     "type": "caption",
-     "text": "Every week",
-     "dur": 2.2
+     "type": "slam",
+     "text": "_EVERY WEEK_",
+     "dur": 1.4
     }
    ],
    "cta": {
@@ -2085,8 +2017,8 @@
       1232
      ],
      "zoom": [
-      1.04,
-      1.12
+      1.0,
+      1.06
      ],
      "icrop": [
       610,
@@ -2119,52 +2051,66 @@
    ],
    "cues": [
     {
-     "r": 0.1,
+     "r": 0.0,
      "type": "headline",
      "text": "AI VIDEOS WITH *YOUR FACE*",
-     "dur": 3.0
+     "dur": 2.4
     },
     {
      "t": 3153,
-     "type": "caption",
-     "text": "Proper *video format*",
-     "dur": 2.6
+     "type": "slam",
+     "text": "PROPER _VIDEO FORMAT_",
+     "dur": 1.6
+    },
+    {
+     "t": 3155,
+     "type": "emoji",
+     "e": "🎬",
+     "dur": 1.4,
+     "x": 740,
+     "y": 150
     },
     {
      "t": 3156,
-     "type": "caption",
-     "text": "Your *face* and your *voice*",
-     "dur": 2.8
+     "type": "slam",
+     "text": "YOUR *FACE*",
+     "dur": 1.2
+    },
+    {
+     "t": 3158,
+     "type": "slam",
+     "text": "YOUR _VOICE_",
+     "dur": 1.2
     },
     {
      "t": 3161,
-     "type": "caption",
-     "text": "Edited properly, *with AI*",
-     "dur": 2.8
+     "type": "slam",
+     "text": "EDITED *WITH AI*",
+     "dur": 1.6
     },
     {
      "t": 3166,
-     "type": "caption",
-     "text": "All of it, in the next session",
-     "dur": 3
+     "type": "slam",
+     "text": "ALL IN THE _NEXT SESSION_",
+     "dur": 1.8
     },
     {
      "t": 3170,
-     "type": "headline",
-     "text": "NEXT *THURSDAY*",
-     "dur": 2.6
+     "type": "stamp",
+     "text": "⏰ THIS THURSDAY",
+     "dur": 2
     },
     {
      "t": 3142,
-     "type": "caption",
-     "text": "Take your business to the *next level*",
-     "dur": 3
+     "type": "slam",
+     "text": "TAKE IT TO THE *NEXT LEVEL*",
+     "dur": 1.8
     },
     {
      "t": 3146,
-     "type": "caption",
-     "text": "With these programmes",
-     "dur": 2.4
+     "type": "slam",
+     "text": "WITH _THESE PROGRAMMES_",
+     "dur": 1.6
     }
    ],
    "cta": {
@@ -2188,8 +2134,8 @@
       1232
      ],
      "zoom": [
-      1.05,
-      1.13
+      1.0,
+      1.06
      ],
      "icrop": [
       610,
@@ -2210,7 +2156,7 @@
      ],
      "zoom": [
       1.0,
-      1.08
+      1.06
      ],
      "icrop": [
       610,
@@ -2230,29 +2176,8 @@
       1232
      ],
      "zoom": [
-      1.06,
-      1.0
-     ],
-     "icrop": [
-      610,
-      120,
-      880,
-      700
-     ]
-    },
-    {
-     "in": 4033,
-     "out": 4063,
-     "mode": "cam",
-     "crop": [
-      700,
-      50,
-      692,
-      1232
-     ],
-     "zoom": [
-      1.02,
-      1.1
+      1.0,
+      1.06
      ],
      "icrop": [
       610,
@@ -2264,127 +2189,90 @@
    ],
    "cues": [
     {
-     "r": 0.1,
+     "r": 0.0,
      "type": "headline",
-     "text": "IF AI BUILDS YOUR APP, *WHO FIXES IT?*",
-     "dur": 3.6
+     "text": "IF AI BUILDS IT, *WHO FIXES IT?*",
+     "dur": 2.6
     },
     {
-     "t": 3771,
-     "type": "caption",
-     "text": "A member's question",
-     "dur": 2.4
+     "t": 3770,
+     "type": "slam",
+     "text": "A MEMBER ASKED 👇",
+     "dur": 1.4
     },
     {
      "t": 3966,
-     "type": "caption",
-     "text": "An app built with AI…",
-     "dur": 2.6
+     "type": "slam",
+     "text": "BUILT WITH *AI*",
+     "dur": 1.6
     },
     {
      "t": 3969,
-     "type": "caption",
-     "text": "Errors later?",
-     "dur": 2.2
+     "type": "slam",
+     "text": "ERRORS ~LATER~?",
+     "dur": 1.6
     },
     {
      "t": 3974,
-     "type": "headline",
-     "text": "*100%* AI",
-     "dur": 2.4
+     "type": "stamp",
+     "text": "100% AI",
+     "dur": 1.6
     },
     {
      "t": 3977,
-     "type": "caption",
-     "text": "Built with AI → *fixed with AI*",
-     "dur": 3
+     "type": "slam",
+     "text": "BUILT WITH AI → _FIXED WITH AI_",
+     "dur": 2
     },
     {
      "t": 3982,
-     "type": "caption",
-     "text": "Feels scary at first",
-     "dur": 2.4
+     "type": "slam",
+     "text": "SCARY? *AT FIRST*",
+     "dur": 1.6
     },
     {
      "t": 3986,
-     "type": "caption",
-     "text": "It's *already* happening",
-     "dur": 2.6
+     "type": "slam",
+     "text": "IT'S _ALREADY HERE_",
+     "dur": 1.6
     },
     {
      "t": 3993,
-     "type": "headline",
+     "type": "slam",
      "text": "THE *CALCULATOR* RULE",
-     "dur": 2.8
+     "dur": 1.8
+    },
+    {
+     "t": 3996,
+     "type": "emoji",
+     "e": "🧮",
+     "dur": 1.6,
+     "x": 740,
+     "y": 150
     },
     {
      "t": 3999,
-     "type": "caption",
-     "text": "Nobody invents a calculator",
-     "dur": 2.8
+     "type": "slam",
+     "text": "NOBODY ~INVENTS~ ONE",
+     "dur": 1.8
     },
     {
      "t": 4004,
-     "type": "caption",
-     "text": "You just *use* one",
-     "dur": 2.4
+     "type": "slam",
+     "text": "YOU JUST _USE IT_",
+     "dur": 1.6
     },
     {
      "t": 4012,
-     "type": "caption",
-     "text": "Same with *AI*",
-     "dur": 2.4
+     "type": "slam",
+     "text": "SAME WITH *AI*",
+     "dur": 1.6
     },
     {
-     "t": 4021,
-     "type": "caption",
-     "text": "For your *business*",
-     "dur": 2.4
-    },
-    {
-     "t": 4033,
-     "type": "caption",
-     "text": "It is changing fast",
-     "dur": 2.4
-    },
-    {
-     "t": 4037,
-     "type": "caption",
-     "text": "In *6 months to a year*",
-     "dur": 2.8
-    },
-    {
-     "t": 4041,
-     "type": "card",
-     "eyebrow": "BUILT WITH AI",
-     "title": "Coming for",
-     "rows": [
-      {
-       "icon": "📱",
-       "text": "Apps"
-      },
-      {
-       "icon": "🌐",
-       "text": "Websites & *workflows*"
-      },
-      {
-       "icon": "🎨",
-       "text": "Design"
-      }
-     ],
-     "dur": 6
-    },
-    {
-     "t": 4053,
-     "type": "caption",
-     "text": "Why? *Precision*",
-     "dur": 2.4
-    },
-    {
-     "t": 4058,
-     "type": "headline",
-     "text": "LEARN IT *NOW*",
-     "dur": 2.6
+     "t": 4017,
+     "type": "slam",
+     "text": "FOR YOUR _BUSINESS_",
+     "dur": 1.6
     }
    ],
    "cta": {

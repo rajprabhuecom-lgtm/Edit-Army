@@ -38,6 +38,21 @@ html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:transpa
 .wm{left:0;width:1080px;bottom:34px;display:flex;justify-content:center;align-items:center;gap:12px;opacity:.72;font-weight:900;font-size:22px;letter-spacing:3px}
 .wm b{color:#00E0A4}.wm i{font-style:normal;font-family:Anton;color:#FFD60A;letter-spacing:4px;font-weight:400}
 .btn{display:inline-flex;align-items:center;gap:16px;padding:30px 54px;border-radius:999px;font-weight:900;font-size:48px}
+
+.slam{left:40px;width:1000px;text-align:center;font-weight:900;font-size:92px;line-height:1.02;text-transform:uppercase;color:#fff;-webkit-text-stroke:14px #000;paint-order:stroke fill;text-shadow:0 10px 24px rgba(0,0,0,.6);letter-spacing:-1px}
+.slam .k{color:#FFD60A}.slam .g{color:#00E0A4}.slam .r{color:#FF3B30}
+.chat{left:90px;width:900px;border-radius:40px;background:#0b141a;border:3px solid rgba(0,224,164,.5);box-shadow:0 30px 80px rgba(0,0,0,.6);padding:26px 30px;overflow:hidden}
+.chat .hd{display:flex;align-items:center;gap:16px;font-weight:900;font-size:34px;padding-bottom:16px;border-bottom:1px solid rgba(255,255,255,.12)}
+.chat .av{width:58px;height:58px;border-radius:50%;background:#00E0A4;display:flex;align-items:center;justify-content:center;font-size:32px}
+.chat .m{max-width:700px;margin-top:18px;padding:18px 24px;border-radius:24px;font-weight:700;font-size:34px;line-height:1.25}
+.chat .me{margin-left:auto;background:#005c4b;border-bottom-right-radius:6px}.chat .th{background:#202c33;border-bottom-left-radius:6px}
+.emo{font-size:230px;line-height:1;text-align:center;width:300px;filter:drop-shadow(0 20px 30px rgba(0,0,0,.5))}
+.ray{position:absolute;left:150px;top:115px;width:8px;height:60px;border-radius:4px;background:#FFD60A;transform-origin:50% 0}
+.icons{left:60px;width:960px;display:flex;gap:26px;justify-content:center}
+.icons .t{flex:1;max-width:290px;border-radius:30px;padding:30px 16px;text-align:center;background:linear-gradient(160deg,rgba(18,48,42,.95),rgba(8,18,18,.95));border:2px solid rgba(0,224,164,.45);box-shadow:0 20px 50px rgba(0,0,0,.5)}
+.icons .i{font-size:110px;line-height:1.1}.icons .l{font-weight:900;font-size:32px;margin-top:10px;text-transform:uppercase}
+.prog{left:0;top:0;height:10px;background:linear-gradient(90deg,#00E0A4,#FFD60A);box-shadow:0 0 18px #00E0A4}
+.wf{inset:0;background:#fff}
 </style></head><body><div id="st"></div>
 <script>
 const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x));
@@ -71,6 +86,13 @@ async function init(cfg){C=cfg;await loadIcon();document.getElementById('st').in
   if(c.type==='bignum') e=add(`<div class=n>0</div><div class=l>${md(c.label||'')}</div>`,'bn',`top:${c.y||420}px`);
   if(c.type==='vs') e=add(`<div class="b bad"><div class=h>${c.left[0]}</div>${c.left[1]}</div><div class=o>VS</div><div class="b good"><div class=h>${c.right[0]}</div>${c.right[1]}</div>`,'vs',`top:${c.y||380}px`);
   if(c.type==='stamp') e=add(`<span>${c.text}</span>`,'stp',`top:${c.y||760}px`);
+
+  if(c.type==='slam') e=add(c.text.replace(/\*(.+?)\*/g,'<span class=k>$1</span>').replace(/_(.+?)_/g,'<span class=g>$1</span>').replace(/~(.+?)~/g,'<span class=r>$1</span>'),'slam',`top:${c.y||1180}px;font-size:${c.size||92}px`);
+  if(c.type==='chat') e=add(`<div class=hd><div class=av>${c.icon||'💬'}</div>${c.name||'WhatsApp'}</div>`+c.msgs.map(m=>`<div class="m ${m.me?'me':'th'}">${md(m.text)}</div>`).join(''),'chat',`top:${c.y||300}px`);
+  if(c.type==='emoji') e=add(`${[...Array(10)].map((_,i)=>`<i class=ray style="transform:rotate(${i*36}deg) translateY(-190px)"></i>`).join('')}<div class=emo>${c.e}</div>`,'',`left:${c.x!=null?c.x:390}px;top:${c.y||420}px;width:300px;height:300px`);
+  if(c.type==='icons') e=add(c.items.map(it=>`<div class=t><div class=i>${it[0]}</div><div class=l>${md(it[1])}</div></div>`).join(''),'icons',`top:${c.y||380}px`);
+  if(c.type==='prog') e=add('','prog','width:0');
+  if(c.type==='wflash') e=add('','wf','');
   if(c.type==='frame') e=add('','fr',`left:${c.rect[0]}px;top:${c.rect[1]}px;width:${c.rect[2]}px;height:${c.rect[3]}px`);
   if(c.type==='flash') e=add('','',`inset:0;background:linear-gradient(115deg,transparent 35%,rgba(170,255,225,.75) 50%,transparent 65%)`);
   if(c.type==='cta') e=add(`<div class=abs style="inset:0;background:radial-gradient(1100px 900px at 50% 35%,#0f2a25 0%,#07100e 60%,#030605 100%)"></div>
@@ -110,6 +132,12 @@ function setT(t){
   if(c.type==='bignum'){const p=eo(inn/1.1), v=Math.round((c.from||0)+((c.to)-(c.from||0))*p);e.querySelector('.n').textContent=(c.pre||'')+v.toLocaleString('en-IN')+(c.suf||'');e.style.opacity=cl(inn/0.2)*(1-pout);e.style.transform=`scale(${.8+.2*back(inn/0.4)})`;continue}
   if(c.type==='vs'){const [l,o,r]=e.children;const p1=back(inn/0.4),p2=back((inn-0.5)/0.4),p3=back((inn-1.0)/0.4);l.style.transform=`translateX(${(1-p1)*-500}px)`;o.style.transform=`scale(${p2})`;r.style.transform=`translateX(${(1-p3)*500}px)`;r.style.opacity=cl((inn-1.0)/0.2);e.style.opacity=1-pout;continue}
   if(c.type==='stamp'){const p=back(inn/0.3);e.style.transform=`scale(${2.2-1.2*p}) rotate(-8deg)`;e.style.opacity=cl(inn/0.1)*(1-pout);continue}
+  if(c.type==='slam'){const p=back(inn/0.16),rot=(c.rot!=null?c.rot:((Math.round(a*7)%2)?-2.5:2.5));e.style.transform=`scale(${1.55-0.55*p}) rotate(${rot*(1-Math.min(1,inn/0.25))}deg)`;e.style.opacity=cl(inn/0.06)*(1-ei(out/0.12));continue}
+  if(c.type==='chat'){e.style.opacity=pin*(1-pout);e.style.transform=`translateY(${(1-pin)*120}px) scale(${.92+.08*pin})`;[...e.querySelectorAll('.m')].forEach((m,i)=>{const ma=c.msgs[i].at!=null?c.msgs[i].at:a+0.4+i*0.9,p=back((t-ma)/0.3);m.style.opacity=cl((t-ma)/0.1);m.style.transform=`scale(${.6+.4*p})`;m.style.transformOrigin=c.msgs[i].me?'100% 100%':'0 100%'});continue}
+  if(c.type==='emoji'){const p=back(inn/0.35);e.querySelector('.emo').style.transform=`scale(${p}) rotate(${(1-p)*-25+Math.sin(inn*5)*4}deg)`;[...e.querySelectorAll('.ray')].forEach((r,i)=>{const q=eo(inn/0.45);r.style.opacity=cl(1-inn/0.6);r.style.transform=`rotate(${i*36}deg) translateY(${-150-120*q}px) scaleY(${1-q*.6})`});e.style.opacity=1-pout;continue}
+  if(c.type==='icons'){[...e.children].forEach((it,i)=>{const p=back((inn-i*0.25)/0.35);it.style.transform=`translateY(${(1-p)*140}px) scale(${.5+.5*p})`;it.style.opacity=cl((inn-i*0.25)/0.12)});e.style.opacity=1-pout;continue}
+  if(c.type==='prog'){e.style.width=(1080*cl(t/C.ctaAt))+'px';e.style.opacity=t<C.ctaAt?1:0;continue}
+  if(c.type==='wflash'){e.style.opacity=cl(1-inn/0.18)*0.85;continue}
   if(c.type==='frame'){e.style.opacity=t<b?cl(inn/0.2):0;continue}
   if(c.type==='flash'){const p=inn/0.32;e.style.opacity=p<0.5?p*2:2-2*p;e.style.transform=`translateX(${(p-.5)*1400}px)`;continue}
   if(c.type==='cta'){e.style.opacity=cl(inn/0.3);
