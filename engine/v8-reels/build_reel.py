@@ -122,7 +122,7 @@ def seg_video(P, R, s, i, keep, W, dur, wins=()):
             fc += f'[vg]crop={cw}:{ch}:{x0}:{y0},scale={r[2]}:{r[3]}:flags=lanczos[ins];[1:v]format=yuv420p,trim=duration={dur:.3f}[bgv];[bgv][ins]overlay={r[0]}:{r[1]}[vo]'
             s['_rects'] = [r]
         else:  # screen | duo
-            r1 = s.get('rect') or place_rect(s['crop'], 1020 if m == 'screen' else 960, 270)
+            r1 = s.get('rect') or place_rect(s['crop'], 1020 if m == 'screen' else 960, 270 if m == 'screen' else 380)
             tx, ty, tw, th = s['tile']; r2 = s.get('rect2') or place_rect(s['tile'], 560 if m == 'screen' else 960, r1[1] + r1[3] + 40)
             fc += (f'[vg]split[g1][g2];[g1]crop={cw}:{ch}:{x0}:{y0},scale={r1[2]}:{r1[3]}:flags=lanczos[a1];[g2]crop={tw}:{th}:{tx}:{ty},scale={r2[2]}:{r2[3]}:flags=lanczos[a2];'
                    f'[1:v]format=yuv420p,trim=duration={dur:.3f}[bgv];[bgv][a1]overlay={r1[0]}:{r1[1]}[o1];[o1][a2]overlay={r2[0]}:{r2[1]}[vo]')
@@ -171,9 +171,20 @@ def build(P, R, W):
                 if row.get('toggle', True): sfx.append(('ding', ra + 0.4))
     # one caption / one headline at a time: trim each to the next one's start
     for kind in ('caption', 'headline'):
-        cs = sorted([c for c in cues if c['type'] == kind], key=lambda c: c['t0'])
+        cs = sorted([c for c in cues if c['type'] == kind and not c.get('_topic')], key=lambda c: c['t0'])
         for x, y in zip(cs, cs[1:]):
             if x['t1'] > y['t0'] - 0.3: x['t1'] = round(max(x['t0'] + 0.6, y['t0'] - 0.3), 3)
+    # sticky topic header: fill empty top space in inset / duo layouts (as in the reference style)
+    topic = R.get('topic') or next((c['text'] for c in R['cues'] if c['type'] == 'headline'), '')
+    busy = sorted([(c['t0'] - 0.3, c['t1'] + 0.5) for c in cues if c['type'] in ('headline', 'card', 'vs', 'bignum', 'stamp')])
+    for i, (sg, p) in enumerate(zip(R['segs'], plan)):
+        if sg['mode'] != 'inset' or not topic: continue
+        a, b = p['r0'] + 0.2, p['r0'] + p['dur'] - 0.2; cur = a
+        for x, y in busy + [(b, b)]:
+            if y < cur or x > b + 1: continue
+            if min(x, b) - cur > 2.0:
+                cues.append({'type': 'headline', 'text': topic, 'size': 86, 'y': 250 if sg['mode'] == 'inset' else 120 if False else 250, 't0': round(cur, 3), 't1': round(min(x, b), 3), '_si': i, '_topic': 1})
+            cur = max(cur, y)
     # merge overlapping windows
     for k, w in enumerate(wins):
         w.sort(); mg = []
@@ -197,7 +208,7 @@ def build(P, R, W):
     for c in cues:
         sg = R['segs'][c['_si']]; m = sg['mode']; rr = sg.get('_rects') or [[0, 0, 0, 0]]
         if c['type'] == 'caption' and 'y' not in c: c['y'] = 1690 if (m == 'cam' and in_win(c['t0'])) else CAP_Y[m]
-        if c['type'] in ('card', 'vs') and 'y' not in c: c['y'] = rr[0][1] + rr[0][3] + 40 if m in ('screen', 'duo') else 330
+        if c['type'] in ('card', 'vs') and 'y' not in c: c['y'] = rr[0][1] + rr[0][3] + 40 if m in ('screen', 'duo') else (230 if m == 'inset' else 330)
         if c['type'] == 'bignum' and 'y' not in c: c['y'] = 360
     for i, (s, p) in enumerate(zip(R['segs'], plan)):
         for rect in s.get('_rects', []): cues.append({'type': 'frame', 'rect': rect, 't0': p['r0'], 't1': p['r0'] + p['dur']})
