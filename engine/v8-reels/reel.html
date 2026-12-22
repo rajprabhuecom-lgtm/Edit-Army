@@ -1,0 +1,127 @@
+<!doctype html>
+<!-- v8 reel engine (Tamil AI Powerhouse). Vertical 1080x1920.
+     init(cfg) then setT(seconds) draws one deterministic frame.
+     cfg.layer = 'bg'  -> opaque animated grid floor (looped behind video insets)
+     cfg.layer = 'fg'  -> transparent overlay: headline, caption, card, bignum, vs, stamp, frame, flash, cta -->
+<html><head><meta charset="utf-8">
+<link rel="stylesheet" href="../../brand/tamil-ai-powerhouse/brand.css">
+<style>
+html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:transparent;font-family:Mont,sans-serif;color:#F5F7FA}
+#st{position:absolute;inset:0;overflow:hidden}
+.abs{position:absolute}
+.anton{font-family:Anton;letter-spacing:1px;line-height:1.02;text-transform:uppercase}
+.hl{left:40px;width:1000px;text-align:center;font-size:112px;color:#FFD60A;text-shadow:0 6px 0 rgba(0,0,0,.35),0 0 40px rgba(0,0,0,.55)}
+.hl .w{display:inline-block;margin:0 .14em;will-change:transform}
+.hl .e{color:#00E0A4}
+.cap{left:0;width:1080px;display:flex;justify-content:center}
+.cap .p{padding:16px 30px;border-radius:20px;background:rgba(6,12,12,.86);border:2px solid rgba(0,224,164,.45);font-weight:900;font-size:50px;line-height:1.18;max-width:960px;text-align:center;box-shadow:0 14px 40px rgba(0,0,0,.5)}
+.cap .k{color:#00E0A4}
+.card{left:70px;width:940px;border-radius:34px;background:linear-gradient(160deg,rgba(18,48,42,.92),rgba(8,18,18,.94));border:2px solid rgba(0,224,164,.35);box-shadow:0 30px 80px rgba(0,0,0,.55),inset 0 1px 0 rgba(255,255,255,.08);padding:34px 40px}
+.eb{font-weight:900;font-size:24px;letter-spacing:4px;color:#8FE9CF;opacity:.8}
+.ct{font-weight:900;font-size:50px;margin-top:8px;line-height:1.1}
+.row{display:flex;align-items:center;gap:20px;margin-top:22px;padding:20px 24px;border-radius:20px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.08);font-weight:900;font-size:36px}
+.row .ic{font-size:40px}.row .tx{flex:1}
+.tg{width:92px;height:50px;border-radius:30px;background:#33403f;position:relative}
+.tg i{position:absolute;top:5px;left:5px;width:40px;height:40px;border-radius:50%;background:#dfe6ea}
+.bn{left:0;width:1080px;text-align:center}
+.bn .n{font-family:Anton;font-size:300px;line-height:1;color:#00E0A4;text-shadow:0 0 60px rgba(0,224,164,.45)}
+.bn .l{font-weight:900;font-size:46px;letter-spacing:3px;margin-top:6px}
+.vs{left:60px;width:960px;display:flex;align-items:center;gap:24px}
+.vs .b{flex:1;border-radius:28px;padding:30px;min-height:250px;font-weight:900;font-size:38px;line-height:1.15}
+.vs .bad{background:rgba(60,10,14,.9);border:3px solid #ff5a67}.vs .good{background:rgba(6,40,30,.92);border:3px solid #00E0A4}
+.vs .h{font-family:Anton;font-size:64px;margin-bottom:12px}.vs .bad .h{color:#ff5a67}.vs .good .h{color:#00E0A4}
+.vs .o{width:84px;height:84px;border-radius:50%;background:#FFD60A;color:#111;font-family:Anton;font-size:40px;display:flex;align-items:center;justify-content:center;flex:none}
+.stp{left:0;width:1080px;text-align:center}
+.stp span{display:inline-block;font-family:Anton;font-size:120px;color:#00E0A4;border:10px solid #00E0A4;border-radius:22px;padding:6px 40px;background:rgba(0,20,14,.55)}
+.fr{border-radius:34px;box-shadow:0 0 0 5px rgba(0,224,164,.9),0 0 50px rgba(0,224,164,.55),0 30px 80px rgba(0,0,0,.6)}
+.vig{inset:0;background:radial-gradient(ellipse at 50% 42%,transparent 55%,rgba(0,0,0,.42) 100%)}
+.wm{left:0;width:1080px;bottom:34px;display:flex;justify-content:center;align-items:center;gap:12px;opacity:.72;font-weight:900;font-size:22px;letter-spacing:3px}
+.wm b{color:#00E0A4}.wm i{font-style:normal;font-family:Anton;color:#FFD60A;letter-spacing:4px;font-weight:400}
+.btn{display:inline-flex;align-items:center;gap:16px;padding:30px 54px;border-radius:999px;font-weight:900;font-size:48px}
+</style></head><body><div id="st"></div>
+<script>
+const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x));
+const eo=x=>{x=cl(x);return 1-Math.pow(1-x,4)};             // easeOutQuart for entrances
+const ei=x=>{x=cl(x);return x*x*x};                          // easeInCubic for exits
+const back=x=>{x=cl(x);const c1=1.9,c3=c1+1;return 1+c3*Math.pow(x-1,3)+c1*Math.pow(x-1,2)};
+const seg=(t,a,b)=>cl((t-a)/(b-a));
+const md=s=>s.replace(/\*(.+?)\*/g,'<span class=k>$1</span>');
+let C, ICON='', EL=[];
+async function loadIcon(){const r=await fetch('../../brand/tamil-ai-powerhouse/logo.svg');const s=await r.text();
+ const d=new DOMParser().parseFromString(s,'image/svg+xml');const defs=d.querySelector('defs').outerHTML;const g=d.querySelector('#tap-icon');g.removeAttribute('transform');
+ ICON=`<svg viewBox="-10 -10 320 340" xmlns="http://www.w3.org/2000/svg">${defs}${g.outerHTML}</svg>`;}
+function add(html,cls,style){const d=document.createElement('div');d.className='abs '+(cls||'');if(style)d.style.cssText=style;d.innerHTML=html;document.getElementById('st').appendChild(d);return d}
+
+async function init(cfg){C=cfg;await loadIcon();document.getElementById('st').innerHTML='';EL=[];
+ if(C.layer==='bg'){
+  add('','',`inset:0;background:radial-gradient(1100px 900px at 50% 30%,#0f2a25 0%,#08120f 55%,#040807 100%)`);
+  let s=11,r=()=>(s=(s*16807)%2147483647)/2147483647;
+  C.stars=[...Array(90)].map(()=>({x:r()*1080,y:r()*1100,z:.3+r()*1.2,o:r()}));
+  C.starEl=C.stars.map(p=>add('','',`left:${p.x}px;top:${p.y}px;width:${3*p.z}px;height:${3*p.z}px;border-radius:50%;background:#bfffe9`));
+  C.grid=add(`<svg width=1080 height=1920 viewBox="0 0 1080 1920"><g id=gl stroke="#00E0A4" stroke-width="2" fill="none"></g></svg>`,'','inset:0');
+  add('','',`left:0;top:1080px;width:1080px;height:180px;background:linear-gradient(#00E0A433,transparent)`);
+  return;
+ }
+ for(const c of C.cues){
+  let e;
+  if(c.type==='headline'){let on=false;const words=c.text.split(' ').map(w=>{const st=w.startsWith('*');if(st)on=true;const h=on;if(w.endsWith('*'))on=false;return `<span class="w${h?' e':''}">${w.replace(/\*/g,'')}</span>`}).join(' ');
+   e=add(words,'hl anton',`top:${c.y||120}px;font-size:${c.size||112}px`)}
+  if(c.type==='caption') e=add(`<div class=p>${md(c.text)}</div>`,'cap',`top:${c.y||1560}px`);
+  if(c.type==='card') e=add(`<div class=eb>${c.eyebrow||''}</div><div class=ct>${md(c.title||'')}</div>`+(c.rows||[]).map(r=>`<div class=row><span class=ic>${r.icon||'⚡'}</span><span class=tx>${md(r.text)}</span>${r.toggle===false?'':'<span class=tg><i></i></span>'}</div>`).join(''),'card',`top:${c.y||300}px`);
+  if(c.type==='bignum') e=add(`<div class=n>0</div><div class=l>${md(c.label||'')}</div>`,'bn',`top:${c.y||420}px`);
+  if(c.type==='vs') e=add(`<div class="b bad"><div class=h>${c.left[0]}</div>${c.left[1]}</div><div class=o>VS</div><div class="b good"><div class=h>${c.right[0]}</div>${c.right[1]}</div>`,'vs',`top:${c.y||380}px`);
+  if(c.type==='stamp') e=add(`<span>${c.text}</span>`,'stp',`top:${c.y||760}px`);
+  if(c.type==='frame') e=add('','fr',`left:${c.rect[0]}px;top:${c.rect[1]}px;width:${c.rect[2]}px;height:${c.rect[3]}px`);
+  if(c.type==='flash') e=add('','',`inset:0;background:linear-gradient(115deg,transparent 35%,rgba(170,255,225,.75) 50%,transparent 65%)`);
+  if(c.type==='cta') e=add(`<div class=abs style="inset:0;background:radial-gradient(1100px 900px at 50% 35%,#0f2a25 0%,#07100e 60%,#030605 100%)"></div>
+   <div class=abs id=bk style="left:390px;top:330px;width:300px;height:360px"><svg viewBox="0 0 100 120" width=300 height=360><defs><clipPath id=cp><path d="M10 6h80v108L50 86 10 114z"/></clipPath></defs>
+    <path d="M10 6h80v108L50 86 10 114z" fill="none" stroke="#00E0A4" stroke-width="6" stroke-linejoin="round"/><rect id=bf x=0 y=120 width=100 height=120 fill="#00E0A4" clip-path="url(#cp)"/></svg></div>
+   <div class="abs anton" id=sv style="left:0;width:1080px;top:740px;text-align:center;font-size:120px;color:#00E0A4">SAVE THIS VIDEO</div>
+   <div class=abs id=jn style="left:0;width:1080px;top:960px;text-align:center"><div class=btn style="background:linear-gradient(90deg,#00E0A4,#1fd1ff);color:#04110d;box-shadow:0 0 60px rgba(0,224,164,.6)">
+     <span style="width:64px;height:68px;display:inline-block">${ICON}</span>JOIN TAMIL AI POWERHOUSE</div></div>
+   <div class=abs id=sub style="left:0;width:1080px;top:1140px;text-align:center;font-weight:900;font-size:40px;color:#C9D3DD">${md(c.sub||'Link in bio · தமிழில் AI கற்போம்')}</div>
+   <div class=abs id=fl style="left:0;width:1080px;top:1300px;text-align:center"><div class=btn id=fb style="background:#FFD60A;color:#111;font-size:44px;padding:24px 48px">+ FOLLOW</div></div>
+   <div class=abs id=cur style="left:640px;top:1400px;font-size:90px">👆</div>`,'',`inset:0`);
+  e.cfg=c;EL.push(e);
+ }
+ const v=add('','vig');v.cfg={type:'vig',t0:0,t1:1e9};EL.push(v);
+ const w=add(`<span style="width:34px;height:36px;display:inline-block">${ICON}</span>TAMIL <b>AI</b> <i>POWERHOUSE</i>`,'wm');w.cfg={type:'wm',t0:0,t1:C.ctaAt||1e9};EL.push(w);
+}
+
+function setT(t){
+ if(C.layer==='bg'){
+  const g=document.querySelector('#gl'); let h='';
+  const hz=1080, off=(t*0.25)%1;           // receding floor lines
+  for(let i=0;i<14;i++){const k=(i+off)/14, y=hz+Math.pow(k,2.2)*840; h+=`<line x1=0 y1=${y} x2=1080 y2=${y} opacity=${.15+.6*k}/>`}
+  for(let i=-10;i<=10;i++){h+=`<line x1=${540+i*28} y1=${hz} x2=${540+i*240} y2=1920 opacity=.45/>`}
+  g.innerHTML=h;
+  C.stars.forEach((p,i)=>{C.starEl[i].style.opacity=(.25+.6*Math.abs(Math.sin(t*1.3*p.z+p.o*9)))*p.z/1.5});
+  return;
+ }
+ for(const e of EL){const c=e.cfg, a=c.t0, b=c.t1, inn=t-a, out=t-b;
+  const on=t>=a && t<b+0.35; e.style.display=on?'':'none'; if(!on) continue;
+  const pin=eo(inn/0.38), pout=ei(out/0.3);
+  if(c.type==='vig'||c.type==='wm'){e.style.opacity=c.type==='wm'?(.72*(1-ei((t-b)/0.3))):1;continue}
+  if(c.type==='headline'){[...e.querySelectorAll('.w')].forEach((w,i)=>{const p=back((inn-i*0.07)/0.42);w.style.transform=`translateY(${(1-p)*90}px) scale(${.6+.4*p})`;w.style.opacity=cl((inn-i*0.07)/0.2)*(1-pout)});continue}
+  if(c.type==='caption'){const p=back(inn/0.3);e.style.transform=`scale(${.7+.3*p})`;e.style.opacity=cl(inn/0.12)*(1-pout);continue}
+  if(c.type==='card'){e.style.transform=`translateY(${(1-pin)*-80+pout*-60}px)`;e.style.opacity=pin*(1-pout);
+   const rows=[...e.querySelectorAll('.row')];rows.forEach((r,i)=>{const ra=(c.rows[i].at!=null?c.rows[i].at:a+0.45+i*0.6), p=eo((t-ra)/0.35);r.style.opacity=p;r.style.transform=`translateX(${(1-p)*60}px)`;
+    const tg=r.querySelector('.tg'); if(tg){const q=eo((t-ra-0.35)/0.25), no=c.rows[i].no; tg.style.background=q>0.5?(no?'#ff5a67':'#00E0A4'):'#33403f'; tg.querySelector('i').style.left=(no?5:5+42*q)+'px'; if(no&&q>0.5){r.style.borderColor='#ff5a67';r.querySelector('.tx').style.textDecoration='line-through'}}});continue}
+  if(c.type==='bignum'){const p=eo(inn/1.1), v=Math.round((c.from||0)+((c.to)-(c.from||0))*p);e.querySelector('.n').textContent=(c.pre||'')+v.toLocaleString('en-IN')+(c.suf||'');e.style.opacity=cl(inn/0.2)*(1-pout);e.style.transform=`scale(${.8+.2*back(inn/0.4)})`;continue}
+  if(c.type==='vs'){const [l,o,r]=e.children;const p1=back(inn/0.4),p2=back((inn-0.5)/0.4),p3=back((inn-1.0)/0.4);l.style.transform=`translateX(${(1-p1)*-500}px)`;o.style.transform=`scale(${p2})`;r.style.transform=`translateX(${(1-p3)*500}px)`;r.style.opacity=cl((inn-1.0)/0.2);e.style.opacity=1-pout;continue}
+  if(c.type==='stamp'){const p=back(inn/0.3);e.style.transform=`scale(${2.2-1.2*p}) rotate(-8deg)`;e.style.opacity=cl(inn/0.1)*(1-pout);continue}
+  if(c.type==='frame'){e.style.opacity=t<b?cl(inn/0.2):0;continue}
+  if(c.type==='flash'){const p=inn/0.32;e.style.opacity=p<0.5?p*2:2-2*p;e.style.transform=`translateX(${(p-.5)*1400}px)`;continue}
+  if(c.type==='cta'){e.style.opacity=cl(inn/0.3);
+   e.querySelector('#bf').setAttribute('y',120-120*eo((inn-0.2)/0.9));
+   const bk=e.querySelector('#bk');bk.style.transform=`scale(${.5+.5*back((inn)/0.5)})`;
+   e.querySelector('#sv').style.opacity=cl((inn-0.5)/0.3);e.querySelector('#sv').style.transform=`translateY(${(1-eo((inn-0.5)/0.4))*50}px)`;
+   const jn=e.querySelector('#jn');jn.style.opacity=cl((inn-1.1)/0.3);jn.style.transform=`scale(${(.6+.4*back((inn-1.1)/0.45))*(1+0.035*Math.sin(Math.max(0,inn-1.6)*6))})`;
+   e.querySelector('#sub').style.opacity=cl((inn-1.5)/0.3);
+   const fl=e.querySelector('#fl');fl.style.opacity=cl((inn-2.0)/0.3);
+   const cur=e.querySelector('#cur'), cp=eo((inn-2.3)/0.5);cur.style.opacity=cl((inn-2.3)/0.2);cur.style.transform=`translate(${(1-cp)*200}px,${(1-cp)*160}px) scale(${inn>2.9&&inn<3.1?0.85:1})`;
+   const fb=e.querySelector('#fb');if(inn>2.95){fb.textContent='✓ FOLLOWING';fb.style.background='#00E0A4'}else{fb.textContent='+ FOLLOW';fb.style.background='#FFD60A'}
+   continue}
+ }
+}
+</script></body></html>
