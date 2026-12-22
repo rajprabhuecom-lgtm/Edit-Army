@@ -54,6 +54,14 @@ Built so far in the overlay engine (see the doc **B-ROLL ANIMATION ENGINE**):
 | `mappin` (v5) | Centre location: road draws, pin drops, landmark appears |
 | `days` (v5) | Family Health Reset 3-Day cards (Zoom, Zoom, centre) |
 | `endcard` (v5) | Client end card: Family Health Reset + Send WhatsApp message |
+| `rank` (v8) | Marks bars grow to a trophy ("top rank") |
+| `classes` (v8) | Class number tiles + State Board / CBSE chips |
+| `years` (v8) | Years of experience ring with counter |
+| `rows` (v8) | Speciality rows sliding in with ticks |
+| `results` (v8) | Top rank holders + centum (100/100 mark) cards, spoken claims only |
+| `discount` (v8) | Class chips, then the big % off card |
+| `footage` (v8) | Client's own footage, split panel or full screen, with a tag chip |
+| `badge`, `cta`, `endcard` (v8) | Overlays above the head, CTA button, tuition end card |
  
 On-face graphics: `text` slam, `badge`, `price` (strike-through anchor + count-up), `stamp` (guarantee), `cta` (pulsing button, arrow and guarantee badge), `endcard`.
  

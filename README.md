@@ -29,6 +29,7 @@ engine/
                                protocol zoomlive hypno steps seats guide name lightsoff house awake2 mindloop
                                alarm sleepback twocountry indiacities sleepcurve care + client endcard
   v5-family-health/            Coach Muthu (31 Oct 2026): engine.html (v3 + Tamil font) + render.js (Node Playwright)
+  v8-tuition-split/            Fahmi Tuition (22 Dec 2026): split screen + new speaker background + client footage B-roll. See its README
                                + comp.py with video B-roll support. New: vid questions checkup mappin days client endcard
 videos/                        One folder per video (see videos/README.md)
 ```

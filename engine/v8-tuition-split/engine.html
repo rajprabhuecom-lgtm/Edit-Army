@@ -1,0 +1,113 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<!-- v8-edu-split: Coach Muthu split format (graphic / real B-roll panel on top, speaker below) in a bright
+     royal-blue classroom palette with white cards. Captions live in the panel in split mode and on the
+     chest in full mode, so nothing ever sits on the speaker's face. Fonts: npm i in this folder. -->
+<style>
+@font-face{font-family:M;font-weight:900;src:url(node_modules/@fontsource/montserrat/files/montserrat-latin-900-normal.woff2)}
+@font-face{font-family:M;font-weight:800;src:url(node_modules/@fontsource/montserrat/files/montserrat-latin-800-normal.woff2)}
+@font-face{font-family:T;font-weight:900;src:url(node_modules/@fontsource/noto-sans-tamil/files/noto-sans-tamil-tamil-900-normal.woff2)}
+@font-face{font-family:T;font-weight:800;src:url(node_modules/@fontsource/noto-sans-tamil/files/noto-sans-tamil-tamil-800-normal.woff2)}
+@font-face{font-family:A;src:url(node_modules/@fontsource/anton/files/anton-latin-400-normal.woff2)}
+:root{--yl:#FFD400;--cy:#38E1FF;--gr:#2EE59D;--co:#FF5D5D;--ink:#14205E;--vi:#7A5CFF}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;background:transparent;overflow:hidden}
+body{font-family:M,T,'Noto Color Emoji',sans-serif;color:#fff;font-weight:900}
+.layer{position:absolute;inset:0;display:none}
+.stroke{paint-order:stroke fill;-webkit-text-stroke:14px #0A1038;text-shadow:0 8px 22px rgba(4,8,40,.55)}
+#cap{position:absolute;left:36px;right:36px;height:170px;display:flex;flex-wrap:wrap;justify-content:center;align-content:center;gap:0 40px;text-align:center;z-index:10}
+#cap span{display:inline-block;line-height:1.14;text-transform:uppercase;transform-origin:50% 70%}
+.panel{position:absolute;left:0;top:0;width:1080px;height:860px;overflow:hidden}
+.panel.gfx{background:linear-gradient(160deg,#3D5BFF 0%,#2C36D9 45%,#4A22B8 100%)}
+.bar{position:absolute;left:0;top:852px;width:1080px;height:10px;background:linear-gradient(90deg,var(--yl),#FF9F1C,var(--co),var(--vi),var(--cy));z-index:8}
+.dots{position:absolute;inset:-120px;background-image:radial-gradient(rgba(255,255,255,.13) 4px,transparent 5px);background-size:60px 60px}
+.blob{position:absolute;width:760px;height:760px;border-radius:50%;left:-200px;top:-330px;background:radial-gradient(circle,rgba(56,225,255,.45),transparent 66%)}
+.blob.b{left:560px;top:260px;background:radial-gradient(circle,rgba(255,93,160,.38),transparent 66%)}
+.shade{position:absolute;left:0;right:0;bottom:0;height:330px;background:linear-gradient(180deg,transparent,rgba(9,14,60,.86) 62%)}
+.ttl{position:absolute;left:30px;right:30px;top:56px;text-align:center;font-size:68px;line-height:1.1;text-transform:uppercase}
+.card{position:absolute;background:#fff;color:var(--ink);border-radius:32px;box-shadow:0 18px 44px rgba(8,10,70,.38)}
+.chip{white-space:nowrap;display:inline-block;padding:14px 34px;border-radius:999px;font-size:44px}
+.y{color:var(--yl)}.g{color:var(--gr)}.c{color:var(--cy)}.r{color:var(--co)}
+.flash{position:absolute;inset:0;background:#fff}
+.ck{width:66px;height:66px;border-radius:50%;background:#17C27B;color:#fff;font-size:42px;display:flex;align-items:center;justify-content:center;flex:none}
+</style></head><body><div id="root"></div><div id="cap" class="stroke"></div>
+<script>
+const clamp=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),ease=x=>1-Math.pow(1-clamp(x),3);
+const back=x=>{x=clamp(x);const c1=1.8,c3=c1+1;return 1+c3*Math.pow(x-1,3)+c1*Math.pow(x-1,2)},pop=(dt,d=.28)=>back(dt/d);
+const root=document.getElementById('root');let TL=null;const els=[];
+const mk=h=>{const d=document.createElement('div');d.className='layer';d.innerHTML=h;root.appendChild(d);return d};
+const q=(e,s)=>e.querySelector(s),qa=(e,s)=>[...e.querySelectorAll(s)];
+const gfx=i=>`<div class="panel gfx"><div class="dots"></div><div class="blob"></div><div class="blob b"></div>${i}</div><div class="bar"></div>`;
+const popIn=(x,dt,d=.32,r=0)=>{x.style.opacity=clamp(dt/.06);x.style.transform=`scale(${dt<0?0:pop(dt,d)}) rotate(${r}deg)`};
+const slideX=(x,dt,s)=>{x.style.opacity=clamp(dt/.06);x.style.transform=`translateX(${(1-ease(dt/.34))*s}px)`};
+const slideY=(x,dt,s=500)=>{x.style.opacity=clamp(dt/.06);x.style.transform=`translateY(${(1-ease(dt/.36))*s}px)`};
+const S={};
+/* rank: marks bars climb, trophy lands on the top step */
+S.rank=it=>{const hs=[120,200,290,400];const el=mk(gfx(`<div class="ttl stroke">${it.title}</div>
+ <div class="card c" style="left:90px;top:180px;width:900px;height:470px;color:var(--ink)">
+ ${hs.map((h,i)=>`<div class="b" style="position:absolute;left:${70+i*195}px;bottom:40px;width:140px;height:${h*.72}px;border-radius:18px 18px 6px 6px;background:${['#B9C6FF','#8CA2FF','#5F7BFF','linear-gradient(180deg,#FFD400,#FF9F1C)'][i]};transform-origin:50% 100%"></div>`).join('')}
+ <div class="tr" style="position:absolute;left:640px;top:14px;font-size:120px;line-height:1.1">🏆</div>
+ <svg style="position:absolute;left:0;top:0" width="900" height="470"><path class="ln" d="M110 330 L300 270 L500 205 L610 110" fill="none" stroke="#FF5D5D" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/></svg>
+ <div class="lb" style="position:absolute;left:52px;top:34px"><span class="chip" style="background:var(--ink);color:#fff;font-size:40px">📈 NALLA MARKS</span></div></div>`));
+ const L=q(el,'.ln').getTotalLength?860:860;return{el,upd(dt){popIn(q(el,'.ttl'),dt);slideY(q(el,'.c'),dt);const c=it.cues;
+  qa(el,'.b').forEach((x,i)=>x.style.transform=`scaleY(${back((dt-c[0]-i*.13)/.35)})`);
+  q(el,'.ln').style.strokeDasharray=`${L*clamp((dt-c[0]-.1)/.8)} ${L}`;q(el,'.ln').style.opacity=dt>c[0]+.1?1:0;popIn(q(el,'.lb'),dt-c[0]);popIn(q(el,'.tr'),dt-c[1],.4,Math.sin(dt*6)*5)}}};
+/* classes: 6..12 tiles pop, then the two boards */
+S.classes=it=>{const el=mk(gfx(`<div class="ttl stroke">${it.title}</div>
+ ${Array.from({length:13-it.frm},(_,i)=>i+it.frm).map((n,i,A)=>`<div class="n card" style="left:${540-90*(i<5?Math.min(5,A.length):A.length-5)+(i%5)*180+8}px;top:${i<5?185:360}px;width:164px;height:158px;display:flex;align-items:center;justify-content:center;font-family:A;font-size:104px;background:${['#fff','#FFD400','#38E1FF','#FFB3C7','#fff','#2EE59D','#FFD400','#fff','#38E1FF','#FFB3C7'][i]}">${n}</div>`).join('')}
+ <div class="b1 card" style="left:90px;top:550px;width:440px;height:104px;display:flex;align-items:center;justify-content:center;font-size:42px">📗 STATE BOARD</div>
+ <div class="b2 card" style="left:550px;top:550px;width:440px;height:104px;display:flex;align-items:center;justify-content:center;font-size:46px">📘 CBSE</div>`));
+ return{el,upd(dt){const c=it.cues;popIn(q(el,'.ttl'),dt);qa(el,'.n').forEach((x,i)=>popIn(x,dt-c[0]-i*.09,.3,(i%2?3:-3)));slideX(q(el,'.b1'),dt-c[1],-600);slideX(q(el,'.b2'),dt-c[2],600)}}};
+/* years: big counter in a ring */
+S.years=it=>{const C=2*Math.PI*190;const el=mk(gfx(`<div class="ttl stroke">${it.title}</div>
+ <div class="k card" style="left:320px;top:190px;width:440px;height:440px;border-radius:50%;display:flex;align-items:center;justify-content:center;flex-direction:column">
+ <svg width="440" height="440" style="position:absolute"><circle cx="220" cy="220" r="190" fill="none" stroke="#E3E8FF" stroke-width="26"/><circle class="rg" cx="220" cy="220" r="190" fill="none" stroke="#FF9F1C" stroke-width="26" stroke-linecap="round" transform="rotate(-90 220 220)"/></svg>
+ <span class="n" style="font-family:A;font-weight:400;font-size:190px;line-height:1.05">0</span><span style="font-size:46px">${it.unit}</span></div>
+ <div class="e1" style="position:absolute;left:95px;top:320px;font-size:170px">👩‍🏫</div><div class="e2" style="position:absolute;right:95px;top:320px;font-size:170px">📚</div>`));
+ return{el,upd(dt){const c=it.cues;popIn(q(el,'.ttl'),dt);slideY(q(el,'.k'),dt);const p=ease((dt-c[0])/.7);q(el,'.n').textContent=Math.round(it.n*p)+(it.plus||'');q(el,'.rg').style.strokeDasharray=`${C*p} ${C}`;popIn(q(el,'.e1'),dt-c[0]);popIn(q(el,'.e2'),dt-c[0]-.15)}}};
+/* rows: ticks land on the spoken word */
+S.rows=it=>{const n=it.rows.length,h=it.rh||108,g=16;const el=mk(gfx(`<div class="ttl stroke">${it.title}</div>
+ ${it.rows.map((r,i)=>`<div class="rw card" style="left:80px;top:${176+i*(h+g)}px;width:920px;height:${h}px;display:flex;align-items:center;gap:26px;padding:0 30px;border-left:16px solid ${['#FFD400','#38E1FF','#FF5D5D','#2EE59D'][i%4]}"><span style="font-size:62px">${r[0]}</span><span style="flex:1;font-size:${r[2]||46}px">${r[1]}</span><div class="ck">✓</div></div>`).join('')}`));
+ return{el,upd(dt){popIn(q(el,'.ttl'),dt);qa(el,'.rw').forEach((x,i)=>{const t=dt-it.cues[i];slideX(x,t,i%2?1000:-1000);q(x,'.ck').style.transform=`scale(${t<.22?0:pop(t-.22,.25)})`})}}};
+/* results: rank + centum (a 100/100 mark, never a count of students), spoken claims only */
+S.results=it=>{const el=mk(gfx(`<div class="ttl stroke">${it.title}</div>
+ <div class="a card" style="left:70px;top:190px;width:455px;height:450px;display:flex;flex-direction:column;align-items:center;justify-content:center"><span class="tr" style="font-size:190px;line-height:1.15">🏆</span><span style="font-size:50px;line-height:1.15;text-align:center">TOP RANK<br>HOLDERS</span></div>
+ <div class="b card" style="left:555px;top:190px;width:455px;height:450px;display:flex;flex-direction:column;align-items:center;justify-content:center"><span style="font-family:A;font-weight:400;font-size:138px;line-height:1.3;color:#E5383B;border-bottom:12px solid #E5383B" class="n">100/100</span><span style="font-size:54px;margin-top:26px">CENTUM</span></div>`));
+ return{el,upd(dt){const c=it.cues;popIn(q(el,'.ttl'),dt);slideX(q(el,'.a'),dt-c[0],-700);slideX(q(el,'.b'),dt-c[1],700);q(el,'.tr').style.transform=`rotate(${Math.sin(dt*6)*7}deg)`;popIn(q(el,'.n'),dt-c[1]-.12)}}};
+/* discount: classes chips then the big % */
+S.discount=it=>{const el=mk(gfx(`<div class="cl" style="position:absolute;left:0;right:0;top:64px;display:flex;justify-content:center;gap:26px;align-items:center"><span class="stroke" style="font-size:60px">CLASS</span>${[10,11,12].map(n=>`<span class="n" style="background:#fff;color:var(--ink);font-family:A;font-weight:400;font-size:84px;width:150px;height:124px;border-radius:26px;display:flex;align-items:center;justify-content:center">${n}</span>`).join('')}</div>
+ <div class="o card" style="left:110px;top:225px;width:860px;height:420px;background:var(--yl);display:flex;align-items:center;justify-content:center;gap:34px;border:12px dashed #fff"><span class="p" style="font-family:A;font-weight:400;font-size:320px;line-height:1;color:#E5383B">0%</span><span style="font-size:78px;line-height:1.1">FEES<br>DISCOUNT</span></div>`));
+ return{el,upd(dt){const c=it.cues;popIn(q(el,'.stroke'),dt);qa(el,'.n').forEach((x,i)=>popIn(x,dt-c[0]-i*(it.step||.3)));const t=dt-c[1];const o=q(el,'.o');o.style.opacity=clamp(t/.05);o.style.transform=`scale(${t<0?2:2-ease(t/.18)}) scale(${1+.02*Math.sin(Math.max(0,t-.3)*7)}) rotate(-2deg)`;q(el,'.p').textContent=Math.round(it.n*ease(t/.55))+'%'}}};
+/* footage: real client B-roll is composited under this (panel or full). Adds shade for captions, bar and tag */
+S.footage=it=>{const f=it.full;const el=mk(`<div class="panel" style="${f?'height:1920px':''}"><div class="shade" style="${f?'height:820px;opacity:.8':''}"></div>
+ ${it.tag?`<div class="tg" style="position:absolute;left:0;right:0;top:${f?200:56}px;text-align:center"><span class="chip" style="background:var(--yl);color:var(--ink);font-size:${it.fs||46}px;box-shadow:0 12px 30px #0008">${it.tag}</span></div>`:''}</div>${f?'':'<div class="bar"></div>'}`);
+ return{el,upd(dt){const t=q(el,'.tg');if(t)popIn(t,dt-(it.tc||.15),.32,-2)}}};
+/* overlays for the full-face shots: above the head or on the chest, never on the face */
+S.badge=it=>{const el=mk(`<div style="position:absolute;left:0;right:0;top:${it.y}px;text-align:center"><span class="bg chip" style="background:${it.bg||'var(--yl)'};color:${it.fg||'var(--ink)'};font-size:${it.size||58}px;padding:20px 44px;box-shadow:0 14px 34px #0007">${it.html}</span></div>`);
+ return{el,upd(dt){popIn(q(el,'.bg'),dt,.3,it.rot??-2)}}};
+S.cta=it=>{const el=mk(`<div style="position:absolute;left:0;right:0;top:${it.y}px;text-align:center"><span class="bt chip" style="background:var(--yl);color:var(--ink);font-size:68px;padding:28px 60px">${it.label}</span></div>`);
+ return{el,upd(dt){const b=q(el,'.bt'),p=(dt*1.4)%1;b.style.transform=`scale(${pop(dt,.3)*(1+.04*Math.sin(dt*7))})`;b.style.boxShadow=`0 0 0 ${p*40}px rgba(255,212,0,${.55*(1-p)}),0 20px 50px #0007`}}};
+S.endcard=it=>{const el=mk(`<div class="panel gfx" style="height:1920px"><div class="dots"></div><div class="blob" style="top:0"></div><div class="blob b" style="top:1000px"></div>
+ <div style="position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding-bottom:120px">
+ <div class="x" style="font-size:190px;line-height:1.15">🎓</div><div class="x stroke" style="font-size:104px;line-height:1.08;margin-top:10px">SMART<br>LEARNERS'<br><span class="y">ACADEMY</span></div>
+ <div class="x" style="margin-top:26px;font-size:46px">📍 ALANDUR</div>
+ <div class="x card" style="position:relative;margin-top:44px;padding:30px 50px;font-size:46px;line-height:1.4">STATE BOARD &amp; CBSE<br>QUALITY COACHING</div>
+ <div class="x" style="margin-top:36px"><span class="chip" style="background:var(--co);font-size:40px">CLASS 10, 11, 12 • 30% FEES DISCOUNT</span></div>
+ <div class="x" style="margin-top:50px"><span class="bt chip" style="background:var(--yl);color:var(--ink);font-size:64px;padding:28px 56px">ADMISSIONS OPEN</span></div></div></div>`);
+ return{el,upd(dt){qa(el,'.x').forEach((x,i)=>{const t=dt-i*.09;x.style.opacity=clamp(t/.12);x.style.transform=`translateY(${(1-ease(t/.35))*140}px)`});const b=q(el,'.bt'),p=(dt*1.4)%1;b.style.boxShadow=`0 0 0 ${p*38}px rgba(255,212,0,${.5*(1-p)})`}}};
+/* captions: word pops on spoken time */
+const cap=document.getElementById('cap');let cur=null;const COL={y:'#FFD400',g:'#2EE59D',r:'#FF7A7A',c:'#38E1FF'};
+function drawCap(t,mode){const c=TL.captions.find(x=>t>=x.t0&&t<x.t1);if(!c||mode=='none'){cap.style.display='none';cur=null;return}
+ cap.style.display='flex';cap.style.top=({split:668,full:1180,broll:1300}[mode])+'px';
+ if(cur!==c){cap.innerHTML=c.words.map(w=>`<span>${w[0].replace(/&/g,'&amp;')}</span>`).join('');cur=c}
+ const s=c.words.map(w=>w[0]).join(' '),ta=/[\u0B80-\u0BFF]/.test(s);const len=[...s.replace(/[\u0BBE-\u0BCD\u0BD7]/g,'')].length;
+ const k=Math.min(1,(ta?15.5:17)/len)*(mode=='split'?.9:1);
+ [...cap.children].forEach((e,i)=>{const w=c.words[i],dt=t-w[1],em=!!w[2];e.style.opacity=dt>=0?1:0;e.style.color=em?COL[w[2]]:'#fff';e.style.fontSize=(em?98:86)*Math.max(k,.62)+'px';e.style.transform=`scale(${dt>=0?pop(dt,.2):0}) rotate(${em?-2:0}deg)`})}
+const OVL=['badge','cta'];
+function init(tl){TL=tl;for(const it of tl.items){const b=S[it.type](it);b.el.style.zIndex=OVL.includes(it.type)?3:1;els.push([it,b])}}
+function setT(t){let mode='full';for(const[it,b]of els){const on=t>=it.t0-1e-6&&t<it.t1-1e-6;b.el.style.display=on?'block':'none';if(!on)continue;
+  b.upd(t-it.t0);const d=q(b.el,'.dots');if(d)d.style.transform=`translate(${(t*18)%60}px,${(t*18)%60}px)`;
+  if(OVL.includes(it.type))b.el.style.opacity=clamp((it.t1-t)/.1);else mode=it.type=='endcard'?'none':(it.full?'broll':'split')}
+ drawCap(t,mode)}
+window.init=init;window.setT=setT;
+</script></body></html>

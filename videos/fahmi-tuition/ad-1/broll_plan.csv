@@ -1,0 +1,11 @@
+ID,Final start (s),Final end (s),Scene,Source,Layout,Status
+B01,1.719,4.77,rank,Animated graphic (engine v8),split,rendered
+B02,6.519,7.77,footage land_a,Client's tuition centre footage,split,rendered
+B03,7.767,10.56,classes,Animated graphic (engine v8),split,rendered
+B04,10.6,12.83,years,Animated graphic (engine v8),split,rendered
+B05,12.871,14.77,footage port_a,Client's tuition centre footage,full,rendered
+B06,14.805,18.23,rows,Animated graphic (engine v8),split,rendered
+B07,18.252,20.17,footage land_b,Client's tuition centre footage,split,rendered
+B08,20.21,22.0,footage port_b,Client's tuition centre footage,full,rendered
+B09,25.067,28.3,results,Animated graphic (engine v8),split,rendered
+B10,31.567,35.8,endcard,Animated graphic (engine v8),full,rendered
