@@ -28,7 +28,7 @@ def ST(t, x, d=1.8, **k): return dict({'t': t, 'type': 'stamp', 'text': x, 'dur'
 
 R.append(dict(id='R01', slug='proactive-ai', title='ChatGPT waits for you. A proactive AI works before you ask.',
  segs=[face(3507, 3521), cam(3256, 3289), cam(3315, 3341)],
- cues=[Hr(0.0, 'CHATGPT JUST *WAITS*', 2.4), VS(3508, ['REACTIVE', 'ChatGPT · Grok · Meta AI wait for your question'], ['PROACTIVE', 'Works *before* you ask']),
+ cues=[Hr(0.0, 'CHATGPT JUST *WAITS*', 2.4), VS(3508, ['REACTIVE', 'ChatGPT · Grok · Meta AI wait for your question'], ['PROACTIVE', 'Works before you ask']),
        SL(3517, 'THIS ONE _THINKS AHEAD_'),
        SL(3256, 'WHAT IS A *PROACTIVE* AGENT?', 1.8), E(3260, '🤖', 1.6, x=740, y=150), SL(3264, 'REAL EXAMPLE 👇'), SL(3266, 'BEFORE A *CLIENT* MEETING'),
        CH(3270, 'Claude · your assistant', [{'text': '📝 Meeting notes received'}, {'text': '🔌 Connectors: on', 'me': True}, {'text': 'Preparing your brief…'}], '✳️'),
@@ -77,7 +77,7 @@ R.append(dict(id='R07', slug='new-year-pongal-whatsapp-campaigns', title='WhatsA
  cta={'dur': 4.5}))
 R.append(dict(id='R08', slug='dont-blast-your-whatsapp-list', title="Don't send WhatsApp messages to your whole list at once.",
  segs=[host_inset(1389, 1404), host_inset(1304, 1330), host_inset(1338, 1365)],
- cues=[VS(1389, ["DON'T", 'Message the *whole list* at once'], ['DO', '10 → 15 → 20 a day'], 4.2),
+ cues=[VS(1389, ["DON'T", 'Message the whole list at once'], ['DO', '10 → 15 → 20 a day'], 4.2),
        SL(1392, 'DAY 1: *10*', 1.2), SL(1394, 'DAY 2: *15*', 1.2), SL(1396, 'DAY 3: *20*', 1.4), SL(1400, 'TILL THE _WHOLE GROUP_', 1.6),
        SL(1304, 'DO THIS *FIRST*'), SL(1308, 'CREATE _WHATSAPP TEMPLATES_', 1.8), E(1310, '✍️', 1.6, x=760, y=430), SL(1312, 'REVIEW THEM *YOURSELF*'),
        SL(1321, 'PICK THE _BEST_'), SL(1326, 'AI WRITES *PERSONALLY*', 1.6),

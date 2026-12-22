@@ -136,8 +136,8 @@ def seg_video(P, R, s, i, keep, W, dur, wins=()):
             fc += f'[vg]crop={cw}:{ch}:{x0}:{y0},scale={r[2]}:{r[3]}:flags=lanczos[ins];[1:v]format=yuv420p,trim=duration={dur:.3f}[bgv];[bgv][ins]overlay={r[0]}:{r[1]}[vo]'
             s['_rects'] = [r]
         else:  # screen | duo
-            r1 = s.get('rect') or place_rect(s['crop'], 1020 if m == 'screen' else 960, 270 if m == 'screen' else 380)
-            tx, ty, tw, th = s['tile']; r2 = s.get('rect2') or place_rect(s['tile'], 560 if m == 'screen' else 960, r1[1] + r1[3] + 40)
+            r1 = s.get('rect') or place_rect(s['crop'], 1020 if m == 'screen' else 960, 330 if m == 'screen' else 380)
+            tx, ty, tw, th = s['tile']; r2 = s.get('rect2') or place_rect(s['tile'], 800 if m == 'screen' else 960, r1[1] + r1[3] + 40)
             fc += (f'[vg]split[g1][g2];[g1]crop={cw}:{ch}:{x0}:{y0},scale={r1[2]}:{r1[3]}:flags=lanczos[a1];[g2]crop={tw}:{th}:{tx}:{ty},scale={r2[2]}:{r2[3]}:flags=lanczos[a2];'
                    f'[1:v]format=yuv420p,trim=duration={dur:.3f}[bgv];[bgv][a1]overlay={r1[0]}:{r1[1]}[o1];[o1][a2]overlay={r2[0]}:{r2[1]}[vo]')
             s['_rects'] = [r1, r2]
@@ -232,10 +232,11 @@ def build(P, R, W):
         sg = R['segs'][c['_si']]; m = sg['mode']; rr = sg.get('_rects') or [[0, 0, 0, 0]]
         if c['type'] == 'caption' and 'y' not in c: c['y'] = 1690 if (m == 'cam' and in_win(c['t0'])) else CAP_Y[m]
         if c['type'] in ('card', 'vs') and 'y' not in c: c['y'] = rr[0][1] + rr[0][3] + 40 if m in ('screen', 'duo') else (230 if m == 'inset' else 330)
+        if c['type'] == 'bignum' and m == 'screen': c['y'] = 1560
         if c['type'] == 'bignum' and 'y' not in c: c['y'] = 360
         if c['type'] in ('chat', 'icons') and 'y' not in c: c['y'] = rr[0][1] + rr[0][3] + 40 if m in ('screen', 'duo') else 300
         if c['type'] == 'slam' and 'y' not in c:
-            c['y'] = (1700 if in_win(c['t0']) else 1160) if m == 'cam' else {'inset': 1400, 'screen': 1600, 'duo': 1580}[m]
+            c['y'] = (1700 if in_win(c['t0']) else 1160) if m == 'cam' else {'inset': 1400, 'screen': 1620, 'duo': 1580}[m]
     for i, (s, p) in enumerate(zip(R['segs'], plan)):
         for rect in s.get('_rects', []): cues.append({'type': 'frame', 'rect': rect, 't0': p['r0'], 't1': p['r0'] + p['dur']})
         for a, b in wins[i]:

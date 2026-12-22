@@ -138,7 +138,7 @@
      ],
      "right": [
       "PROACTIVE",
-      "Works *before* you ask"
+      "Works before you ask"
      ],
      "dur": 4.5
     },
@@ -1169,7 +1169,7 @@
      "type": "vs",
      "left": [
       "DON'T",
-      "Message the *whole list* at once"
+      "Message the whole list at once"
      ],
      "right": [
       "DO",
