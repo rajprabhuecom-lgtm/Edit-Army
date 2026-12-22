@@ -11,7 +11,7 @@ KEEP = [(9.54, 14.56),                            # 18 years IT, good salary, bu
         (62.20, 64.26), (64.64, 67.68),            # Jey Nutrition centre: body age in 15 minutes
         (71.24, 74.46),                            # then 20 minutes one-to-one
         (79.26, 81.58), (87.00, 91.00),            # 8 years coaching / teach food + habits (retake 85.1-85.9 dropped)
-        (91.70, 95.68),                            # no strict diet, no gym needed
+        (93.05, 95.68),                            # no strict diet, no gym needed (91.0-92.9 is the prompter reading it: cut)
         (98.52, 99.82),                            # just Rs 99
         (102.40, 105.44), (105.84, 107.12),        # click link, book appointment ("AI skin analysis" aside 107.8-112.5 cut)
         (112.98, 114.14), (114.52, 117.82), (118.24, 119.64),   # location
@@ -45,7 +45,7 @@ BROLL = [
  ('B05', 47.44, 52.28, 'kgdown', 'split', dict(cues=[47.52, 51.15], kg=16), '"16 kilo weight loss, sleep came back"'),
  ('B06', 62.16, 74.50, 'scan', 'split', dict(cues=[62.60, 71.30], title='<span class="y">JEY NUTRITION</span> CENTRE'), '"body age in 15 minutes, then 20 minutes one-to-one"'),
  ('B07', 79.22, 91.04, 'photos', 'full', dict(imgs=IMG, per=1.06, size=880, ftop=170, ly=1075, lfs=34, ttop=50, title='<span class="y">8 YEARS</span> COACHING'), '"8 years wellness coaching - food and habits"'),
- ('B08', 91.66, 95.72, 'norules', 'split', dict(cues=[91.85, 93.55], foot=''), '"no strict diet, no gym needed"'),
+ ('B08', 93.00, 95.72, 'norules', 'split', dict(cues=[93.12, 94.30], foot=''), '"no strict diet, no gym needed"'),
 ]
 GFX = [
  ('text', 9.54, 10.55, {'html': '<span class="y">18 YEARS</span><br>IN IT 💻', 'y': 200, 'size': 130}),
@@ -69,7 +69,7 @@ CAP = [
  (71.24, 74.46, [['அதுக்கப்புறம்', 'உங்க', 'கூட'], ['^ONE-TO-ONE', '*20 MINUTES'], ['உட்கார்ந்து', 'பேசப்', 'போறேன்']]),
  (79.26, 81.58, [['என்னோட', '*8 YEARS'], ['^WELLNESS', 'COACHING']]),
  (87.00, 91.00, [['உங்களுடைய', '^FOOD', '&', '^HABITS'], ['எப்படி', '*TUNE', 'பண்ணணும்னு'], ['சொல்லித்', 'தரப்', 'போறேன்']]),
- (91.70, 95.68, [['!NO', 'STRICT', 'DIET'], ['!NO', 'GYM', 'NEEDED']]),
+ (93.05, 95.68, [['!NO', 'STRICT', 'DIET'], ['!NO', 'GYM', 'NEEDED']]),
  (98.52, 99.82, [['JUST', '^₹99', 'தான்']]),
  (102.40, 107.12, [['இப்பவே', 'கீழ', 'இருக்குற'], ['^LINK-ஐ', 'CLICK', 'பண்ணி'], ['*APPOINTMENT'], ['BOOK', 'பண்ணுங்க']]),
  (112.98, 119.64, [['நம்ம', 'NUTRITION', 'CENTRE'], ['^குடுவாஞ்சேரி'], ['^நெல்லிக்குப்பம்', 'ROAD-ல'], ['*SRM SCHOOL', 'OPPOSITE-ல'], ['இருக்கு']]),

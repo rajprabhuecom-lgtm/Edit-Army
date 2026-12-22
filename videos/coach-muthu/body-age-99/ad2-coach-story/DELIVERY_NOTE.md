@@ -1,9 +1,10 @@
 # Coach Muthu - Ad 2 "Coach Muthu's Story" (₹99 Family Body Age Check) - Delivery note
 
-File: coach_muthu_ad2_coach_story_99.mp4 - 1080x1920, 30 fps, 45.9 s, H.264 + AAC, -14 LUFS (true peak -4.4 dBFS). Ready for Meta Reels/Feed.
+File: coach_muthu_ad2_coach_story_99.mp4 - 1080x1920, 30 fps, 44.7 s, H.264 + AAC, -14 LUFS (true peak -4.4 dBFS). Ready for Meta Reels/Feed.
 
 ## What was done
 - Source: raw take IMG_3393 (121.5 s). Only on-camera coach speech kept (15 lines, 19 cuts); every teleprompter read-out, retake and pause removed.
+- v3 (Dec 22): at 0:29 the teleprompter reading "no strict diet, no gym needed" had slipped in before the coach said it. Cut; only the coach saying the line remains. Nothing else changed.
 - The coach's own wording and order are used (he says "Jey Nutrition centre", "No strict diet, no gym needed", "Just ₹99", the Guduvanchery / Nellikuppam Road / SRM School address).
 - Captions: Tamil + English, Alex Amos-style 1-3 word chunks with green/yellow/red keyword highlights.
 - Animated B-roll on 68% of the runtime (split screen with the coach visible, full screen for the photos):
@@ -24,4 +25,4 @@ File: coach_muthu_ad2_coach_story_99.mp4 - 1080x1920, 30 fps, 45.9 s, H.264 + AA
 - **16 kg**: the audio is not fully clear; it sounds like "பதினாறு" (16). Please confirm with the coach before running.
 - **Photos**: the before/after photos are clients, not the coach, so they appear on the "8 years coaching" line with a "results vary" label, not as proof of his 16 kg.
 - **Cut aside**: the coach adds "AI skin analysis free" near the end. It is not in the ₹99 offer, so it was cut. Tell us if it should go back in.
-- Length is 45.9 s (script target ~40 s) because all his story lines were kept. A 40 s cut is possible by dropping the "weight creeping up" line.
+- Length is 44.7 s (script target ~40 s) because all his story lines were kept. A 40 s cut is possible by dropping the "weight creeping up" line.
