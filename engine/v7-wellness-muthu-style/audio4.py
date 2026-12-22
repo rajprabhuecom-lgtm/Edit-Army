@@ -4,8 +4,8 @@
 import json, subprocess, numpy as np, soundfile as sf, re, sys, os
 sys.path.insert(0, '/home/claude/Edit-Army/engine/base/audio')
 from synth import build_bgm, sfx, SR, add
-W = '/tmp/v4/w/'; tl = json.load(open(os.environ.get('TL', W + 'tl4.json'))); total = tl['total']
-voice = '/tmp/v2/w/voice.wav'
+W = os.environ.get('W','/tmp/v4/w/'); tl = json.load(open(os.environ.get('TL', W + 'tl4.json'))); total = tl['total']
+voice = os.environ.get('VOICE','/tmp/v2/w/voice.wav')
 L = {'whoosh': .34, 'swipe': .22, 'pop': .26, 'ding': .22, 'hit': .36, 'tick': .18, 'riser': .24, 'thud': .32, 'cash': .3}
 def snd(n):
     if n != 'cash':

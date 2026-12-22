@@ -56,3 +56,4 @@ The scripts expect a work folder at `/home/claude/w/` containing `src.mp4`, `seg
 Obsidian `#080A0D` · Emerald `#00C896` (value) · Yellow `#FFD60A` (urgency) · Red `#FF3B30` (loss) · Montserrat Black, Noto Sans Tamil Black, Anton.
 
 | v7-wellness-muthu-style | notjust, rows, duo, families, growth, photos, offer, offercard (Muthu look, Kannada+English captions) | engine/v7-wellness-muthu-style/engine.html |
+| v7-wellness-muthu-style (broll) | walk (sunrise park walk), food (salad bowl filling) animated full-screen B-roll clips, used when no stock footage is reachable; comp4.py plays any `broll` clip list full screen | engine/v7-wellness-muthu-style/broll.html |

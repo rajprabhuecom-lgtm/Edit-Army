@@ -1,5 +1,5 @@
 import json, subprocess, numpy as np, cv2, sys, os
-W = '/tmp/v4/w/'; tl = json.load(open(os.environ.get('TL', W + 'tl4.json'))); FPS = 30
+W = os.environ.get('W','/tmp/v4/w/'); tl = json.load(open(os.environ.get('TL', W + 'tl4.json'))); FPS = 30
 N = int(round(tl['total'] * FPS)); OUT = sys.argv[1]
 def read(src, ss, dur):
     b = subprocess.run(f'ffmpeg -v error -ss {ss:.3f} -i {src} -t {dur:.3f} -vf fps={FPS} -f rawvideo -pix_fmt rgb24 -',
@@ -26,8 +26,25 @@ def overlay(fr, f):
     fr[y0:y1, x0:x1] = (im[y0:y1, x0:x1, 2::-1] * al + fr[y0:y1, x0:x1] * (1 - al)).astype(np.uint8)
     return fr, False
 scenes = [it for it in tl['items'] if not it.get('ovl')]
-inb = lambda t: any(it['t0'] <= t < it['t1'] for it in scenes)
+BR = tl.get('broll', [])
+def cover(src, t0, dur):
+    b = subprocess.run(f'ffmpeg -v error -ss {t0:.3f} -i {src} -t {dur:.3f} -vf "fps={FPS},scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920" -f rawvideo -pix_fmt rgb24 -',
+                       shell=True, capture_output=True).stdout
+    return np.frombuffer(b, np.uint8).reshape(-1, 1920, 1080, 3)
+for b in BR: b['fr'] = cover(b['src'], b.get('ss', 0), b['t1'] - b['t0'] + .2)
+def broll(t):
+    for b in BR:
+        if b['t0'] <= t < b['t1']:
+            fr = b['fr'][min(int((t - b['t0']) * FPS), len(b['fr']) - 1)]
+            z = 1.0 + .06 * (t - b['t0']) / (b['t1'] - b['t0'])
+            M = np.float32([[z, 0, 540 * (1 - z)], [0, z, 960 * (1 - z)]])
+            return cv2.warpAffine(fr, M, (1080, 1920))
+    return None
+inb = lambda t: any(it['t0'] <= t < it['t1'] for it in scenes + BR)
 flash = {}
+for b in BR:
+    f1 = int(round(b['t1'] * FPS))
+    for k, v in enumerate((.45, .15)): flash[f1 + k] = max(flash.get(f1 + k, 0), v)
 for it in scenes:
     f1 = int(round(it['t1'] * FPS))
     if it['type'] != 'offercard':
@@ -45,7 +62,8 @@ for si, g in enumerate(segs):
     start = f0  # first visible face frame of this seg (after any B-roll) gets the punch
     for f in range(f0, f1):
         t = f / FPS
-        if inb(t): fr = blank.copy(); start = f + 1
+        if inb(t):
+            br = broll(t); fr = br if br is not None else blank.copy(); start = f + 1
         else:
             i = min(f - f0, len(src) - 1); k = f - start
             z = g['z'] + 0.035 * (f - f0) / max(1, f1 - f0) + (0.06 * (1 - k / 7) ** 2 if k < 7 else 0)

@@ -91,3 +91,4 @@ When a new video has a beat no scene covers, build a new scene function in `engi
 - [ ] B-roll log delivered; placeholders flagged
  
 | v7-wellness-muthu-style | notjust, rows, duo, families, growth, photos, offer, offercard (Muthu look, Kannada+English captions) | engine/v7-wellness-muthu-style/engine.html |
+| v7-wellness-muthu-style (broll) | walk (sunrise park walk), food (salad bowl filling) animated full-screen B-roll clips, used when no stock footage is reachable; comp4.py plays any `broll` clip list full screen | engine/v7-wellness-muthu-style/broll.html |
