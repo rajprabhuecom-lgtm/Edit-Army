@@ -54,3 +54,5 @@ The scripts expect a work folder at `/home/claude/w/` containing `src.mp4`, `seg
 ## Brand
 
 Obsidian `#080A0D` · Emerald `#00C896` (value) · Yellow `#FFD60A` (urgency) · Red `#FF3B30` (loss) · Montserrat Black, Noto Sans Tamil Black, Anton.
+
+| v7-wellness-muthu-style | notjust, rows, duo, families, growth, photos, offer, offercard (Muthu look, Kannada+English captions) | engine/v7-wellness-muthu-style/engine.html |

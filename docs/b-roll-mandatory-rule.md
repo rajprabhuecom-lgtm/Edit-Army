@@ -90,3 +90,4 @@ When a new video has a beat no scene covers, build a new scene function in `engi
 - [ ] No scene content under the captions; split-scene content ends by about 640 px
 - [ ] B-roll log delivered; placeholders flagged
  
+| v7-wellness-muthu-style | notjust, rows, duo, families, growth, photos, offer, offercard (Muthu look, Kannada+English captions) | engine/v7-wellness-muthu-style/engine.html |
