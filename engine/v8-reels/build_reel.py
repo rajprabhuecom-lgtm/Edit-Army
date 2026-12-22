@@ -220,6 +220,7 @@ def build(P, R, W):
     cues.append({'type': 'flash', 't0': r0 - 0.12, 't1': r0 + 0.2}); sfx.append(('whoosh', r0 - 0.28))
     cues.append({'type': 'cta', 'sub': cta.get('sub', 'Link in bio · தமிழில் AI கற்போம்'), 't0': r0, 't1': total + 1}); sfx += [('pop', r0 + 1.1), ('ding', r0 + 1.4), ('click', r0 + 2.95)]
     sfx.append(('impact', 0.0))
+    cues.sort(key=lambda c: 0 if c['type'] == 'frame' else 1)   # glow frames under cards and captions
     nf = int(round(total * FPS))
     job = {'cfg': {'layer': 'fg', 'cues': cues, 'ctaAt': r0}, 'out': f'{T}/fg', 'frames': nf, 'fps': FPS, 'transparent': True}
     json.dump(job, open(f'{T}/fg.json', 'w'))
@@ -253,5 +254,6 @@ if __name__ == '__main__':
     man = []
     for R in P['reels']:
         if only and R['id'] not in only: continue
+        if os.path.exists(f"{W}/out/{R['id']}_cover.jpg"): print('skip (done)', R['id'], flush=True); continue
         man.append(build(P, R, W))
     json.dump(man, open(f'{W}/out/manifest_{"_".join(only) or "all"}.json', 'w'), indent=1)
