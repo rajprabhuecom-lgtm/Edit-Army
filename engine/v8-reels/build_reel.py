@@ -98,7 +98,7 @@ def seg_video(P, R, s, i, keep, W, dur, wins=()):
         blur.append((t0 - base, t1 - base, int(x) // 2 * 2, int(y) // 2 * 2, int(w) // 2 * 2, int(h) // 2 * 2))
     fc = '[0:v]format=yuv420p[v0];'; last = 'v0'
     for k, (a, b, x, y, w, h) in enumerate(blur):
-        fc += f"[{last}]split[bb{k}][bk{k}];[bk{k}]crop={w}:{h}:{x}:{y},boxblur={max(2, min(24, w // 2 - 1, h // 2 - 1))}:3[bl{k}];[bb{k}][bl{k}]overlay={x}:{y}:enable='between(t,{a:.2f},{b:.2f})'[vb{k}];"; last = f'vb{k}'
+        fc += f"[{last}]split[bb{k}][bk{k}];[bk{k}]crop={w}:{h}:{x}:{y},boxblur={max(2, min(24, w // 2 - 1, h // 2 - 1))}:3:{max(1, min(12, w // 4 - 1, h // 4 - 1))}:3[bl{k}];[bb{k}][bl{k}]overlay={x}:{y}:enable='between(t,{a:.2f},{b:.2f})'[vb{k}];"; last = f'vb{k}'
     n = len(keep); fc += f'[{last}]split={n}' + ''.join(f'[s{j}]' for j in range(n)) + ';'
     for j, (a, b) in enumerate(keep):
         fc += f'[s{j}]trim=start={a - base:.4f}:end={b - base:.4f},setpts=PTS-STARTPTS[t{j}];'
