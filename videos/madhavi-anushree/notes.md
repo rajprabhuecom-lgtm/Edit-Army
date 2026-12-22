@@ -10,3 +10,8 @@
   - Before/after photos from v1 left out (Meta health-ad policy). Numbers on screen are only the
     ones she says (9 years, families). No B-roll over the CTA line.
 - Renders (not in git): /mnt/project-files/madhavi-anushree/madhavi_anushree_ad_v3.mp4 (78.5 s).
+
+## v3_ba (22 Dec): v3 + before/after photos
+- Photos from the client's before-after.zip (files 1,12,22,29,27 of 31; women's composites with no baked numbers or third-party watermarks).
+- Two `beforeafter` windows (plan time): 56.5-62.7 ("ಕೇವಲ weight loss... healthy habits") and 69.2-72.45 ("consistency and the right support"). "*Results vary from person to person" always on.
+- Scripts take env vars: TL (timeline), OV (overlay dir), MIX (mix path). Timeline: timeline_ba.json.

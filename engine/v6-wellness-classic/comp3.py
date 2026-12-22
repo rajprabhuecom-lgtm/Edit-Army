@@ -1,5 +1,5 @@
-import json, subprocess, numpy as np, cv2, sys
-W = '/tmp/v3/w/'; tl = json.load(open(W + 'tl.json')); FPS = 30
+import json, subprocess, numpy as np, cv2, sys, os
+W = '/tmp/v3/w/'; tl = json.load(open(os.environ.get('TL', W + 'tl.json'))); FPS = 30
 N = int(round(tl['total'] * FPS)); OUT = sys.argv[1]
 def read(src, ss, dur):
     b = subprocess.run(f'ffmpeg -v error -ss {ss:.3f} -i {src} -t {dur:.3f} -vf fps={FPS} -f rawvideo -pix_fmt rgb24 -',
@@ -15,7 +15,7 @@ def face(img, z):
     f = cv2.convertScaleAbs(f, alpha=1.06, beta=-6)
     return ((f.astype(np.uint16) * vig) >> 8).astype(np.uint8)
 def overlay(fr, f):
-    im = cv2.imread(f'{W}ov/{f:04d}.png', cv2.IMREAD_UNCHANGED)
+    im = cv2.imread(f'{os.environ.get("OV", W+"ov")}/{f:04d}.png', cv2.IMREAD_UNCHANGED)
     if im.shape[2] == 3: return im[:, :, ::-1].copy(), True
     a = im[:, :, 3]
     if a.min() == 255: return im[:, :, 2::-1].copy(), True
@@ -32,7 +32,7 @@ for it in tl['items']:
     for k, v in enumerate((.85, .5, .2)): flash[f0 + k] = v
     if it['name'] != 'endcard':
         for k, v in enumerate((.45, .15)): flash[f1 + k] = max(flash.get(f1 + k, 0), v)
-enc = subprocess.Popen(f'ffmpeg -v error -y -f rawvideo -pix_fmt rgb24 -s 1080x1920 -r {FPS} -i - -i {W}mix.wav '
+enc = subprocess.Popen(f'ffmpeg -v error -y -f rawvideo -pix_fmt rgb24 -s 1080x1920 -r {FPS} -i - -i {os.environ.get("MIX", W+"mix.wav")} '
     f'-filter_complex "[0:v]setpts=PTS/1.15,fps=30,format=yuv420p[v];[1:a]atempo=1.15[a]" -map "[v]" -map "[a]" '
     f'-c:v libx264 -preset medium -crf 18 -c:a aac -b:a 256k -movflags +faststart {OUT}', shell=True, stdin=subprocess.PIPE)
 blank = np.zeros((1920, 1080, 3), np.uint8); last = None; fi = 0

@@ -77,6 +77,23 @@ S.happier=(it)=>{const [st,I]=stage();const c=it.cues.map(x=>x-it.t0);
   pct.style.transform=`scale(${1+.12*Math.sin(lt*9)})`;
   const a=pop(lt,c[0]-.05);l1.style.transform=`scale(${a})`;l1.style.opacity=clamp((lt-c[0]+.05)/.1);
   const b=pop(lt,c[1]-.05);l2.style.transform=`scale(${b})`;l2.style.opacity=clamp((lt-c[1]+.05)/.1);}}};
+// ---- B-BA: client before/after photos (client-supplied, real) + "results vary" line always on
+S.beforeafter=(it)=>{const [st,I]=stage();const c=it.cues.map(x=>x-it.t0);const ph=it.photos;
+ const ttl=mk('div','ab h1','top:120px;font-size:84px',it.title||'TRANSFORMATION <span style="color:var(--yl)">JOURNEYS</span>',I);
+ const cards=ph.map(src=>{const cd=mk('div','card','left:70px;top:300px;width:940px;height:860px;padding:22px;justify-content:flex-start',null,I);
+  const box=mk('div',null,'position:relative;width:896px;height:740px;border-radius:20px;overflow:hidden;background:#eef5f2',null,cd);
+  mk('img',null,'position:absolute;inset:0;width:100%;height:100%;object-fit:contain',null,box).src=src;
+  const row=mk('div',null,'display:flex;width:896px;justify-content:space-around;margin-top:16px',null,cd);
+  mk('div','chip','background:#333;color:#fff;font-size:40px;padding:8px 34px 12px','BEFORE',row);
+  mk('div','chip','background:var(--em);color:#fff;font-size:40px;padding:8px 34px 12px','AFTER',row);
+  return cd});
+ const disc=mk('div','ab','top:1190px;font:800 40px M;color:#fff;opacity:.95','*Results vary from person to person',I);
+ return {el:st,upd(lt){ttl.style.opacity=clamp(lt/.2);ttl.style.transform=`scale(${.85+.15*pop(lt,0)})`;
+  let k=0;c.forEach((x,i)=>{if(lt>=x)k=i});
+  cards.forEach((cd,i)=>{if(i!==k&&i!==k-1){cd.style.display='none';return}cd.style.display='flex';
+   if(i===k){const a=easeIO((lt-c[k])/.35);cd.style.transform=`translateX(${(1-a)*1100}px) rotate(${(1-a)*6}deg) scale(${1+.03*clamp((lt-c[k])/2)})`;cd.style.zIndex=2}
+   else{const a=easeIO((lt-c[k])/.35);cd.style.transform=`translateX(${-a*1100}px) rotate(${-a*6}deg)`;cd.style.zIndex=1}});
+  disc.style.opacity=.95}}};
 // ---- B4: 9 years, 100+ families (her own numbers)
 S.families=(it)=>{const [st,I]=stage();const c=it.cues.map(x=>x-it.t0);
  const y=mk('div','ab','top:150px',`<span class="ant" style="font-size:300px;color:var(--yl);line-height:1" id="y9">0</span><span style="font:900 80px M;color:#fff;margin-left:20px">YEARS</span>`,I);const y9=y.querySelector('#y9');

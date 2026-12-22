@@ -63,6 +63,7 @@ Built so far in the overlay engine (see the doc **B-ROLL ANIMATION ENGINE**):
 | `timeplant` (v6) | Results take time: plant grows in a pot |
 | `offer` (v6) | Offer card from the coach's own script: title + checklist rows + slots banner |
 | `endcard` (v6) | Line + coach name + centre + location + DM pill (no captions) |
+| `beforeafter` (v6) | Client-supplied before/after photos slide in as cards with BEFORE/AFTER tags; "*Results vary from person to person" stays on screen. Real photos only, never over price/CTA. Pass `photos` (file URLs) and `cues` in the item. |
  
 On-face graphics: `text` slam, `badge`, `price` (strike-through anchor + count-up), `stamp` (guarantee), `cta` (pulsing button, arrow and guarantee badge), `endcard`.
  
