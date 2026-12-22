@@ -87,7 +87,9 @@ def place_rect(crop, w=None, y=None, x=None):
     cw, ch = crop[2], crop[3]; w = w or 940; h = int(round(w * ch / cw / 2)) * 2
     return [x if x is not None else (1080 - w) // 2, y, w, h]
 
-def seg_video(P, R, s, i, keep, W, dur):
+IRECT = [90, 940, 900, 716]
+
+def seg_video(P, R, s, i, keep, W, dur, wins=()):
     src, base = P['src'], s['in']
     T = f'{W}/{R["id"]}'; out = f'{T}/seg{i:02d}.mp4'
     blur = []
@@ -105,8 +107,14 @@ def seg_video(P, R, s, i, keep, W, dur):
     if m == 'cam':
         z0, z1 = s.get('zoom', [1.0, 1.08])
         Z = f'({z0}+({z1}-{z0})*t/{dur:.3f})'
-        fc += f"[vg]crop={cw}:{ch}:{x0}:{y0},scale=w='trunc(1080*{Z}/2)*2':h='trunc(1920*{Z}/2)*2':eval=frame:flags=lanczos,crop=1080:1920:'(iw-1080)/2':'(ih-1920)*0.35'[vo]"
-        ins = ''
+        camf = f"crop={cw}:{ch}:{x0}:{y0},scale=w='trunc(1080*{Z}/2)*2':h='trunc(1920*{Z}/2)*2':eval=frame:flags=lanczos,crop=1080:1920:'(iw-1080)/2':'(ih-1920)*0.35'"
+        if wins and s.get('icrop'):
+            ix, iy, iw, ih = s['icrop']; r = IRECT; en = '+'.join(f'between(t,{a:.3f},{b:.3f})' for a, b in wins)
+            fc += (f"[vg]split[c1][c2];[c1]{camf}[camv];[c2]crop={iw}:{ih}:{ix}:{iy},scale={r[2]}:{r[3]}:flags=lanczos[ii];"
+                   f"[1:v]format=yuv420p,trim=duration={dur:.3f}[bgv];[bgv][ii]overlay={r[0]}:{r[1]}[insv];[camv][insv]overlay=0:0:enable='{en}'[vo]")
+            ins = f' -stream_loop -1 -framerate 30 -i {W}/bg/%05d.png'
+        else:
+            fc += f"[vg]{camf}[vo]"; ins = ""
     else:
         ins = f' -stream_loop -1 -framerate 30 -i {W}/bg/%05d.png'
         if m == 'inset':
@@ -133,33 +141,70 @@ def build(P, R, W):
     for s in R['segs']:
         k = keeps(s, sil); d = snap(sum(b - a for a, b in k)); plan.append({'r0': r0, 'keep': k, 'dur': d}); r0 = snap(r0 + d)
     cta = R.get('cta', {}); cta_d = cta.get('dur', 4.5); total = snap(r0 + cta_d)
-    # base video segments
-    parts = []
-    for i, (s, p) in enumerate(zip(R['segs'], plan)): parts.append(seg_video(P, R, s, i, p['keep'], W, p['dur']))
-    sh(f"ffmpeg -v error -y -stream_loop -1 -framerate 30 -i {W}/bg/%05d.png -f lavfi -i anullsrc=r={SR}:cl=mono -t {cta_d:.3f} -map 0:v -map 1:a {VENC} -c:a pcm_s16le -ar {SR} -ac 1 {T}/cta.mp4")
-    parts.append(f'{T}/cta.mp4')
-    open(f'{T}/list.txt', 'w').write(''.join(f"file '{os.path.abspath(x)}'\n" for x in parts))
-    sh(f'ffmpeg -v error -y -f concat -safe 0 -i {T}/list.txt -c copy {T}/base.mov')
-    # overlay cues
-    cues = []; sfx = []
+    # map cues to reel time (before video, so card windows can switch the layout)
+    cues = []; sfx = []; wins = [[] for _ in R['segs']]
+    def nearest(t):
+        n = min(((abs(t - x), x) for p in plan for a, b in p['keep'] for x in (a, b)), default=(99, None))
+        return n[1] if n[0] < 1.0 else None
     for c in R['cues']:
+        c = dict(c)
+        if 't' in c and s2r(c['t'], plan) is None and nearest(c['t']) is not None: c['t'] = nearest(c['t'])
         if 'r' in c:
             t = c['r']; si = next((i for i, p in enumerate(plan) if p['r0'] <= t < p['r0'] + p['dur']), 0)
         else: t, si = s2r(c['t'], plan, True)
         if t is None: print('  cue outside kept audio, skipped:', c.get('text') or c.get('title') or c['type']); continue
-        c = dict(c); c['t0'] = round(t, 3); c['t1'] = round(t + c.get('dur', 3.0), 3)
-        sg = R['segs'][si]; m = sg['mode']; rr = sg.get('_rects') or [[0, 0, 0, 0]]
-        if c['type'] == 'caption' and 'y' not in c: c['y'] = CAP_Y[m]
-        if c['type'] in ('card', 'vs') and 'y' not in c: c['y'] = rr[0][1] + rr[0][3] + 40 if m in ('screen', 'duo') else 380
-        cues.append(c)
+        sg = R['segs'][si]; m = sg['mode']; p = plan[si]
+        if c['type'] == 'card': c['dur'] = min(c.get('dur', 6), 2.6 + 1.3 * len(c.get('rows', [])))
+        if c['type'] == 'vs': c['dur'] = min(c.get('dur', 5), 5.2)
+        c['t0'] = round(t, 3); c['t1'] = round(min(t + c.get('dur', 3.0), p['r0'] + p['dur'] - 0.05), 3)
+        split = m == 'cam' and sg.get('icrop') and c['type'] in ('card', 'vs', 'bignum')
+        if split: wins[si].append([max(0, c['t0'] - p['r0'] - 0.1), c['t1'] - p['r0'] + 0.25])
+        c['_si'] = si; cues.append(c)
         sfx.append(('impact' if c['type'] in ('stamp', 'bignum') else 'pop', c['t0']))
         if c['type'] == 'card':
+            n = len(c.get('rows', []))
             for j, row in enumerate(c.get('rows', [])):
-                ra = s2r(row['t'], plan) if 't' in row else c['t0'] + 0.45 + j * 0.6
+                ra = s2r(row['t'], plan) if 't' in row else None
+                lo, hi = c['t0'] + 0.4 + j * 0.5, c['t1'] - 0.9
+                if ra is None or ra < lo or ra > hi: ra = min(hi, c['t0'] + 0.45 + j * min(0.9, (c['t1'] - c['t0'] - 1.4) / max(1, n)))
                 row['at'] = round(ra, 3); sfx.append(('pop', ra))
                 if row.get('toggle', True): sfx.append(('ding', ra + 0.4))
+    # one caption / one headline at a time: trim each to the next one's start
+    for kind in ('caption', 'headline'):
+        cs = sorted([c for c in cues if c['type'] == kind], key=lambda c: c['t0'])
+        for x, y in zip(cs, cs[1:]):
+            if x['t1'] > y['t0'] - 0.3: x['t1'] = round(max(x['t0'] + 0.6, y['t0'] - 0.3), 3)
+    # merge overlapping windows
+    for k, w in enumerate(wins):
+        w.sort(); mg = []
+        for a, b in w:
+            if mg and a <= mg[-1][1] + 0.6: mg[-1][1] = max(mg[-1][1], b)
+            else: mg.append([a, b])
+        wins[k] = mg
+    # base video segments
+    parts = []
+    for i, (s, p) in enumerate(zip(R['segs'], plan)): parts.append(seg_video(P, R, s, i, p['keep'], W, p['dur'], wins[i]))
+    sh(f"ffmpeg -v error -y -stream_loop -1 -framerate 30 -i {W}/bg/%05d.png -f lavfi -i anullsrc=r={SR}:cl=mono -t {cta_d:.3f} -map 0:v -map 1:a {VENC} -c:a pcm_s16le -ar {SR} -ac 1 {T}/cta.mp4")
+    parts.append(f'{T}/cta.mp4')
+    open(f'{T}/list.txt', 'w').write(''.join(f"file '{os.path.abspath(x)}'\n" for x in parts))
+    sh(f'ffmpeg -v error -y -f concat -safe 0 -i {T}/list.txt -c copy {T}/base.mov')
+    # placement that depends on the layout at that moment
+    def in_win(t):
+        for i, p in enumerate(plan):
+            for a, b in wins[i]:
+                if p['r0'] + a <= t <= p['r0'] + b: return True
+        return False
+    for c in cues:
+        sg = R['segs'][c['_si']]; m = sg['mode']; rr = sg.get('_rects') or [[0, 0, 0, 0]]
+        if c['type'] == 'caption' and 'y' not in c: c['y'] = 1690 if (m == 'cam' and in_win(c['t0'])) else CAP_Y[m]
+        if c['type'] in ('card', 'vs') and 'y' not in c: c['y'] = rr[0][1] + rr[0][3] + 40 if m in ('screen', 'duo') else 330
+        if c['type'] == 'bignum' and 'y' not in c: c['y'] = 360
     for i, (s, p) in enumerate(zip(R['segs'], plan)):
         for rect in s.get('_rects', []): cues.append({'type': 'frame', 'rect': rect, 't0': p['r0'], 't1': p['r0'] + p['dur']})
+        for a, b in wins[i]:
+            cues.append({'type': 'frame', 'rect': IRECT, 't0': p['r0'] + a, 't1': p['r0'] + b})
+            cues.append({'type': 'flash', 't0': p['r0'] + a - 0.12, 't1': p['r0'] + a + 0.2}); sfx.append(('whoosh', p['r0'] + a - 0.28))
+            if b < p['dur'] - 0.3: cues.append({'type': 'flash', 't0': p['r0'] + b - 0.12, 't1': p['r0'] + b + 0.2}); sfx.append(('whoosh', p['r0'] + b - 0.28))
         if i > 0: cues.append({'type': 'flash', 't0': p['r0'] - 0.12, 't1': p['r0'] + 0.2}); sfx.append(('whoosh', p['r0'] - 0.28))
     cues.append({'type': 'flash', 't0': r0 - 0.12, 't1': r0 + 0.2}); sfx.append(('whoosh', r0 - 0.28))
     cues.append({'type': 'cta', 'sub': cta.get('sub', 'Link in bio · தமிழில் AI கற்போம்'), 't0': r0, 't1': total + 1}); sfx += [('pop', r0 + 1.1), ('ding', r0 + 1.4), ('click', r0 + 2.95)]
