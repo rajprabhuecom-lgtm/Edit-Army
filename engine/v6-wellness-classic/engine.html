@@ -1,0 +1,152 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:M;font-weight:800;src:url(file:///tmp/v2/node_modules/@fontsource/montserrat/files/montserrat-latin-800-normal.woff2)}
+@font-face{font-family:M;font-weight:900;src:url(file:///tmp/v2/node_modules/@fontsource/montserrat/files/montserrat-latin-900-normal.woff2)}
+@font-face{font-family:K;font-weight:800;src:url(file:///tmp/v2/node_modules/@fontsource/noto-sans-kannada/files/noto-sans-kannada-kannada-800-normal.woff2)}
+@font-face{font-family:K;font-weight:900;src:url(file:///tmp/v2/node_modules/@fontsource/noto-sans-kannada/files/noto-sans-kannada-kannada-900-normal.woff2)}
+@font-face{font-family:A;src:url(file:///tmp/v2/node_modules/@fontsource/anton/files/anton-latin-400-normal.woff2)}
+:root{--em:#00C896;--yl:#FFD60A;--rd:#FF3B30;--bg1:#0d3326;--bg2:#04140e}
+html,body{margin:0;width:1080px;height:1920px;background:transparent;overflow:hidden;font-family:M,K,'Noto Color Emoji',sans-serif}
+*{box-sizing:border-box}
+.stage{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 35%,var(--bg1),var(--bg2) 75%);overflow:hidden;display:none}
+.grid{position:absolute;inset:-200px;background-image:linear-gradient(rgba(255,255,255,.05) 2px,transparent 2px),linear-gradient(90deg,rgba(255,255,255,.05) 2px,transparent 2px);background-size:90px 90px}
+.glow{position:absolute;width:900px;height:900px;left:90px;top:250px;border-radius:50%;background:radial-gradient(circle,rgba(0,200,150,.28),transparent 65%)}
+.inner{position:absolute;inset:0;transform-origin:540px 700px}
+.ab{position:absolute;left:0;right:0;text-align:center}
+.h1{font:900 104px/1.02 M,K;color:#fff;letter-spacing:-1px}
+.ant{font-family:A,M;font-weight:400;letter-spacing:1px}
+.card{position:absolute;background:#fff;border-radius:34px;box-shadow:0 18px 0 rgba(0,0,0,.25),0 30px 60px rgba(0,0,0,.35);display:flex;flex-direction:column;align-items:center;justify-content:center;color:#0b2a20}
+.emo{font-family:'Noto Color Emoji';line-height:1}
+.chip{display:inline-block;padding:14px 34px 18px;border-radius:60px;font:900 54px M,K}
+#cap{position:absolute;left:60px;right:60px;top:1300px;display:flex;flex-wrap:wrap;justify-content:center;align-content:flex-start;gap:6px 34px}
+#cap .w{display:inline-block;font:900 76px/1.12 M,K;color:#fff;-webkit-text-stroke:11px #000;paint-order:stroke fill;text-shadow:0 8px 14px rgba(0,0,0,.45);transform-origin:50% 60%}
+#cap.big .w{font-size:96px}
+#cap .w.k{color:#7CF5C8}
+#cap .w.on{color:var(--yl)}
+#name{position:absolute;left:56px;top:980px;display:none}
+#name .a{display:inline-block;background:#fff;color:#0b2a20;font:900 64px M;padding:12px 30px 16px;border-radius:16px 16px 16px 0;box-shadow:0 10px 24px rgba(0,0,0,.3)}
+#name .b{display:inline-block;background:var(--em);color:#fff;font:800 40px M;padding:10px 26px 12px;border-radius:0 0 16px 16px}
+#cta{position:absolute;left:0;right:0;top:1100px;text-align:center;display:none}
+#cta div{display:inline-block;background:var(--yl);color:#0b2a20;font:900 72px M;padding:18px 50px 22px;border-radius:70px;box-shadow:0 0 0 12px rgba(255,214,10,.3),0 16px 30px rgba(0,0,0,.4)}
+svg{position:absolute;overflow:visible}
+</style></head><body>
+<div id="stages"></div>
+<div id="name"><div class="a">Coach Madhavi</div><br><div class="b">Wellness Coach · 9 years</div></div>
+<div id="cta"><div>DM NOW <span class="emo">👉</span></div></div>
+<div id="cap"></div>
+<script>
+const clamp=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)), ease=x=>1-Math.pow(1-clamp(x),3), easeIO=x=>{x=clamp(x);return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2};
+const back=x=>{x=clamp(x);const c=1.9;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+const pop=(lt,t0,d=.38)=>back((lt-t0)/d), fin=(lt,t0,d=.3)=>ease((lt-t0)/d);
+function mk(tag,cls,css,html,par){const e=document.createElement(tag);if(cls)e.className=cls;if(css)e.style.cssText=css;if(html!=null)e.innerHTML=html;if(par)par.appendChild(e);return e}
+function stage(){const st=mk('div','stage',null,null,document.getElementById('stages'));mk('div','grid',null,null,st);mk('div','glow',null,null,st);const inner=mk('div','inner',null,null,st);return [st,inner]}
+const S={};
+// ---- B1: transformation is not just weight loss
+S.notjust=(it)=>{const [st,I]=stage();const c=it.cues.map(x=>x-it.t0);
+ const t1=mk('div','ab h1','top:300px','TRANSFORMATION',I); const ul=mk('div',null,'position:absolute;left:150px;top:420px;height:16px;border-radius:8px;background:var(--em)',null,I);
+ const ck=mk('div','emo','position:absolute;left:900px;top:160px;font-size:120px','✅',I);
+ const ne=mk('div','ab ant','top:470px;font-size:260px;color:var(--yl)','≠',I);
+ const sub=mk('div','ab','top:790px;font:900 60px M;color:#cfe','JUST',I);
+ const wl=mk('div','card','left:150px;top:880px;width:780px;height:210px;background:#ffe9e7',`<div style="font:900 100px M;color:var(--rd);white-space:nowrap">WEIGHT LOSS</div>`,I);
+ const strike=mk('div',null,'position:absolute;left:130px;top:975px;height:22px;border-radius:11px;background:var(--rd);transform-origin:0 50%;transform:rotate(-4deg)',null,I);
+ return {el:st,upd(lt){const a=pop(lt,0);t1.style.transform=`scale(${.6+.4*a})`;t1.style.opacity=clamp(lt/.15);
+  ul.style.width=(780*fin(lt,.2,.5))+'px';
+  const b=pop(lt,c[0]-.05);ne.style.transform=`scale(${b})`;ne.style.opacity=clamp((lt-c[0]+.05)/.1);
+  const d=pop(lt,c[1]-.05);sub.style.opacity=clamp((lt-c[1]+.1)/.15);wl.style.transform=`translateY(${(1-d)*80}px) scale(${.7+.3*d})`;wl.style.opacity=clamp((lt-c[1]+.05)/.12);
+  const s=fin(lt,c[2]-.1,.22);strike.style.width=(820*s)+'px';wl.style.filter=s>0?`grayscale(${s*.6})`:'none';
+  const k=pop(lt,c[2]+.15);ck.style.transform=`scale(${k}) rotate(${(1-k)*-40}deg)`;ck.style.opacity=clamp((lt-c[2]-.15)/.1);}}};
+// ---- B2: wellness = 4 habits
+S.wellness4=(it)=>{const [st,I]=stage();const c=it.cues.map(x=>x-it.t0);
+ const ttl=mk('div','ab h1','top:200px;font-size:92px','WELLNESS IS…',I);
+ const D=[['⏰','DAILY<br>HABITS'],['🏃','PHYSICAL<br>ACTIVITY'],['🥗','HEALTHY<br>FOOD'],['💧','PROPER<br>NUTRITION']];
+ const cards=D.map((d,i)=>mk('div','card',`left:${70+(i%2)*490}px;top:${380+Math.floor(i/2)*430}px;width:450px;height:390px`,`<div class="emo" style="font-size:150px">${d[0]}</div><div style="font:900 50px/1.05 M;text-align:center;margin-top:18px">${d[1]}</div>`,I));
+ const stamp=mk('div','ab','top:1630px',`<span class="chip" style="background:var(--em);color:#fff;font-size:70px">= WELLNESS <span class="emo">✅</span></span>`,I);
+ return {el:st,upd(lt){ttl.style.opacity=clamp(lt/.2);ttl.style.transform=`translateY(${(1-ease(lt/.3))*-40}px)`;
+  cards.forEach((e,i)=>{const a=pop(lt,c[i]-.08);e.style.transform=`scale(${a}) rotate(${(1-a)*(i%2?8:-8)}deg)`;e.style.opacity=clamp((lt-c[i]+.08)/.1);
+   e.style.outline=(lt>c[i]&&(i==3||lt<c[i+1]))?'10px solid var(--yl)':'none'});
+  const s=pop(lt,c[4]-.1);stamp.style.transform=`scale(${s})`;stamp.style.opacity=clamp((lt-c[4]+.1)/.1);}}};
+// ---- B3: healthier, happier (battery charging)
+S.happier=(it)=>{const [st,I]=stage();const c=it.cues.map(x=>x-it.t0);
+ const bat=mk('div',null,'position:absolute;left:330px;top:330px;width:420px;height:800px;border:22px solid #fff;border-radius:60px',null,I);
+ mk('div',null,'position:absolute;left:470px;top:290px;width:140px;height:50px;background:#fff;border-radius:16px 16px 0 0',null,I);
+ const fill=mk('div',null,'position:absolute;left:22px;right:22px;bottom:22px;border-radius:30px;background:linear-gradient(0deg,#00C896,#7CF5C8)',null,bat);
+ const pct=mk('div','emo','position:absolute;left:0;right:0;top:300px;text-align:center;font-size:170px','⚡',bat);
+ const l1=mk('div','ab h1','top:140px;font-size:96px','HEALTHIER',I);
+ const l2=mk('div','ab h1','top:1170px;font-size:96px;color:var(--yl)',`HAPPIER YOU <span class="emo">😊</span>`,I);
+ return {el:st,upd(lt){const f=.15+.85*easeIO((lt-.1)/(c[1]+.6));fill.style.height=(f*716)+'px';
+  fill.style.background=f>.9?'linear-gradient(0deg,#00C896,#B6FF6A)':'linear-gradient(0deg,#00C896,#7CF5C8)';
+  pct.style.transform=`scale(${1+.12*Math.sin(lt*9)})`;
+  const a=pop(lt,c[0]-.05);l1.style.transform=`scale(${a})`;l1.style.opacity=clamp((lt-c[0]+.05)/.1);
+  const b=pop(lt,c[1]-.05);l2.style.transform=`scale(${b})`;l2.style.opacity=clamp((lt-c[1]+.05)/.1);}}};
+// ---- B4: 9 years, 100+ families (her own numbers)
+S.families=(it)=>{const [st,I]=stage();const c=it.cues.map(x=>x-it.t0);
+ const y=mk('div','ab','top:150px',`<span class="ant" style="font-size:300px;color:var(--yl);line-height:1" id="y9">0</span><span style="font:900 80px M;color:#fff;margin-left:20px">YEARS</span>`,I);const y9=y.querySelector('#y9');
+ const fam=mk('div','ab','top:500px',`<span class="ant" style="font-size:230px;color:#fff;line-height:1" id="f100">0</span><span class="ant" style="font-size:230px;color:var(--em);line-height:1">+</span><div style="font:900 74px M;color:#fff;margin-top:-6px">FAMILIES</div>`,I);const f100=fam.querySelector('#f100');
+ const icons=[];for(let i=0;i<15;i++)icons.push(mk('div','emo',`position:absolute;left:${105+(i%5)*180}px;top:${880+Math.floor(i/5)*125}px;font-size:100px`,'👨‍👩‍👧',I));
+ return {el:st,upd(lt){const a=fin(lt,c[0]-.15,.25);y.style.opacity=a;y.style.transform=`scale(${.8+.2*pop(lt,c[0]-.15)})`;y9.textContent=Math.round(9*ease((lt-c[0]+.15)/.5));
+  const b=fin(lt,c[1]-.1,.25);fam.style.opacity=b;fam.style.transform=`translateY(${(1-b)*60}px)`;f100.textContent=Math.round(100*ease((lt-c[1]+.1)/1.1));
+  icons.forEach((e,i)=>{const p=pop(lt,c[1]+.05+i*.07,.3);e.style.transform=`scale(${p})`;e.style.opacity=clamp((lt-c[1]-.05-i*.07)/.08)})}}};
+// ---- B5: every journey is different
+S.journeys=(it)=>{const [st,I]=stage();const c=it.cues.map(x=>x-it.t0);
+ const ttl=mk('div','ab h1','top:150px;font-size:88px',`EVERY JOURNEY<br>IS <span style="color:var(--yl)">DIFFERENT</span>`,I);
+ const svg=document.createElementNS('http://www.w3.org/2000/svg','svg');svg.setAttribute('width','1080');svg.setAttribute('height','1300');svg.style.cssText='left:0;top:0';I.appendChild(svg);
+ const P=[['M190 1180 C 120 950, 420 900, 330 760 S 470 520, 540 470','#00C896'],['M540 1180 C 700 1060, 380 980, 560 860 S 640 600, 540 470','#FFD60A'],['M890 1180 C 980 980, 700 940, 790 780 S 600 560, 540 470','#5AC8FA']];
+ const paths=P.map(([d,col])=>{const p=document.createElementNS(svg.namespaceURI,'path');p.setAttribute('d',d);p.setAttribute('fill','none');p.setAttribute('stroke',col);p.setAttribute('stroke-width','22');p.setAttribute('stroke-linecap','round');svg.appendChild(p);const L=p.getTotalLength();p.style.strokeDasharray=L;return [p,L,col]});
+ const dots=paths.map(([p,L,col])=>mk('div',null,`position:absolute;width:56px;height:56px;margin:-28px;border-radius:50%;background:${col};border:8px solid #fff`,null,I));
+ const flag=mk('div','emo','position:absolute;left:500px;top:340px;font-size:120px','🏁',I);
+ const starts=['🚶‍♀️','🧘‍♀️','🏃‍♂️'].map((e,i)=>mk('div','emo',`position:absolute;left:${[140,490,840][i]}px;top:1150px;font-size:100px`,e,I));
+ return {el:st,upd(lt){ttl.style.opacity=clamp(lt/.2);ttl.style.transform=`scale(${.85+.15*pop(lt,0)})`;
+  paths.forEach(([p,L],i)=>{const k=easeIO((lt-.35-i*.25)/(c[1]+.4-i*.1));p.style.strokeDashoffset=L*(1-k);const pt=p.getPointAtLength(L*k);dots[i].style.left=pt.x+'px';dots[i].style.top=pt.y+'px';dots[i].style.opacity=k>0?1:0});
+  starts.forEach((e,i)=>{const a=pop(lt,.2+i*.1);e.style.transform=`scale(${a})`});
+  const f=pop(lt,c[1]+.3);flag.style.transform=`scale(${f}) rotate(${(1-f)*30}deg)`;flag.style.opacity=clamp((lt-c[1]-.3)/.1)}}};
+// ---- B6: guidance, motivation, consistency on support
+S.pillars=(it)=>{const [st,I]=stage();const c=it.cues.map(x=>x-it.t0);
+ const D=[['🧭','GUIDANCE'],['🔥','MOTIVATION'],['📅','CONSISTENCY']];
+ const roof=mk('div',null,'position:absolute;left:90px;top:170px;width:900px;height:0;border-left:450px solid transparent;border-right:450px solid transparent;border-bottom:200px solid #fff',null,I);
+ const rt=mk('div','ab','top:268px;font:900 64px M;color:#0b2a20','YOUR GOAL',I);
+ const pil=D.map((d,i)=>mk('div',null,`position:absolute;left:${120+i*300}px;top:400px;width:240px;height:640px;background:linear-gradient(90deg,#e8fff6,#fff 40%,#d6f5ea);border-radius:14px;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;padding-top:80px;color:#0b2a20;transform-origin:50% 100%`,`<div class="emo" style="font-size:120px">${d[0]}</div><div style="font:900 34px M;margin-top:30px;writing-mode:vertical-rl;transform:rotate(180deg);letter-spacing:4px;font-size:46px">${d[1]}</div>`,I));
+ const base=mk('div',null,'position:absolute;left:70px;top:1050px;width:940px;height:150px;background:var(--em);border-radius:18px;display:flex;align-items:center;justify-content:center;font:900 84px M;color:#fff;box-shadow:0 14px 0 rgba(0,0,0,.25)','SUPPORT',I);
+ return {el:st,upd(lt){const b=pop(lt,0);base.style.transform=`scaleX(${b})`;base.style.opacity=clamp(lt/.1);
+  pil.forEach((e,i)=>{const a=ease((lt-c[i]+.1)/.35);e.style.transform=`scaleY(${a})`;e.style.opacity=a>0?1:0});
+  const r=ease((lt-c[3]+.1)/.35);roof.style.transform=`translateY(${(1-r)*-300}px)`;roof.style.opacity=r;rt.style.transform=`translateY(${(1-r)*-300}px)`;rt.style.opacity=r;
+  base.style.background=lt>c[3]?'var(--yl)':'var(--em)';base.style.color=lt>c[3]?'#0b2a20':'#fff'}}};
+// ---- B7: results take time
+S.timeplant=(it)=>{const [st,I]=stage();const c=it.cues.map(x=>x-it.t0);
+ const ttl=mk('div','ab h1','top:170px;font-size:100px',`RESULTS<br>TAKE <span style="color:var(--yl)">TIME</span>`,I);
+ const hg=mk('div','emo','position:absolute;left:800px;top:520px;font-size:150px','⏳',I);
+ const pot=mk('div',null,'position:absolute;left:390px;top:1000px;width:300px;height:190px;background:#c96b3c;border-radius:10px 10px 70px 70px;box-shadow:inset 0 22px 0 #e08a55',null,I);
+ const st3=['🌱','🌿','🌳'].map(e=>mk('div','emo','position:absolute;left:0;right:0;text-align:center;top:560px;line-height:1',e,I));
+ return {el:st,upd(lt){ttl.style.opacity=clamp(lt/.2);ttl.style.transform=`scale(${.85+.15*pop(lt,0)})`;
+  hg.style.transform=`rotate(${Math.floor(lt/.9)*180+180*easeIO((lt%.9)/.35)}deg)`;
+  const k=[0,.95,1.9];st3.forEach((e,i)=>{const on=lt>=k[i]&&(i==2||lt<k[i+1]);const a=pop(lt,k[i],.35);const sz=[200,300,440][i];e.style.fontSize=sz+'px';e.style.top=(1010-sz*.92)+'px';e.style.opacity=on?1:0;e.style.transform=`scale(${a})`;e.style.transformOrigin='50% 100%'})}}};
+// ---- B8: offer card (client's own offer text)
+S.offer=(it)=>{const [st,I]=stage();st.style.background='radial-gradient(ellipse at 50% 30%,#14533c,#04140e 80%)';const c=it.cues.map(x=>x-it.t0);
+ const hd=mk('div','ab','top:150px',`<span class="chip" style="background:var(--yl);color:#0b2a20;font-size:66px">NEW YEAR SPECIAL <span class="emo">🎉</span></span><div style="font:900 68px K;color:#fff;margin-top:26px">ಹೊಸ ವರ್ಷದ ಕೊಡುಗೆ</div>`,I);
+ const L=['3 ದಿನಗಳ Trial Program','BMI &amp; Body Fat Analysis','Personal Nutrition Consultation'];
+ const rows=L.map((t,i)=>mk('div','card',`left:80px;top:${480+i*235}px;width:920px;height:195px;flex-direction:row;justify-content:flex-start;padding-left:36px`,`<div style="width:110px;height:110px;border-radius:50%;background:var(--em);color:#fff;font:900 76px M;display:flex;align-items:center;justify-content:center;flex:none">✓</div><div style="font:900 60px/1.1 M,K;margin-left:34px">${t}</div>`,I));
+ const rib=mk('div','ab','top:1630px',`<span class="chip" style="background:var(--rd);color:#fff;font-size:48px;white-space:nowrap">FIRST 20 PEOPLE • LIMITED SLOTS</span>`,I);
+ return {el:st,upd(lt){const h=pop(lt,0);hd.style.transform=`scale(${h})`;hd.style.opacity=clamp(lt/.1);
+  rows.forEach((e,i)=>{const a=ease((lt-c[i]+it.t0-it.t0)/.35);e.style.transform=`translateX(${(1-a)*1100}px)`});
+  const r=pop(lt,c[3]);rib.style.transform=`scale(${r*(1+.05*Math.sin(Math.max(0,lt-c[3]-.4)*8))})`;rib.style.opacity=clamp((lt-c[3])/.1)}}};
+// ---- end card
+S.endcard=(it)=>{const [st,I]=stage();
+ const q=mk('div','ab','top:330px;font:900 78px/1.15 M;color:#fff;padding:0 60px',`The real change starts<br>with your <span style="color:var(--yl)">first step.</span>`,I);
+ const n=mk('div','ab','top:760px',`<div style="font:900 120px M;color:#fff">Coach Madhavi</div><div style="font:800 46px M;color:var(--em);margin-top:16px;letter-spacing:2px">ANUSHREE WELLNESS CENTER</div><div style="font:800 42px M;color:#cfe;margin-top:10px">YELAHANKA, BENGALURU</div>`,I);
+ const b=mk('div','ab','top:1240px',`<span class="chip" style="background:var(--yl);color:#0b2a20;font-size:68px;padding:24px 56px 28px">DM NOW TO REGISTER <span class="emo">👉</span></span>`,I);
+ return {el:st,upd(lt){const a=pop(lt,.05);q.style.opacity=clamp(lt/.15);q.style.transform=`scale(${.85+.15*a})`;
+  const c=fin(lt,.45,.35);n.style.opacity=c;n.style.transform=`translateY(${(1-c)*60}px)`;
+  const d=pop(lt,.9);b.style.transform=`scale(${d*(1+.06*Math.sin(Math.max(0,lt-1.3)*7))})`;b.style.opacity=clamp((lt-.9)/.1)}}};
+// ---- runtime
+let TL,items=[];
+window.init=(tl)=>{TL=tl;items=tl.items.map(it=>({it,...S[it.name](it)}))};
+function caption(t){const el=document.getElementById('cap');const c=TL.caps.find(c=>t>=c.a&&t<c.b);
+ if(!c||t>=TL.speech){el.innerHTML='';el.dataset.k='';return}
+ const k=c.a+'';if(el.dataset.k!==k){el.dataset.k=k;el.className=c.big?'big':'';el.innerHTML=c.words.map(w=>`<span class="w${w[3]?' k':''}">${w[0].replace(/&/g,'&amp;').replace(/</g,'&lt;')}</span>`).join('')}
+ const a=back((t-c.a)/.18);el.style.transform=`translateY(${(1-a)*24}px) scale(${.9+.1*a})`;el.style.opacity=clamp((t-c.a)/.06);
+ [...el.children].forEach((s,i)=>{const w=c.words[i];const on=t>=w[1]&&(i==c.words.length-1||t<c.words[i+1][1]);s.classList.toggle('on',on);s.style.transform=on?`scale(${1+.1*back((t-w[1])/.15)})`:'none'})}
+window.setT=(t)=>{let full=false;
+ items.forEach(x=>{const on=t>=x.it.t0&&t<x.it.t1;x.el.style.display=on?'block':'none';if(on){full=true;const lt=t-x.it.t0,d=x.it.t1-x.it.t0;
+  x.el.querySelector('.inner').style.transform=`scale(${1+.06*lt/d})`;x.el.querySelector('.grid').style.transform=`translate(${-lt*30}px,${-lt*45}px)`;x.upd(lt)}});
+ const nm=TL.ov[0],nn=document.getElementById('name');if(t>=nm.t0&&t<nm.t1){nn.style.display='block';const a=ease((t-nm.t0)/.35),o=ease((nm.t1-t)/.25);nn.style.transform=`translateX(${(a*o-1)*700}px)`}else nn.style.display='none';
+ const ct=TL.ov[1],cc=document.getElementById('cta');if(t>=ct.t0&&t<ct.t1){cc.style.display='block';const a=back((t-ct.t0)/.35);cc.style.transform=`scale(${a*(1+.05*Math.sin((t-ct.t0)*9))})`}else cc.style.display='none';
+ caption(t);return full};
+</script></body></html>

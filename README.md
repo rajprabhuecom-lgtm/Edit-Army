@@ -30,6 +30,10 @@ engine/
                                alarm sleepback twocountry indiacities sleepcurve care + client endcard
   v5-family-health/            Coach Muthu (31 Oct 2026): engine.html (v3 + Tamil font) + render.js (Node Playwright)
                                + comp.py with video B-roll support. New: vid questions checkup mappin days client endcard
+  v6-wellness-classic/         Coach Madhavi (22 Dec 2026): engine.html + plan3/render3/comp3/audio3
+                               Classic full-screen face (no split), captions + lower third below the chin,
+                               zoom punches, white flash cuts. New: notjust wellness4 happier families journeys
+                               pillars timeplant offer endcard (Kannada + English)
 videos/                        One folder per video (see videos/README.md)
 ```
 

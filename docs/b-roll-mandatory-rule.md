@@ -54,6 +54,15 @@ Built so far in the overlay engine (see the doc **B-ROLL ANIMATION ENGINE**):
 | `mappin` (v5) | Centre location: road draws, pin drops, landmark appears |
 | `days` (v5) | Family Health Reset 3-Day cards (Zoom, Zoom, centre) |
 | `endcard` (v5) | Client end card: Family Health Reset + Send WhatsApp message |
+| `notjust` (v6) | "Not just weight loss": TRANSFORMATION ≠ JUST WEIGHT LOSS stamp |
+| `wellness4` (v6) | Wellness is…: 4 cards pop on cue (habits, activity, food, nutrition) |
+| `happier` (v6) | Battery fills, HEALTHIER → HAPPIER YOU |
+| `families` (v6) | Years + families counters, only the coach's own spoken numbers |
+| `journeys` (v6) | Every journey is different: three paths draw to three people |
+| `pillars` (v6) | Guidance / motivation / consistency pillars rise on a SUPPORT base |
+| `timeplant` (v6) | Results take time: plant grows in a pot |
+| `offer` (v6) | Offer card from the coach's own script: title + checklist rows + slots banner |
+| `endcard` (v6) | Line + coach name + centre + location + DM pill (no captions) |
  
 On-face graphics: `text` slam, `badge`, `price` (strike-through anchor + count-up), `stamp` (guarantee), `cta` (pulsing button, arrow and guarantee badge), `endcard`.
  
