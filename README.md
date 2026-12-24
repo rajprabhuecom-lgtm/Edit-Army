@@ -30,6 +30,9 @@ engine/
                                alarm sleepback twocountry indiacities sleepcurve care + client endcard
   v5-family-health/            Coach Muthu (31 Oct 2026): engine.html (v3 + Tamil font) + render.js (Node Playwright)
                                + comp.py with video B-roll support. New: vid questions checkup mappin days client endcard
+  v9-insta-post/               Tamil Elakiya (24 Dec 2026): 1080x1350 Instagram post. broll3d.py (Blender 3D clips:
+                               confuse camp meter walk basket map) + engine.html (caption panel, name tag, offer,
+                               seats, cta) + render.js + comp.py + audio.py
 videos/                        One folder per video (see videos/README.md)
 ```
 
