@@ -23,7 +23,8 @@ def face(f):
 def broll(it, f):
     q = min(it['frames'] - 1, f - round(it['t0'] * 30)); im = cv2.imread(f"{b3d}/{it['clip']}/{q:04d}.png"); h, w = im.shape[:2]
     z = 1080 / w * (1.0 + .07 * (1 - ease(q / 6))); im = cv2.warpAffine(im, np.float32([[z, 0, 540 - w / 2 * z], [0, z, 510 - h * .47 * z]]), (1080, PH), flags=cv2.INTER_CUBIC, borderMode=cv2.BORDER_REPLICATE)
-    im = cv2.addWeighted(im, 1.08, im, 0, -6); return cv2.addWeighted(im, 1.35, cv2.GaussianBlur(im, (0, 0), 1.6), -.35, 0)
+    g = cv2.cvtColor(cv2.cvtColor(im, cv2.COLOR_BGR2GRAY), cv2.COLOR_GRAY2BGR); im = cv2.addWeighted(im, 1.4, g, -.28, -14)    # richer colour and contrast
+    return cv2.addWeighted(im, 1.35, cv2.GaussianBlur(im, (0, 0), 1.6), -.35, 0)
 def frame(f):
     t = f / 30 + 1e-4; it = next((i for i in tl['items'] if i['t0'] <= t < i['t1']), None); pic = broll(it, f) if it else face(f)
     for i in tl['items']:                                         # short white flash into and out of every B-roll clip
