@@ -1,0 +1,138 @@
+{
+"title": "One sentence. Five thousand contacts sorted.",
+"lang": "ta",
+"speed": 1.0,
+"expression": 0.6,
+"lines": [
+{
+"scene": "hook",
+"text": "Five thousand four hundred contacts. Sixteen business groups. ஒரே ஒரு sentence-ல."
+},
+{
+"scene": "no",
+"text": "Excel இல்ல. Team இல்ல. Coding-உம் இல்ல."
+},
+{
+"scene": "rahul",
+"text": "இவர் Rahul. ஒரு small steel trading business நடத்துறார்."
+},
+{
+"scene": "mess",
+"text": "அவர் phone full-ஆ இருந்துச்சு. Customers, suppliers, family, old leads. எல்லாமே mix. Gold mine, but buried."
+},
+{
+"scene": "twist",
+"text": "எல்லாரும் சொன்னாங்க, sales team hire பண்ணுங்கன்னு. But Rahul did the opposite. யாரையுமே hire பண்ணல."
+},
+{
+"scene": "reveal",
+"text": "Claude open பண்ணார், Vimana OS connect பண்ணார். One line type பண்ணார். Sort my contacts by business."
+},
+{
+"scene": "os",
+"text": "Vimana OS is one business system that AI can run for you."
+},
+{
+"scene": "mods",
+"text": "CRM, WhatsApp, website, Instagram, courses, எல்லாமே ஒரே இடத்துல."
+},
+{
+"scene": "does",
+"text": "Claude உங்க contacts-ஐ படிக்கும், groups build பண்ணும், WhatsApp templates எழுதும், உங்க reels-ஐயும் post பண்ணும்."
+},
+{
+"scene": "next",
+"text": "But sorting மட்டும் magic இல்லங்க. அடுத்து என்ன நடக்குதுன்னு பாருங்க."
+},
+{
+"scene": "ramp",
+"text": "Day one, ten messages. Day two, fifteen. Personal-ஆ, approved-ஆ, நீங்க work பண்ணும்போதே போகும்."
+},
+{
+"scene": "lesson",
+"text": "Coding கத்துக்க வேண்டாம். எப்படி கேக்கணும்னு கத்துக்கிட்டா போதும்."
+},
+{
+"scene": "cta",
+"text": "Comment பண்ணுங்க VIMANA. நாங்க use பண்ற exact prompts, step by step, ஒரு PDF-ஆ அனுப்புறேன்."
+}
+],
+"say": {
+"coding": "கோடிங்",
+"coding-உம்": "கோடிங்கும்",
+"hundred": "ஹண்ட்ரட்",
+"full-ஆ": "ஃபுல்லா",
+"that": "தட்",
+"approved-ஆ": "அப்ரூவ்டா",
+"pdf-ஆ": "பி டி எஃபா",
+"phone": "ஃபோன்",
+"did": "டிட்",
+"magic": "மேஜிக்",
+"sort": "சார்ட்",
+"use": "யூஸ்",
+"groups": "க்ரூப்ஸ்",
+"courses": "கோர்ஸஸ்",
+"old": "ஓல்ட்",
+"rahul": "ராகுல்",
+"but": "பட்",
+"small": "ஸ்மால்",
+"team": "டீம்",
+"suppliers": "சப்ளையர்ஸ்",
+"messages": "மெசேஜஸ்",
+"templates": "டெம்ப்ளேட்ஸ்",
+"opposite": "ஆப்போசிட்",
+"is": "இஸ்",
+"type": "டைப்",
+"post": "போஸ்ட்",
+"exact": "எக்ஸாக்ட்",
+"steel": "ஸ்டீல்",
+"contacts-ஐ": "காண்டாக்ட்ஸ",
+"fifteen": "ஃபிஃப்டீன்",
+"prompts": "ப்ராம்ப்ட்ஸ்",
+"buried": "பரீட்",
+"system": "சிஸ்டம்",
+"family": "ஃபேமிலி",
+"sixteen": "சிக்ஸ்டீன்",
+"instagram": "இன்ஸ்டாகிராம்",
+"build": "பில்ட்",
+"hire": "ஹையர்",
+"the": "த",
+"customers": "கஸ்டமர்ஸ்",
+"personal-ஆ": "பர்சனலா",
+"reels-ஐயும்": "ரீல்ஸையும்",
+"my": "மை",
+"sales": "சேல்ஸ்",
+"you": "யூ",
+"sentence-ல": "சென்டென்ஸ்ல",
+"claude": "க்ளாட்",
+"crm": "சி ஆர் எம்",
+"sorting": "சார்ட்டிங்",
+"ten": "டென்",
+"trading": "ட்ரேடிங்",
+"connect": "கனெக்ட்",
+"run": "ரன்",
+"excel": "எக்செல்",
+"day": "டே",
+"thousand": "தவுசண்ட்",
+"business": "பிசினஸ்",
+"work": "வொர்க்",
+"for": "ஃபார்",
+"by": "பை",
+"can": "கேன்",
+"mix": "மிக்ஸ்",
+"line": "லைன்",
+"open": "ஓபன்",
+"contacts": "காண்டாக்ட்ஸ்",
+"vimana": "விமானா",
+"os": "ஓ எஸ்",
+"comment": "கமெண்ட்",
+"five": "ஃபைவ்",
+"four": "ஃபோர்",
+"one": "ஒன்",
+"two": "டூ",
+"gold": "கோல்ட்",
+"mine": "மைன்",
+"leads": "லீட்ஸ்",
+"family,": "ஃபேமிலி"
+}
+}

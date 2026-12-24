@@ -1,0 +1,4 @@
+file '/home/user/Edit-Army/videos/vimana-reels/R01-rahul-one-sentence/work/part0.mp4'
+file '/home/user/Edit-Army/videos/vimana-reels/R01-rahul-one-sentence/work/part1.mp4'
+file '/home/user/Edit-Army/videos/vimana-reels/R01-rahul-one-sentence/work/part2.mp4'
+file '/home/user/Edit-Army/videos/vimana-reels/R01-rahul-one-sentence/work/part3.mp4'
