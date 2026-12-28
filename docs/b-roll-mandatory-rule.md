@@ -54,6 +54,9 @@ Built so far in the overlay engine (see the doc **B-ROLL ANIMATION ENGINE**):
 | `mappin` (v5) | Centre location: road draws, pin drops, landmark appears |
 | `days` (v5) | Family Health Reset 3-Day cards (Zoom, Zoom, centre) |
 | `endcard` (v5) | Client end card: Family Health Reset + Send WhatsApp message |
+| `later` (v10) | "Goal fix panreenga, start panna postpone": 3D calendar turning 2024 to 2026, goal stamped LATER each year |
+| `steps` (v10) | "Oru step eduthu veinga": 3D character climbing coloured steps to a GOAL flag |
+| `photos` (v10) | Before / after photo pairs on cards, with a results-vary line |
  
 On-face graphics: `text` slam, `badge`, `price` (strike-through anchor + count-up), `stamp` (guarantee), `cta` (pulsing button, arrow and guarantee badge), `endcard`.
  

@@ -30,6 +30,8 @@ engine/
                                alarm sleepback twocountry indiacities sleepcurve care + client endcard
   v5-family-health/            Coach Muthu (31 Oct 2026): engine.html (v3 + Tamil font) + render.js (Node Playwright)
                                + comp.py with video B-roll support. New: vid questions checkup mappin days client endcard
+  v10-festive-reel/            Bhuvaneshwari, VB FIT CLUB (28 Dec 2026): Tanglish captions, string lights, fireworks, before/after cards
+                               photos (HTML) + 3D clips later steps (broll3d.py), festive music composed in audio.py
 videos/                        One folder per video (see videos/README.md)
 ```
 
