@@ -1,0 +1,210 @@
+{
+ "course": "Tamil AI Powerhouse · Session 6 · Live Q&A (21 Dec 2026)",
+ "source_video": "https://drive.google.com/file/d/1WdyTMcQG6bDSVeiyTtLFmeAA9JrkInNH/view",
+ "lesson_count": 10,
+ "total_duration": "54:34",
+ "lessons": [
+  {
+   "lesson": 1,
+   "title": "Welcome: the 5 core values of Tamil AI Powerhouse",
+   "subtitle": "Session 6 opening",
+   "description": "What this Q&A covers (websites, WhatsApp automation, contacts in VimanaOS) and the community's five core values.",
+   "file": "L01_welcome-the-5-core-values-of-tamil-ai-powerhouse.mp4",
+   "thumbnail": "L01_thumb.jpg",
+   "duration": "4:13",
+   "duration_s": 252.7,
+   "source_in": "0:18",
+   "source_out": "4:42",
+   "key_points": [
+    "Today: websites, WhatsApp automation and your contacts",
+    "1. Lifelong learner",
+    "2. Long-term thinking",
+    "3. Fast implementer",
+    "4. Feedback-driven",
+    "5. Habit design"
+   ]
+  },
+  {
+   "lesson": 2,
+   "title": "Member Q&A: turn 370 contacts into a loyalty programme",
+   "subtitle": "Live in VimanaOS",
+   "description": "A member's contacts are already in VimanaOS lead management. Use them for a WhatsApp welcome sequence, a loyalty programme, referrals and a free e-book.",
+   "file": "L02_member-q-a-turn-370-contacts-into-a-loyalty-prog.mp4",
+   "thumbnail": "L02_thumb.jpg",
+   "duration": "4:10",
+   "duration_s": 250.2,
+   "source_in": "7:48",
+   "source_out": "11:56",
+   "key_points": [
+    "VimanaOS → Lead Management → your contacts",
+    "First, put the contacts into a contact group",
+    "Send every contact in the group a WhatsApp message",
+    "Invite existing customers to a loyalty programme",
+    "Loyalty members bring referrals: thank them with a gift",
+    "A message sequence: day 1, day 2, day 3 …",
+    "Tie campaigns to the season: New Year, Pongal"
+   ]
+  },
+  {
+   "lesson": 3,
+   "title": "Check your WhatsApp welcome sequence and templates",
+   "subtitle": "Member Q&A",
+   "description": "Open the welcome sequence Claude wrote, check each message and its WhatsApp template, and confirm before it goes live.",
+   "file": "L03_check-your-whatsapp-welcome-sequence-and-templat.mp4",
+   "thumbnail": "L03_thumb.jpg",
+   "duration": "1:42",
+   "duration_s": 102.5,
+   "source_in": "14:15",
+   "source_out": "16:40",
+   "key_points": [
+    "Open the welcome sequence and check where it starts",
+    "Ask Claude for the message templates",
+    "Message 1 greets each contact by name, from your business",
+    "Ready: the sequence is set up and confirmed"
+   ]
+  },
+  {
+   "lesson": 4,
+   "title": "Prompt Claude for 5 WhatsApp workflows that bring repeat orders",
+   "subtitle": "Context, role, format",
+   "description": "A spoken prompt asks Claude, as a 30-year business strategist, for five WhatsApp workflows for known contacts. Then: why context, role and format matter, the five ideas, and how to send templates safely.",
+   "file": "L04_prompt-claude-for-5-whatsapp-workflows-that-brin.mp4",
+   "thumbnail": "L04_thumb.jpg",
+   "duration": "6:10",
+   "duration_s": 370.4,
+   "source_in": "16:54",
+   "source_out": "23:50",
+   "key_points": [
+    "Speak the prompt: 5 WhatsApp workflows for my contact group",
+    "Give Claude a role: a strategist with 30 years' experience",
+    "Every prompt needs 3 things",
+    "Idea 1: a partners club for your known contacts",
+    "Idea 2: a New Year / Pongal reconnect message",
+    "Idea 3: a customer referral reward",
+    "Review each WhatsApp template, then send it for Meta approval",
+    "Send slowly: a few messages a day, then a few more"
+   ]
+  },
+  {
+   "lesson": 5,
+   "title": "Member Q&A: load 5,425 business contacts into VimanaOS",
+   "subtitle": "Live in Claude",
+   "description": "A member uploads a contacts file in Claude, then asks Claude how many contacts reached VimanaOS, in which groups and which CRM.",
+   "file": "L05_member-q-a-load-5-425-business-contacts-into-vim.mp4",
+   "thumbnail": "L05_thumb.jpg",
+   "duration": "5:15",
+   "duration_s": 315.2,
+   "source_in": "24:12",
+   "source_out": "32:20",
+   "key_points": [
+    "In Claude, open your earlier chat and upload the contacts file",
+    "5,425 business contacts found in the file",
+    "Ask: how many contacts are in VimanaOS, and in which groups?",
+    "16 contact groups, created in the CRM",
+    "Each upload file takes up to 500 contacts",
+    "Contacts with no business keywords were left out"
+   ]
+  },
+  {
+   "lesson": 6,
+   "title": "Dictate a prompt: 5 personal WhatsApp workflows for known contacts",
+   "subtitle": "Member Q&A",
+   "description": "Speak a prompt that asks Claude for five personal, caring WhatsApp workflows for close business contacts, then turn the best idea into Meta templates.",
+   "file": "L06_dictate-a-prompt-5-personal-whatsapp-workflows-f.mp4",
+   "thumbnail": "L06_thumb.jpg",
+   "duration": "5:44",
+   "duration_s": 343.7,
+   "source_in": "32:20",
+   "source_out": "38:23",
+   "key_points": [
+    "Tell Claude what is in your contact list",
+    "Ask it, as a business strategist, for a New Year roadmap",
+    "Keep the messages personal: empathy and care first",
+    "Pick one idea, write the messages, then make Meta templates",
+    "Review and correct each message before you approve it",
+    "Your contacts are a gold mine"
+   ]
+  },
+  {
+   "lesson": 7,
+   "title": "Download the Offer Poster skill from the LMS and add it to Claude",
+   "subtitle": "Member Q&A on an iPad",
+   "description": "Where to find the Offer Poster Engine skill in the community LMS (week 3, lesson 5 resources) and how to upload it in Claude as a plugin.",
+   "file": "L07_download-the-offer-poster-skill-from-the-lms-and.mp4",
+   "thumbnail": "L07_thumb.jpg",
+   "duration": "4:48",
+   "duration_s": 288.3,
+   "source_in": "38:25",
+   "source_out": "46:20",
+   "key_points": [
+    "Open the community LMS",
+    "Week 3 → Contacts, CRM, Instagram post → Lesson 5",
+    "Open Resources and download the skill file",
+    "Claude → Plugins → Upload plugin",
+    "Choose the file from your Downloads",
+    "Then create an offer for your other contacts"
+   ]
+  },
+  {
+   "lesson": 8,
+   "title": "Member Q&A: Claude's free limit, and connecting an existing domain",
+   "subtitle": "Domains and DNS",
+   "description": "Why a paid Claude plan matters for this work, and how to point a domain that already has a website at VimanaOS: the CNAME and A records, with Claude guiding each change.",
+   "file": "L08_member-q-a-claude-s-free-limit-and-connecting-an.mp4",
+   "thumbnail": "L08_thumb.jpg",
+   "duration": "4:54",
+   "duration_s": 294.2,
+   "source_in": "46:23",
+   "source_out": "51:40",
+   "key_points": [
+    "The free plan runs out fast: a paid plan gets the work done",
+    "Connecting a domain uses two records",
+    "An old website on the domain? Its records must be changed first",
+    "Show Claude a screenshot of your DNS page",
+    "Claude tells you which value to delete and which to add"
+   ]
+  },
+  {
+   "lesson": 9,
+   "title": "Proactive AI: let an assistant prepare the work before you ask",
+   "subtitle": "Next session and AI assistants",
+   "description": "The next session (AI video with your own face and voice), then the difference between reactive chatbots and a proactive assistant on your phone that prepares meetings, research and follow-ups.",
+   "file": "L09_proactive-ai-let-an-assistant-prepare-the-work-b.mp4",
+   "thumbnail": "L09_thumb.jpg",
+   "duration": "10:27",
+   "duration_s": 627.2,
+   "source_in": "51:41",
+   "source_out": "62:36",
+   "key_points": [
+    "Next session: AI video with your own face and voice",
+    "A proactive agent does the work before you ask",
+    "Example: meeting notes → research → a report ready for the client",
+    "Reactive: chat apps answer only when you ask",
+    "Proactive: the assistant watches and prepares for you",
+    "Use AI to grow revenue, not for things that don't matter",
+    "Install the app on your phone and log in with your Claude account"
+   ]
+  },
+  {
+   "lesson": 10,
+   "title": "Is it safe to give AI your data? And apps built by AI",
+   "subtitle": "Member question and wrap-up",
+   "description": "A member asks whether sharing personal data with AI is a risk, and whether apps built by AI are hard to fix later. How AI is changing work, where to draw the line on personal data, and the wrap-up.",
+   "file": "L10_is-it-safe-to-give-ai-your-data-and-apps-built-b.mp4",
+   "thumbnail": "L10_thumb.jpg",
+   "duration": "7:10",
+   "duration_s": 430.0,
+   "source_in": "62:36",
+   "source_out": "70:15",
+   "key_points": [
+    "Is giving AI more personal data a risk?",
+    "If AI builds my app, can I fix errors later?",
+    "Use AI fully for business, set limits for personal life",
+    "Keep personal WhatsApp, bank, email and logins away from AI",
+    "Business connectors are fine: they grow the business",
+    "Yes: apps built with AI are best fixed with AI too",
+    "Let's grow together"
+   ]
+  }
+ ]
+}

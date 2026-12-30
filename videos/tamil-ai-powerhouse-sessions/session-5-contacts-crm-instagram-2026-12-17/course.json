@@ -1,0 +1,317 @@
+{
+ "course": "Tamil AI Powerhouse · Session 5 · Contacts, CRM & Instagram Posters (17 Dec 2026)",
+ "source_video": "https://drive.google.com/file/d/1wi5ZeJNjdXljnkyZEyybCKOsceG0XLW6/view",
+ "lesson_count": 16,
+ "total_duration": "88:10",
+ "lessons": [
+  {
+   "lesson": 1,
+   "title": "Welcome: turn your phone contacts into customers",
+   "subtitle": "Session 5 opening",
+   "description": "Why your phone contacts are your first market, and what this session builds: contacts → CRM → offer posters → Instagram and WhatsApp.",
+   "file": "L01_welcome-turn-your-phone-contacts-into-customers.mp4",
+   "thumbnail": "L01_thumb.jpg",
+   "duration": "4:48",
+   "duration_s": 287.5,
+   "source_in": "0:21",
+   "source_out": "4:59",
+   "key_points": [
+    "Thousands of contacts on your phone, all mixed together",
+    "Today: split your contacts and load them into a CRM",
+    "CRM = Customer Relationship Management",
+    "Your first marketing: tell existing customers your offer",
+    "Part 2: Claude posts to your Instagram for you"
+   ]
+  },
+  {
+   "lesson": 2,
+   "title": "Export your phone contacts as a VCF file",
+   "subtitle": "Live on a phone screen",
+   "description": "Step by step on an Android phone: Contacts → Organize → Export to file, choosing the account, to get a .vcf file.",
+   "file": "L02_export-your-phone-contacts-as-a-vcf-file.mp4",
+   "thumbnail": "L02_thumb.jpg",
+   "duration": "5:10",
+   "duration_s": 309.5,
+   "source_in": "4:59",
+   "source_out": "11:00",
+   "key_points": [
+    "Open the Contacts app",
+    "Tap Organize, then scroll down",
+    "Tap Export to file",
+    "Pick your main account (and SIMs if needed), then Export",
+    "You get a .vcf file with all your contacts",
+    "Send the file to your computer by WhatsApp or email"
+   ]
+  },
+  {
+   "lesson": 3,
+   "title": "The 6-step implementation path",
+   "subtitle": "Where this fits",
+   "description": "The offer-poster idea, and the six steps every member completes: VimanaOS + Claude, website, landing page, domain, WhatsApp, welcome series.",
+   "file": "L03_the-6-step-implementation-path.mp4",
+   "thumbnail": "L03_thumb.jpg",
+   "duration": "3:17",
+   "duration_s": 196.7,
+   "source_in": "11:00",
+   "source_out": "14:07",
+   "key_points": [
+    "Professional posters for your business, made by Claude",
+    "1. Log in to VimanaOS and connect Claude",
+    "2–3. Build and upload your website and landing page",
+    "4. Buy your domain and connect it",
+    "5–6. Connect WhatsApp, then launch your welcome series",
+    "Stuck? Bring it to the weekly Q&A"
+   ]
+  },
+  {
+   "lesson": 4,
+   "title": "Upload your contacts to Claude and sort them",
+   "subtitle": "Live in Claude",
+   "description": "Upload the .vcf file into a Claude project, see what it holds, and ask Claude to separate business, family and community contacts.",
+   "file": "L04_upload-your-contacts-to-claude-and-sort-them.mp4",
+   "thumbnail": "L04_thumb.jpg",
+   "duration": "5:40",
+   "duration_s": 340.3,
+   "source_in": "14:07",
+   "source_out": "21:00",
+   "key_points": [
+    "Claude → new project → upload the .vcf file",
+    "Claude first reads the file and asks what you want to do",
+    "Speak your prompts with Wispr Flow",
+    "One list holds business, personal and corporate numbers",
+    "Ask Claude to split family, business and community contacts"
+   ]
+  },
+  {
+   "lesson": 5,
+   "title": "Add the Offer Poster Engine skill to Claude",
+   "subtitle": "Install a skill",
+   "description": "Download the Offer Poster Engine skill from the community resources and upload it in Claude: Plugins → Add → Skills → Upload.",
+   "file": "L05_add-the-offer-poster-engine-skill-to-claude.mp4",
+   "thumbnail": "L05_thumb.jpg",
+   "duration": "2:59",
+   "duration_s": 179.3,
+   "source_in": "21:00",
+   "source_out": "23:52",
+   "key_points": [
+    "The Offer Poster Engine skill",
+    "Download the skill file from the resources",
+    "Claude → Plugins → Add",
+    "Skills → Upload → pick the file",
+    "Skill uploaded: a very simple step"
+   ]
+  },
+  {
+   "lesson": 6,
+   "title": "The prompt: a contact group and a New Year CRM pipeline",
+   "subtitle": "Prompt bank",
+   "description": "The two-step prompt: create a business contact group in VimanaOS, then a CRM pipeline with stages for a New Year campaign.",
+   "file": "L06_the-prompt-a-contact-group-and-a-new-year-crm-pi.mp4",
+   "thumbnail": "L06_thumb.jpg",
+   "duration": "2:55",
+   "duration_s": 175.1,
+   "source_in": "23:52",
+   "source_out": "28:10",
+   "key_points": [
+    "All prompts are in the shared Google Doc",
+    "Step 1: create a Business Contacts group in VimanaOS",
+    "Step 2: create a CRM pipeline with stages",
+    "Use it for a New Year campaign to all your contacts",
+    "Copy the prompt from the document and paste it"
+   ]
+  },
+  {
+   "lesson": 7,
+   "title": "Recap: the steps so far, and why existing customers buy first",
+   "subtitle": "Step by step",
+   "description": "A recap of export → upload → split → CRM → WhatsApp outreach, and why selling to people who already know you is easiest.",
+   "file": "L07_recap-the-steps-so-far-and-why-existing-customer.mp4",
+   "thumbnail": "L07_thumb.jpg",
+   "duration": "2:58",
+   "duration_s": 177.6,
+   "source_in": "28:10",
+   "source_out": "31:00",
+   "key_points": [
+    "1. Export the .vcf file from your phone",
+    "2. Upload it to Claude and split the contacts",
+    "3. Load them into VimanaOS and reach them on WhatsApp",
+    "People who already know you buy more easily",
+    "Example: a shop sends existing customers a New Year coupon"
+   ]
+  },
+  {
+   "lesson": 8,
+   "title": "AI scam awareness: fake video calls and fake documents",
+   "subtitle": "Protect your family",
+   "description": "New AI tools can copy a face and voice on a video call or fake a document. Be alert, and warn your family.",
+   "file": "L08_ai-scam-awareness-fake-video-calls-and-fake-docu.mp4",
+   "thumbnail": "L08_thumb.jpg",
+   "duration": "7:57",
+   "duration_s": 476.7,
+   "source_in": "31:00",
+   "source_out": "39:00",
+   "key_points": [
+    "Most important: awareness",
+    "Scammers can fake a known face and voice on a video call",
+    "Be cautious with urgent calls asking for money",
+    "Documents can now be faked too",
+    "Tell your family about this"
+   ]
+  },
+  {
+   "lesson": 9,
+   "title": "Live: connect Instagram to VimanaOS",
+   "subtitle": "A member connects on screen",
+   "description": "Members connect their Instagram account in VimanaOS: Settings → App Store → Social media, log in with Facebook, and choose the page.",
+   "file": "L09_live-connect-instagram-to-vimanaos.mp4",
+   "thumbnail": "L09_thumb.jpg",
+   "duration": "7:17",
+   "duration_s": 436.9,
+   "source_in": "39:00",
+   "source_out": "48:25",
+   "key_points": [
+    "Open Instagram and VimanaOS side by side",
+    "VimanaOS → Settings → App Store",
+    "Social media → connect Instagram",
+    "Log in with Facebook",
+    "Choose 'Opt in to current page only', then Continue",
+    "Connected: the Meta connector is live"
+   ]
+  },
+  {
+   "lesson": 10,
+   "title": "Why post every day: AI search and NAP",
+   "subtitle": "Name, address, phone number",
+   "description": "People now ask ChatGPT, Perplexity, Claude and Gemini for local businesses. Daily posts with consistent name, address and phone help AI find you.",
+   "file": "L10_why-post-every-day-ai-search-and-nap.mp4",
+   "thumbnail": "L10_thumb.jpg",
+   "duration": "4:48",
+   "duration_s": 288.3,
+   "source_in": "48:25",
+   "source_out": "53:10",
+   "key_points": [
+    "People search on AI tools, not just Google",
+    "ChatGPT, Perplexity, Claude and Gemini read social media",
+    "NAP: name, address, phone number",
+    "Keep your NAP the same everywhere online",
+    "Consistent posts bring organic enquiries"
+   ]
+  },
+  {
+   "lesson": 11,
+   "title": "Live: create a New Year offer poster and post it to Instagram",
+   "subtitle": "The skill in action",
+   "description": "Call the Offer Poster Engine skill, answer its questions about your offer, ask for English copy, approve the poster and post it to Instagram through VimanaOS.",
+   "file": "L11_live-create-a-new-year-offer-poster-and-post-it-.mp4",
+   "thumbnail": "L11_thumb.jpg",
+   "duration": "10:46",
+   "duration_s": 645.5,
+   "source_in": "53:10",
+   "source_out": "64:40",
+   "key_points": [
+    "New chat → type / and pick Offer Poster Engine",
+    "Use the prompts from the prompt bank",
+    "The skill builds the offer first: dream outcome, audience, bonuses",
+    "Use your photo and logo from memory",
+    "Ask: I need it in English, for my clients",
+    "Approve, then it uploads to VimanaOS and posts to Instagram",
+    "Posted to Instagram in about 36 seconds"
+   ]
+  },
+  {
+   "lesson": 12,
+   "title": "Bulk outreach: contacts into the CRM, replies tracked",
+   "subtitle": "Campaign set-up",
+   "description": "Upload business contacts into the VimanaOS CRM for a New Year campaign and track each one: not contacted, replied, call booked, not interested.",
+   "file": "L12_bulk-outreach-contacts-into-the-crm-replies-trac.mp4",
+   "thumbnail": "L12_thumb.jpg",
+   "duration": "3:50",
+   "duration_s": 230.2,
+   "source_in": "64:40",
+   "source_out": "68:34",
+   "key_points": [
+    "Ready? Type R in the chat",
+    "Upload your contacts to the VimanaOS CRM",
+    "Create a New Year campaign",
+    "Track each contact: not contacted → replied → call booked",
+    "The prompt is in the prompt bank"
+   ]
+  },
+  {
+   "lesson": 13,
+   "title": "WhatsApp templates: start small and add a call button",
+   "subtitle": "Avoid getting blocked",
+   "description": "Create a WhatsApp template from your poster and offer, wait for approval, send to 10 then 20 contacts first, and add a Call button.",
+   "file": "L13_whatsapp-templates-start-small-and-add-a-call-bu.mp4",
+   "thumbnail": "L13_thumb.jpg",
+   "duration": "9:03",
+   "duration_s": 542.7,
+   "source_in": "69:00",
+   "source_out": "78:10",
+   "key_points": [
+    "Poster + WhatsApp template from the same offer",
+    "Template approval takes about 3 to 6 hours",
+    "Send to 10 contacts first, then 20, then more",
+    "Thousands at once can get your number blocked",
+    "Start with a conversation starter: a poster and New Year wishes",
+    "Add a Call button to the template"
+   ]
+  },
+  {
+   "lesson": 14,
+   "title": "Review: the poster, the template and the CRM pipeline",
+   "subtitle": "What Claude built",
+   "description": "Look at what Claude created: the community poster, the WhatsApp template waiting for approval, and the CRM with its campaign stages.",
+   "file": "L14_review-the-poster-the-template-and-the-crm-pipel.mp4",
+   "thumbnail": "L14_thumb.jpg",
+   "duration": "5:03",
+   "duration_s": 303.3,
+   "source_in": "78:10",
+   "source_out": "83:13",
+   "key_points": [
+    "Poster ready for the community campaign",
+    "Template created: now wait for approval",
+    "Flow: export → Claude → VimanaOS → poster → template",
+    "Say yes: a contact group and CRM are created",
+    "Different stages for your New Year wishes campaign"
+   ]
+  },
+  {
+   "lesson": 15,
+   "title": "Every channel, and AI agents: member Q&A",
+   "subtitle": "WhatsApp, Instagram, LinkedIn, email",
+   "description": "Reaching clients on WhatsApp, Instagram, LinkedIn and email, the AI agents already built, and members' questions about automatic posting.",
+   "file": "L15_every-channel-and-ai-agents-member-q-a.mp4",
+   "thumbnail": "L15_thumb.jpg",
+   "duration": "6:57",
+   "duration_s": 417.3,
+   "source_in": "83:13",
+   "source_out": "90:40",
+   "key_points": [
+    "One message across WhatsApp, Instagram, LinkedIn and email",
+    "AI agents: covered in future sessions",
+    "Agents built so far: WhatsApp, Instagram, website, landing page",
+    "Does automatic posting cost more?",
+    "Keep your NAP correct in every caption"
+   ]
+  },
+  {
+   "lesson": 16,
+   "title": "Wrap-up: next session, referrals and your review",
+   "subtitle": "Session 5 close",
+   "description": "What's next (AI video editing and voice), a request to share the community and send a video review, and what AI makes possible.",
+   "file": "L16_wrap-up-next-session-referrals-and-your-review.mp4",
+   "thumbnail": "L16_thumb.jpg",
+   "duration": "4:43",
+   "duration_s": 283.2,
+   "source_in": "90:40",
+   "source_out": "95:18",
+   "key_points": [
+    "Next session: AI video editing, voice and background noise",
+    "Share the community with friends and business owners",
+    "Send a short video review",
+    "AI is powerful: build it, implement it"
+   ]
+  }
+ ]
+}

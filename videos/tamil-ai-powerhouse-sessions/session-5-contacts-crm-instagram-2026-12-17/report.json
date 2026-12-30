@@ -1,0 +1,25 @@
+{
+ "session": "Session 5",
+ "recording": "Zoom recording of the Tamil AI Powerhouse session on 17 Dec 2026 (95:18, 2406×1200). Prabhuraj shows members how to turn their phone contacts into customers: export contacts as a VCF file, sort them in Claude, build a New Year CRM pipeline, add the Offer Poster Engine skill, connect Instagram to VimanaOS and post an offer poster live, then bulk outreach and WhatsApp templates, an AI-scam awareness segment and member Q&A.",
+ "cuts": [
+  "0:00–0:21 waiting for members to join.",
+  "5:14–5:56 a gap while the phone screen was being connected.",
+  "19:43–20:45 waiting for a document to load.",
+  "26:17–27:41 a 'type R in the chat' roll-call stretch.",
+  "44:12–44:50 the moment members were logging in (login screens).",
+  "68:34–69:00 a closing 'thank you' and pause between topics.",
+  "86:33–87:06 a stretch of numbers being read out with no teaching.",
+  "Silences longer than 1 second inside every lesson, shortened so the pace never drags."
+ ],
+ "privacy": [
+  "Blurred: the host's own email addresses, SIM numbers and favourite-contacts list (family names, photo) on the phone screen (L02); two on-screen lists of customer phone numbers (L05, L06); a one-time login code in a browser tab, a client's email in a Chrome history dropdown, and a WhatsApp business number (L09).",
+  "Left visible on purpose: the 'WhatsApp 2027 → 86818 61790' call-to-action on the host's own New Year offer poster (L11, L14), which is public marketing copy.",
+  "Found with an OCR scan of every 2 seconds of the recording plus manual checks; the finished lessons were scanned again every 1.5 s to check that none is readable."
+ ],
+ "notes": [
+  "Filed as Session 5, the fifth recorded session in this course.",
+  "Offer posters show real offer prices as designed by the host; no callouts sit on prices, results or CTA lines.",
+  "No word-for-word subtitles: the speech is mixed Tamil and English, and machine transcripts of it are too unreliable to put on screen. Callouts carry the key points instead.",
+  "L08 and L13 are encoded at CRF 30 (-tune stillimage) to stay under the Vault's 100 MB video limit; on-screen text stays sharp."
+ ]
+}

@@ -1,0 +1,241 @@
+{
+ "1": {
+  "n": 1,
+  "title": "Why every business needs a content machine",
+  "description": "What this session builds: image, carousel and video content made with AI and posted to Instagram. What views to really expect for a business, and why money, time and effort are the real cost of content.",
+  "file": "L01_why-every-business-needs-a-content-machine.mp4",
+  "thumbnail": "L01_thumb.jpg",
+  "duration_s": 392.7,
+  "source_in": 23,
+  "source_out": 400,
+  "removed_s": 6.1,
+  "callouts": [
+   "Today: image, carousel and video content",
+   "The content machine we build",
+   "One pipeline: chat \u2192 Google Flow \u2192 edit \u2192 post",
+   "Dance reels can hit a million views",
+   "How many views does a business video get?",
+   "Average: about 1,000 views for a business video",
+   "Content costs money, time and effort"
+  ]
+ },
+ "2": {
+  "n": 2,
+  "title": "Your experience is a digital asset: e-books, franchise, distribution",
+  "description": "Set a simple follower target, document 20+ years of business experience as a digital asset, sell it as an e-book or franchise, and build your own distribution so the business sustains itself.",
+  "file": "L02_your-experience-is-a-digital-asset-e-books-franc.mp4",
+  "thumbnail": "L02_thumb.jpg",
+  "duration_s": 429.3,
+  "source_in": 400,
+  "source_out": 812,
+  "removed_s": 4.5,
+  "callouts": [
+   "Start with a very simple target",
+   "Your 25\u201340 years in business is a digital asset",
+   "Your name is already in customers' minds: now make it digital",
+   "Example: a jewellery business opens an e-com store",
+   "Why does a new online store not sell?",
+   "Nobody sees it: it needs content and advertising",
+   "20 years of experience \u2192 an e-book of your process",
+   "Then scale it: franchise the system",
+   "Build your distribution mechanism",
+   "This community helps you do it with less money and time",
+   "Whoever owns distribution wins"
+  ]
+ },
+ "3": {
+  "n": 3,
+  "title": "Create your AI avatar in the Google Flow app",
+  "description": "Hands-on: install the Google Flow app, open your profile, choose Create avatar, record a selfie video turning your head, read the numbers aloud for your voice, and wait for the avatar to be ready.",
+  "file": "L03_create-your-ai-avatar-in-the-google-flow-app.mp4",
+  "thumbnail": "L03_thumb.jpg",
+  "duration_s": 360.6,
+  "source_in": 812,
+  "source_out": 1778,
+  "removed_s": 627.2,
+  "callouts": [
+   "Today you create your own face and voice",
+   "Make your AI avatar",
+   "Tap your profile in the top-right corner",
+   "Choose Create avatar \u2192 Get started",
+   "Allow camera access, then fit your face in the circle",
+   "Turn your head slowly left, then back to the centre",
+   "Read each number out loud: this records your voice",
+   "Didn't work? Try again: look at the camera, speak clearly in English",
+   "Uploading: it takes a few moments",
+   "Avatar ready: type @me in any Flow prompt to use it",
+   "1,050 Google Flow credits to make your videos"
+  ]
+ },
+ "4": {
+  "n": 4,
+  "title": "Log in to Flow on your laptop and download the two skills",
+  "description": "Why the work moves to a laptop, logging in to Google Flow in Chrome with the same account, an example avatar video, and where to download the Animated Reels Editor and Google Flow Viral Scripts skills.",
+  "file": "L04_log-in-to-flow-on-your-laptop-and-download-the-t.mp4",
+  "thumbnail": "L04_thumb.jpg",
+  "duration_s": 309.1,
+  "source_in": 1779,
+  "source_out": 2128,
+  "removed_s": 61.7,
+  "callouts": [
+   "With Claude in control, effort drops and quality goes up",
+   "On your laptop: open Chrome \u2192 Google Flow \u2192 log in",
+   "Example: a reel made with the AI avatar",
+   "Recording \u2192 Resources section \u2192 the skills",
+   "Skill 1: Animated Reels Editor"
+  ]
+ },
+ "5": {
+  "n": 5,
+  "title": "Install Claude in Chrome",
+  "description": "Keep only a few tabs open, add Claude in Chrome from claude.com, accept the permissions, and get a paid plan with a GST invoice for billing.",
+  "file": "L05_install-claude-in-chrome.mp4",
+  "thumbnail": "L05_thumb.jpg",
+  "duration_s": 388.2,
+  "source_in": 2128,
+  "source_out": 2990,
+  "removed_s": 495.6,
+  "callouts": [
+   "Pin the tabs you need and close the rest",
+   "Install Claude in Chrome",
+   "28 million people already use it",
+   "Open Google Flow with your avatar, then a new tab for Claude",
+   "Claude in Chrome needs a paid plan",
+   "Add your GST details to get a GST invoice"
+  ]
+ },
+ "6": {
+  "n": 6,
+  "title": "Member Q&A: can I use Claude in Chrome on an iPad?",
+  "description": "A member tries the extension on an iPad. The answer: use a laptop or desktop for Claude in Chrome; the iPad browser does not take the extension.",
+  "file": "L06_member-q-a-can-i-use-claude-in-chrome-on-an-ipad.mp4",
+  "thumbnail": "L06_thumb.jpg",
+  "duration_s": 290.0,
+  "source_in": 3300,
+  "source_out": 3640,
+  "removed_s": 59.8,
+  "callouts": [
+   "Can I add Claude in Chrome on an iPad?",
+   "Chrome \u2192 three dots \u2192 Extensions",
+   "No extension on iPad: use a laptop or desktop",
+   "You need a Claude subscription for this"
+  ]
+ },
+ "7": {
+  "n": 7,
+  "title": "Set up a Claude Project as your project coordinator",
+  "description": "Focus on one window, create a project called Video Engine AI, and use it like a head office: each thread is a parallel task the coordinator keeps track of.",
+  "file": "L07_set-up-a-claude-project-as-your-project-coordina.mp4",
+  "thumbnail": "L07_thumb.jpg",
+  "duration_s": 441.1,
+  "source_in": 3688,
+  "source_out": 4158,
+  "removed_s": 50.7,
+  "callouts": [
+   "The setup is done. Now the magic starts",
+   "Open one tab, at most three or four",
+   "Claude \u2192 Projects \u2192 New project \u2192 'Video Engine AI'",
+   "Project coordinator: the next level everyone should learn",
+   "The project is your head office",
+   "Type your task in the box: that starts a thread",
+   "How a project coordinator works",
+   "Two videos = two threads, running side by side",
+   "Ask the project chat for the status of every thread"
+  ]
+ },
+ "8": {
+  "n": 8,
+  "title": "Upload the two skills as plugins",
+  "description": "Open Explore \u2192 plugins, unzip the downloaded file, and upload both skills: one writes Instagram scripts from your business details, the other edits the video with animation.",
+  "file": "L08_upload-the-two-skills-as-plugins.mp4",
+  "thumbnail": "L08_thumb.jpg",
+  "duration_s": 284.4,
+  "source_in": 4158,
+  "source_out": 4600,
+  "removed_s": 179.4,
+  "callouts": [
+   "Claude \u2192 Explore \u2192 Plugins",
+   "Upload plugin \u2192 choose the skill file",
+   "Unzip the downloaded file first",
+   "Upload both skills",
+   "Skill 1 writes Instagram scripts from your business"
+  ]
+ },
+ "9": {
+  "n": 9,
+  "title": "Write 2 Instagram viral scripts for your business",
+  "description": "Call the skill with a slash, type one simple prompt, answer Claude's questions about your business (dictating is fine), and review the scripts. Make one project per business.",
+  "file": "L09_write-2-instagram-viral-scripts-for-your-busines.mp4",
+  "thumbnail": "L09_thumb.jpg",
+  "duration_s": 761.9,
+  "source_in": 4600,
+  "source_out": 5578,
+  "removed_s": 237.8,
+  "callouts": [
+   "In your project, type / to call the skills",
+   "Pick: Google Flow Viral Scripts",
+   "Prompt: Create 2 Instagram viral scripts for my business",
+   "Claude asks about your business: what, where, what price",
+   "Dictate the answers with the mic",
+   "Example: a printing shop: A4 laser prints, colleges, offices",
+   "Review the script before you use it",
+   "Create a separate project for each business"
+  ]
+ },
+ "10": {
+  "n": 10,
+  "title": "From script to finished video with Claude in Chrome",
+  "description": "Paste the script into Claude in Chrome and let it drive Google Flow: check login and credits, generate the clips, download them, edit with animation, text and sound, and deliver the final video.",
+  "file": "L10_from-script-to-finished-video-with-claude-in-chr.mp4",
+  "thumbnail": "L10_thumb.jpg",
+  "duration_s": 595.9,
+  "source_in": 5578,
+  "source_out": 6240,
+  "removed_s": 87.9,
+  "callouts": [
+   "Paste the script into Claude in Chrome",
+   "Solve the blockers first, then the magic runs",
+   "What Claude in Chrome does",
+   "Version 1: your avatar speaks your business",
+   "The editor skill is like hiring an editor",
+   "What we did today"
+  ]
+ },
+ "11": {
+  "n": 11,
+  "title": "Member demos: new businesses, YouTube and scheduling",
+  "description": "Members run the same flow for a borewell service and other businesses, the difference between YouTube Shorts, Instagram Reels and long-form, and scheduling 30 days of content.",
+  "file": "L11_member-demos-new-businesses-youtube-and-scheduli.mp4",
+  "thumbnail": "L11_thumb.jpg",
+  "duration_s": 523.7,
+  "source_in": 6240,
+  "source_out": 7020,
+  "removed_s": 266.0,
+  "callouts": [
+   "Same flow for a new business",
+   "Search your business so Claude has real details",
+   "YouTube Shorts vs Instagram Reels vs long-form",
+   "Schedule the next 30 pieces of content"
+  ]
+ },
+ "12": {
+  "n": 12,
+  "title": "Score the script, auto-edit the reel, plan Version 2",
+  "description": "The skill rates the script (hook, virality, business fit), the animated editor runs the edit, and ideas for Version 2: location videos for a college printing shop. Wrap-up and next steps.",
+  "file": "L12_score-the-script-auto-edit-the-reel-plan-version.mp4",
+  "thumbnail": "L12_thumb.jpg",
+  "duration_s": 1054.9,
+  "source_in": 7020,
+  "source_out": 8144,
+  "removed_s": 90.8,
+  "callouts": [
+   "Script score: Hook 8/10 \u00b7 Virality 9/10 \u00b7 Business 9/10",
+   "Select the Animated Video Editor and press Enter",
+   "Claude opens Flow and works tab by tab",
+   "Version 1 of the video is ready",
+   "Version 2: local, specific videos",
+   "Be consistent: that is how the views come",
+   "Let's grow together"
+  ]
+ }
+}

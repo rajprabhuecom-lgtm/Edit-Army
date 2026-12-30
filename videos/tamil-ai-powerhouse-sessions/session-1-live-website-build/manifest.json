@@ -1,0 +1,278 @@
+{
+ "1": {
+  "n": 1,
+  "title": "Welcome: tonight you build your website live",
+  "description": "What tonight's live build covers, how to join, and why AI needs a body.",
+  "file": "L01_welcome-tonight-you-build-your-website-live.mp4",
+  "thumbnail": "L01_thumb.jpg",
+  "duration_s": 370.4,
+  "source_in": 52.5,
+  "source_out": 420,
+  "removed_s": 6.8,
+  "callouts": [
+   "Tonight: set up your AI agent, connect Claude, build your website",
+   "Keep your camera ON: treat it like a face-to-face class",
+   "AI is the super brain. VimanaOS is its body."
+  ]
+ },
+ "2": {
+  "n": 2,
+  "title": "The 5 core values of the Tamil AI Powerhouse community",
+  "description": "The five habits every member works by: learn daily, think long-term, implement fast, stay feedback-driven, design your habits.",
+  "file": "L02_the-5-core-values-of-the-tamil-ai-powerhouse-com.mp4",
+  "thumbnail": "L02_thumb.jpg",
+  "duration_s": 372.5,
+  "source_in": 420,
+  "source_out": 786,
+  "removed_s": 3.3,
+  "callouts": [
+   "Core value 1: Lifelong learner",
+   "Core value 2: Long-term thinking",
+   "Core value 3: Fast implementer",
+   "Core value 4: Feedback driven",
+   "Core value 5: Design your habits"
+  ]
+ },
+ "3": {
+  "n": 3,
+  "title": "Website or landing page? Raja's story + real business examples",
+  "description": "Why a business owner like Raja waited weeks for no leads, and when to build a website vs a landing page, with examples.",
+  "file": "L03_website-or-landing-page-raja-s-story-real-busine.mp4",
+  "thumbnail": "L03_thumb.jpg",
+  "duration_s": 403.9,
+  "source_in": 786,
+  "source_out": 1183,
+  "removed_s": 2.9,
+  "callouts": [
+   "Meet Raja: he waited weeks, paid a big bill, got no leads",
+   "Landing page = 1 product \u00b7 1 offer \u00b7 1 target audience",
+   "Website = the whole shop. Landing page = one shop window.",
+   "Example: a landing page for wedding photo gifts",
+   "Example: a monthly cleaning-products combo on one landing page"
+  ]
+ },
+ "4": {
+  "n": 4,
+  "title": "The old way vs the AI way: 6 steps to a live business",
+  "description": "Why the agency way is slow, how skills change building with AI, and the 6 steps we follow tonight.",
+  "file": "L04_the-old-way-vs-the-ai-way-6-steps-to-a-live-busi.mp4",
+  "thumbnail": "L04_thumb.jpg",
+  "duration_s": 240.5,
+  "source_in": 1183,
+  "source_out": 1418,
+  "removed_s": 4.2,
+  "callouts": [
+   "Old way: agency, designer, developer, weeks of waiting",
+   "New way: build AI agents with skills",
+   "Open software \u2192 connect Claude \u2192 project + 2 skills"
+  ]
+ },
+ "5": {
+  "n": 5,
+  "title": "Step 1: Create your VimanaOS connector key",
+  "description": "Create the MCP connection in VimanaOS that lets Claude work inside your account, and save its URL safely.",
+  "file": "L05_step-1-create-your-vimanaos-connector-key.mp4",
+  "thumbnail": "L05_thumb.jpg",
+  "duration_s": 487.9,
+  "source_in": 2047,
+  "source_out": 2636,
+  "removed_s": 110.9,
+  "callouts": [
+   "Use the Claude desktop app, not just the browser",
+   "VimanaOS \u2192 Settings \u2192 App Store",
+   "Scroll to MCP Connections \u2192 Setup \u2192 Create key",
+   "Connection name: yourname_primary",
+   "Access: Read & Write \u00b7 Expiry: Never",
+   "Create connection \u2192 Copy connection URL",
+   "Paste the URL in a Google Doc and save it"
+  ]
+ },
+ "6": {
+  "n": 6,
+  "title": "Step 2: Add the VimanaOS connector inside Claude",
+  "description": "Paste your connection URL into Claude as a custom connector so Claude can build and publish in VimanaOS.",
+  "file": "L06_step-2-add-the-vimanaos-connector-inside-claude.mp4",
+  "thumbnail": "L06_thumb.jpg",
+  "duration_s": 235.3,
+  "source_in": 2892,
+  "source_out": 3125,
+  "removed_s": 7.4,
+  "callouts": [
+   "Claude \u2192 left side \u2192 Plugins",
+   "Add \u2192 Add custom connector \u2192 paste the URL",
+   "Give it a name \u2192 Connect",
+   "Your VimanaOS account is now connected to Claude",
+   "Can I switch to another Claude account later?"
+  ]
+ },
+ "7": {
+  "n": 7,
+  "title": "Step 3: Install the 2 skills: Website Builder Pro & Landing Page Builder Pro",
+  "description": "Download the two skills and upload them into Claude as plugins.",
+  "file": "L07_step-3-install-the-2-skills-website-builder-pro-.mp4",
+  "thumbnail": "L07_thumb.jpg",
+  "duration_s": 366.5,
+  "source_in": 3125,
+  "source_out": 3596,
+  "removed_s": 114.2,
+  "callouts": [
+   "Two skills: Website Builder Pro + Landing Page Builder Pro",
+   "Claude \u2192 Plugins \u2192 Add \u2192 Upload plugin",
+   "Drag & drop both skill files \u2192 Upload"
+  ]
+ },
+ "8": {
+  "n": 8,
+  "title": "Step 4: Create a Claude Project: instructions, context, memory, schedule",
+  "description": "Set up a Claude Project for your business and what each of its four parts is for.",
+  "file": "L08_step-4-create-a-claude-project-instructions-cont.mp4",
+  "thumbnail": "L08_thumb.jpg",
+  "duration_s": 535.8,
+  "source_in": 3596,
+  "source_out": 4160,
+  "removed_s": 37.9,
+  "callouts": [
+   "Projects \u2192 New project",
+   "Name it: <My Business> \u2013 Website & Landing Page Builder",
+   "Instructions: tell Claude how your business works",
+   "Context: files Claude always refers to",
+   "Memory: your documents, collections and past work",
+   "Schedule: tasks Claude runs for you every day"
+  ]
+ },
+ "9": {
+  "n": 9,
+  "title": "How the skill works: a web agency in 7 stages",
+  "description": "The seven stages the website skill follows, and why nothing goes live without your yes.",
+  "file": "L09_how-the-skill-works-a-web-agency-in-7-stages.mp4",
+  "thumbnail": "L09_thumb.jpg",
+  "duration_s": 190.1,
+  "source_in": 4214,
+  "source_out": 4400,
+  "removed_s": 5.6,
+  "callouts": [
+   "Discover \u2192 Style \u2192 Plan \u2192 Build \u2192 Capture \u2192 Publish \u2192 Domain",
+   "Nothing goes live without your yes"
+  ]
+ },
+ "10": {
+  "n": 10,
+  "title": "Live build 1: brief Claude with your site, competitor and goal",
+  "description": "Start the website skill and give Claude your business, your current site and a competitor site you like.",
+  "file": "L10_live-build-1-brief-claude-with-your-site-competi.mp4",
+  "thumbnail": "L10_thumb.jpg",
+  "duration_s": 346.4,
+  "source_in": 4440,
+  "source_out": 4913,
+  "removed_s": 136.3,
+  "callouts": [
+   "Type / and pick website-builder-pro",
+   "Prompt: Create website for <your business>",
+   "Add your previous website + a competitor website you like"
+  ]
+ },
+ "11": {
+  "n": 11,
+  "title": "Live build 2: answer Claude's questions and start the build",
+  "description": "Claude reviews weak spots, asks about style and details, takes your photo and logo, then plans and builds the pages.",
+  "file": "L11_live-build-2-answer-claude-s-questions-and-start.mp4",
+  "thumbnail": "L11_thumb.jpg",
+  "duration_s": 460.9,
+  "source_in": 4913,
+  "source_out": 5402,
+  "removed_s": 37.9,
+  "callouts": [
+   "Claude finds your current site's weak spots first",
+   "Talk instead of typing with a voice-typing app",
+   "Attach your photo and logo: + \u2192 Add files",
+   "Claude plans the pages, drafts them, then runs its own QA check"
+  ]
+ },
+ "12": {
+  "n": 12,
+  "title": "Live build 3: a landing page for a wedding photo frame business",
+  "description": "A member's real business becomes a landing page: action, audience, brand details and a build, live.",
+  "file": "L12_live-build-3-a-landing-page-for-a-wedding-photo-.mp4",
+  "thumbnail": "L12_thumb.jpg",
+  "duration_s": 647.0,
+  "source_in": 5402,
+  "source_out": 6099,
+  "removed_s": 59.8,
+  "callouts": [
+   "Same project \u2192 new chat \u2192 landing-page-builder-pro",
+   "Prompt: Create landing page for photo frames for wedding gifts",
+   "Pick the action: inquiry form + WhatsApp",
+   "Round 2: brand, location, products, what makes you different",
+   "Speak in Tamil or English: Claude understands both",
+   "No invented prices: 'Price on WhatsApp'",
+   "Happy with the plan? Say: Yes, build it"
+  ]
+ },
+ "13": {
+  "n": 13,
+  "title": "Tour of VimanaOS: leads, pipelines, automations, AI suite, payments",
+  "description": "A walkthrough of what VimanaOS runs for your business once your site is live.",
+  "file": "L13_tour-of-vimanaos-leads-pipelines-automations-ai-.mp4",
+  "thumbnail": "L13_thumb.jpg",
+  "duration_s": 867.3,
+  "source_in": 6099,
+  "source_out": 6988,
+  "removed_s": 31.4,
+  "callouts": [
+   "Lead generation: forms, chat widget, funnels",
+   "Lead management: separate pipelines per business",
+   "Automations: WhatsApp, chat flows, Instagram",
+   "AI suite: your business brain + AI staff",
+   "Finance: connect Razorpay for online payments"
+  ]
+ },
+ "14": {
+  "n": 14,
+  "title": "Test, publish and check your landing page + AI chat agent",
+  "description": "Let Claude test the buttons and form, fix errors, publish, and check the result on every device.",
+  "file": "L14_test-publish-and-check-your-landing-page-ai-chat.mp4",
+  "thumbnail": "L14_thumb.jpg",
+  "duration_s": 489.2,
+  "source_in": 6988,
+  "source_out": 7488,
+  "removed_s": 20.5,
+  "callouts": [
+   "Ask Claude to run Q&A: test the form and buttons",
+   "Hit an error? Tell Claude. It fixes and re-tests.",
+   "Publish \u2192 open the preview link",
+   "The AI chat agent answers visitors on your site",
+   "Check it on mobile, laptop and the AI agent"
+  ]
+ },
+ "15": {
+  "n": 15,
+  "title": "Ideas are useless: your 24-hour challenge & what's next",
+  "description": "One product, one landing page; the three things to do within 24 hours; and what the next session covers.",
+  "file": "L15_ideas-are-useless-your-24-hour-challenge-what-s-.mp4",
+  "thumbnail": "L15_thumb.jpg",
+  "duration_s": 229.7,
+  "source_in": 7488,
+  "source_out": 7708,
+  "removed_s": 0.0,
+  "callouts": [
+   "Ideas are useless. Implementation is everything.",
+   "One product \u2192 one landing page \u2192 share on WhatsApp status & Instagram",
+   "Within 24 hours: publish both \u00b7 share your link \u00b7 feed the brain",
+   "Next session: your leads come in, and AI follows them up"
+  ]
+ },
+ "16": {
+  "n": 16,
+  "title": "Member Q&A: feedback, competitors & getting started",
+  "description": "Members share how the session went and ask how to go further.",
+  "file": "L16_member-q-a-feedback-competitors-getting-started.mp4",
+  "thumbnail": "L16_thumb.jpg",
+  "duration_s": 507.6,
+  "source_in": 7708,
+  "source_out": 8258,
+  "removed_s": 52.1,
+  "callouts": [
+   "How do I study my competitors?"
+  ]
+ }
+}
