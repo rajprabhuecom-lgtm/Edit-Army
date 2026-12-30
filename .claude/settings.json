@@ -9,7 +9,9 @@
       "mcp__Prabhuraj_MCP__nova_load_pack",
       "mcp__Prabhuraj_MCP__nova_run_read",
       "mcp__Prabhuraj_MCP__nova_run_write",
-      "Bash(curl -sS -X PUT https://myappzbackend.com/functions/v1/mcp-staged-upload:*)"
+      "mcp__Prabhuraj_MCP__ops_create_vault_folder",
+      "mcp__Prabhuraj_MCP__ops_update_vault_file",
+      "Bash(curl -sS -X PUT:*)"
     ]
   }
 }
