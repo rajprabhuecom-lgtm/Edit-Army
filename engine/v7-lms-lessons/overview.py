@@ -39,7 +39,10 @@ slides.append(({'mode': 'bullets', 'kick': 'HOW EVERY LESSON IS BUILT', 'title':
     'Black margins cropped away (never a face-only zoom); logo and lesson title on a top bar',
     'Pauses longer than 1 second trimmed; voice levelled to −16 LUFS',
     'Callouts pop up for each key point, step, tip and member question',
-    '"Lesson complete" card that names the next lesson']}, 9))
+    '"Lesson complete" card that names the next lesson']
+    + (['New: an animated "What you\'ll learn" card at the start and a "Key takeaways" recap at the end',
+        'New: animated step-by-step diagrams wherever a process is taught']
+       if any(L.get('learn') for L in P['lessons']) else [])}, 9))
 cuts = [e(c) for c in R.get('cuts', [])]
 for i in range(0, len(cuts), 6):
     slides.append(({'mode': 'bullets', 'kick': 'WHAT WAS CUT', 'title': 'Removed so the lessons stay tight', 'items': cuts[i:i + 6], 'color': '#FFD60A'}, 9))
@@ -83,7 +86,7 @@ sf.write(f'{T}/bed.wav', np.stack([pad, pad], 1).astype(np.float32), SR)
 sh(f'ffmpeg -v error -y {ins} -i {T}/bed.wav -filter_complex_script {T}/fc.txt -map [vout] -map {len(slides)}:a '
    f'-c:v libx264 -preset medium -crf 20 -tune stillimage -pix_fmt yuv420p -r 25 -g 50 -video_track_timescale 12800 '
    f'-c:a aac -b:a 160k -ar 48000 -ac 2 -t {dur:.2f} {T}/slides.mp4')
-open(f'{T}/list.txt', 'w').write(f"file '{os.path.abspath(BRAND)}/intro_sting.mp4'\nfile '{T}/slides.mp4'\n")
+open(f'{T}/list.txt', 'w').write(f"file '{os.path.abspath(BRAND)}/intro_sting.mp4'\nfile '{os.path.abspath(T)}/slides.mp4'\n")
 sh(f'ffmpeg -v error -y -f concat -safe 0 -i {T}/list.txt -c copy -movflags +faststart {OUT}')
 sh(f'ffmpeg -v error -y -i {T}/s00.png -vf scale=1280:720 {os.path.splitext(OUT)[0]}_thumb.jpg')
 print('wrote', OUT, f'{dur + 3.2:.1f} s', len(slides), 'slides')
