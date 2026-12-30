@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__Prabhuraj_MCP__get_vault_upload_url",
+      "mcp__Prabhuraj_MCP__create_vault_file",
+      "mcp__Prabhuraj_MCP__list_vault_files",
+      "mcp__Prabhuraj_MCP__ops_get_vault_file",
+      "mcp__Prabhuraj_MCP__nova_search_tools",
+      "mcp__Prabhuraj_MCP__nova_load_pack",
+      "mcp__Prabhuraj_MCP__nova_run_read",
+      "mcp__Prabhuraj_MCP__nova_run_write",
+      "Bash(curl -sS -X PUT https://myappzbackend.com/functions/v1/mcp-staged-upload:*)"
+    ]
+  }
+}
