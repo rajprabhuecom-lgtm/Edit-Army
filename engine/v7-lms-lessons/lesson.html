@@ -1,7 +1,7 @@
 <!doctype html>
 <!-- v7 LMS lesson engine (Tamil AI Powerhouse). Landscape 1920x1080.
      init({mode, ...}) then setT(seconds) draws one deterministic frame.
-     Modes: intro | title | outro | topbar | callout -->
+     Modes: intro | title | outro | topbar | callout | learn | recap | flow -->
 <html><head><meta charset="utf-8">
 <link rel="stylesheet" href="../../brand/tamil-ai-powerhouse/brand.css">
 <style>
@@ -23,6 +23,15 @@ html,body{margin:0;width:1920px;height:1080px;overflow:hidden;background:transpa
 .callout .k{display:flex;align-items:center;gap:12px;white-space:nowrap;padding:0 28px;font-weight:900;font-size:28px;letter-spacing:3px;color:#080A0D}
 .callout .tx{padding:22px 34px;width:max-content;max-width:1460px;font-weight:900;font-size:42px;line-height:1.2}
 .callout .tx small{display:block;font-weight:700;font-size:30px;color:#AAB6C2;margin-top:6px}
+.card2{position:absolute;border-radius:26px;background:rgba(16,32,28,.92);border:2px solid rgba(0,200,150,.35);box-shadow:0 20px 50px rgba(0,0,0,.5)}
+.li{display:flex;align-items:center;gap:36px;margin:44px 0;font-weight:900;font-size:62px;line-height:1.15}
+.li .n{flex:none;width:108px;height:108px;border-radius:28px;display:flex;align-items:center;justify-content:center;font-size:54px;color:#080A0D}
+.flow{position:absolute;left:60px;right:60px;bottom:40px;padding:26px 30px 30px;border-radius:26px;background:rgba(8,10,13,.93);box-shadow:0 18px 50px rgba(0,0,0,.55),0 0 0 2px rgba(34,211,238,.35)}
+.flow .hd{font-weight:900;font-size:30px;letter-spacing:3px;color:var(--cy);margin-bottom:20px}
+.flow .row{display:flex;align-items:stretch;gap:0}
+.flow .st{flex:1;border-radius:20px;background:#13232a;border:2px solid #2a3b42;padding:18px 18px 20px;font-weight:900;font-size:32px;line-height:1.18;position:relative}
+.flow .st b{display:block;font-size:24px;letter-spacing:2px;color:var(--em);margin-bottom:8px}
+.flow .ar{flex:none;width:56px;display:flex;align-items:center;justify-content:center;font-size:44px;color:var(--em);font-weight:900}
 </style></head><body><div id="stage"></div>
 <script>
 const $=s=>document.querySelector(s); const st=$('#stage');
@@ -87,6 +96,17 @@ async function init(cfg){C=cfg;await loadIcon();st.innerHTML='';
   st.innerHTML=`<div class=callout id=co><div class=k style="background:${col}"><span style="font-size:34px">${sym}</span>${C.kind==='KEY'?'KEY POINT':C.kind}</div>
    <div class=tx>${C.text}${C.small?`<small>${C.small}</small>`:''}</div></div>`;
  }
+
+ if(C.mode==='learn'||C.mode==='recap'){
+  const L=C.mode==='learn',col=L?'var(--ye)':'var(--em)';
+  st.innerHTML=`<div class=full></div><div class=grid></div>
+  <div class=abs id=lg style="left:120px;top:80px;display:flex;align-items:center;gap:20px">${icon('',"width:70px;height:76px")}<span class=chip style="background:${L?'var(--ye)':'var(--em)'};color:#080A0D">${L?'IN THIS LESSON':'KEY TAKEAWAYS'}</span><span style="font-weight:900;font-size:30px;color:var(--mu);letter-spacing:3px">LESSON ${String(C.n).padStart(2,'0')}</span></div>
+  <div class=abs id=hd style="left:120px;top:210px;width:1680px" class=ttl><div class=ttl style="font-size:92px">${L?"What you'll learn":"Remember these"}</div></div>
+  <div class=abs id=ls style="left:120px;top:400px;width:1680px">${C.items.map((x,i)=>`<div class=li id=i${i}><div class=n style="background:${L?'var(--ye)':'var(--em)'}">${L?i+1:'✓'}</div><div>${x}</div></div>`).join('')}</div>`;
+ }
+ if(C.mode==='flow'){
+  st.innerHTML=`<div class=flow id=fw><div class=hd>▶ ${C.text}</div><div class=row>${C.steps.map((x,i)=>`${i?`<div class=ar id=a${i}>→</div>`:''}<div class=st id=s${i}><b>STEP ${i+1}</b>${x}</div>`).join('')}</div></div>`;
+ }
  await document.fonts.ready;
  if(C.mode==='title'||C.mode==='outro'){C.h2=$('#a2').getBoundingClientRect().height; $('#a3').style.top=(450+C.h2)+'px';}
 }
@@ -130,6 +150,19 @@ function setT(t){
   const out=seg(t,D-.35,D);$('#stage').style.opacity=1-out;
   return true;
  }
+ if(C.mode==='learn'||C.mode==='recap'){
+  const D=C.dur;const lg=ease(seg(t,0,.4));$('#lg').style.opacity=lg;$('#lg').style.transform=`translateX(${-60*(1-lg)}px)`;
+  const h=ease(seg(t,.15,.6));$('#hd').style.opacity=h;$('#hd').style.transform=`translateY(${40*(1-h)}px)`;
+  C.items.forEach((_,i)=>{const k=back(seg(t,.6+i*.45,1.05+i*.45)),e=$('#i'+i);e.style.opacity=cl(k*1.5);e.style.transform=`translateX(${-120*(1-cl(k))}px) scale(${.9+.1*cl(k)})`;
+   const n=e.querySelector('.n');n.style.transform=`rotate(${(1-cl(k))*-90}deg) scale(${cl(k)})`});
+  $('#stage').style.opacity=1-seg(t,D-.35,D);return true;}
+ if(C.mode==='flow'){
+  const D=C.dur,i=back(seg(t,0,.45)),o=easeIO(seg(t,D-.35,D)),fw=$('#fw');fw.style.opacity=cl(i*1.4)*(1-o);fw.style.transform=`translateY(${(1-cl(i))*140+o*140}px)`;
+  const n=C.steps.length,gap=Math.min(1.1,(D-1.6)/n);
+  C.steps.forEach((_,k)=>{const a=.45+k*gap,e=$('#s'+k),p=back(seg(t,a,a+.4));e.style.opacity=.25+.75*cl(p);e.style.transform=`translateY(${30*(1-cl(p))}px) scale(${.94+.06*cl(p)})`;
+   const on=t>=a&&t<a+gap+.2||k===n-1&&t>=a;e.style.borderColor=on?'#00C896':'#2a3b42';e.style.boxShadow=on?'0 0 26px rgba(0,200,150,.45)':'none';
+   if(k){const ar=$('#a'+k);ar.style.opacity=cl(seg(t,a-.25,a));ar.style.transform=`translateX(${-18*(1-cl(seg(t,a-.25,a)))}px)`}});
+  return true;}
  if(C.mode==='topbar') return true;
  if(C.mode==='callout'){
   const D=C.dur,i=back(seg(t,0,.45)),o=easeIO(seg(t,D-.35,D));

@@ -59,6 +59,9 @@ Built so far in the overlay engine (see the doc **B-ROLL ANIMATION ENGINE**):
 | `topbar` (v7) | Persistent lesson bar: community logo, lesson number + title, date (with live progress bar) |
 | `callout` (v7) | Key-point card at the bottom: QUESTION / ANSWER / STEP / TIP / KEY / DEMO |
 | `outro` (v7) | "Lesson NN complete" + "Up next" card |
+| `learn` (v7) | Full-screen "In this lesson · What you'll learn" card after the title: 3 numbered points pop in one by one (`plan.json` lesson `learn:[...]`) |
+| `recap` (v7) | Full-screen "Key takeaways · Remember these" card before the outro: 3-4 ✓ points (`recap:[...]`) |
+| `flow` (v7) | Animated step diagram at the bottom: up to 4-5 STEP boxes light up in order with arrows (callout kind `FLOW` + `steps:[...]`) |
  
 On-face graphics: `text` slam, `badge`, `price` (strike-through anchor + count-up), `stamp` (guarantee), `cta` (pulsing button, arrow and guarantee badge), `endcard`.
  

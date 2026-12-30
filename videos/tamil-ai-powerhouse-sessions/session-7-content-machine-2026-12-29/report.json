@@ -1,0 +1,21 @@
+{"session": "Session 7",
+ "recording": "Zoom recording, 2 h 15 min 44 s, 3694×1920, 25 fps (Drive: video1934488640.mp4)",
+ "cuts": [
+  "Opening repeats and the long stretch of members joining Zoom on two devices (echo, muting everyone)",
+  "Screen-share setup for each member (finding Share → Entire screen)",
+  "A failed first avatar recording and the wait before the retry",
+  "Members' laptop troubleshooting while installing Claude in Chrome (slow network, remote control)",
+  "Off-topic chat with a new member and a slow install (about 49:50–55:00 and 60:00–61:30 of the recording)",
+  "Unzipping the skills file on a member's laptop, and repeated requests for chat-box engagement",
+  "A waiting stretch during the member demos",
+  "Silences longer than 1 s, trimmed to 0.6 s everywhere"],
+ "privacy": [
+  "A member's Google account email on the Flow app Account screen (lesson 3)",
+  "A member's Claude account email in the account menu and on the Claude in Chrome sign-in (lesson 5)",
+  "A business email address on a member's screen (lesson 6) and on a member's laptop in the demos (lesson 12)",
+  "Found by OCR on every 2-second frame, plus a sharper 2× OCR pass on every frame where the screen changed; boxes tracked for as long as the text stays on screen"],
+ "notes": [
+  "New in this session: every lesson opens with an animated 'What you'll learn' card and closes with a 'Key takeaways' recap",
+  "Animated step-by-step flow diagrams appear where a process is taught (avatar, Claude in Chrome, plugins, script → video)",
+  "Talk-heavy lessons get a pop-up every 30–40 seconds so the screen keeps changing",
+  "The whole session is covered in 12 lessons, in the order it was taught"]}

@@ -8,7 +8,8 @@ plan.json (see videos/tamil-ai-powerhouse-sessions/session-2-live-qa-2026-12-05/
   silence: {db, min, pad}                    silences longer than `min` s are cut down to 2*pad
   redact: [[start, end, x, y, w, h], ...]   optional: blur these source-pixel boxes (phone numbers, emails on screen)
   lessons: [{n, title, sub, start, end, cuts:[[a,b]], callouts:[{t, kind, text, small, dur}]}]
-           callout t is SOURCE time; kinds QUESTION ANSWER STEP TIP KEY DEMO
+           callout t is SOURCE time; kinds QUESTION ANSWER STEP TIP KEY DEMO, FLOW (+steps:[...])
+           optional learn:[3 lines] (card after title) and recap:[3-4 lines] (card before outro)
 Output: <workdir>/out/LNN_<slug>.mp4, thumbnails, and course.json / course.csv next to plan.json."""
 import json, os, re, subprocess, sys, csv, math, shutil
 
@@ -61,8 +62,16 @@ def gfx_jobs(P, L, W, total_lessons, body_dur):
     jobs.append({'cfg': {'mode': 'outro', 'n': L['n'], 'next': esc(nxt['title']) if nxt else None, 'dur': 3.5}, 'out': f'{G}/outro', 'dur': 3.5, 'fps': FPS, 'transparent': False})
     jobs.append({'cfg': {'mode': 'topbar', 'n': L['n'], 'title': esc(L['title']), 'right': esc(P['date_label'])}, 'out': f'{G}/topbar', 'frames': 1, 'fps': FPS,
                  'clip': {'x': 0, 'y': 0, 'width': 1920, 'height': TOPBAR}})
+    if L.get('learn'):
+        jobs.append({'cfg': {'mode': 'learn', 'n': L['n'], 'items': [esc(x) for x in L['learn']], 'dur': 5.5}, 'out': f'{G}/learn', 'dur': 5.5, 'fps': FPS, 'transparent': False})
+    if L.get('recap'):
+        jobs.append({'cfg': {'mode': 'recap', 'n': L['n'], 'items': [esc(x) for x in L['recap']], 'dur': 6.5}, 'out': f'{G}/recap', 'dur': 6.5, 'fps': FPS, 'transparent': False})
     for i, c in enumerate(L.get('callouts', [])):
         d = c.get('dur', 5.0)
+        if c['kind'] == 'FLOW':
+            jobs.append({'cfg': {'mode': 'flow', 'text': esc(c['text']), 'steps': [esc(x) for x in c['steps']], 'dur': d},
+                         'out': f'{G}/co{i:02d}', 'dur': d, 'fps': FPS, 'clip': {'x': 0, 'y': 700, 'width': 1920, 'height': 380}})
+            continue
         jobs.append({'cfg': {'mode': 'callout', 'kind': c['kind'], 'text': esc(c['text']), 'small': esc(c.get('small', '')), 'dur': d},
                      'out': f'{G}/co{i:02d}', 'dur': d, 'fps': FPS, 'clip': {'x': 0, 'y': 700, 'width': 1920, 'height': 380}})
     return G, jobs
@@ -112,8 +121,8 @@ def build_lesson(P, L, W, total_lessons, sil, preview=None):
     snd = os.path.join(W, 'snd')
     if not os.path.exists(f'{snd}/pop.wav'): sh(f'python3 {HERE}/sounds.py {snd}')
     # title + outro clips
-    for nm, d, wav in (('title', 3.0, 'title'), ('outro', 3.5, 'outro')):
-        sh(f"ffmpeg -v error -y -framerate {FPS} -i {G}/{nm}/%04d.png -i {snd}/{wav}.wav -af loudnorm=I=-18:TP=-2 {VENC} {AENC} -t {d} {T}/{nm}.mp4")
+    for nm, d, wav in (('title', 3.0, 'title'), ('outro', 3.5, 'outro')) + ((('learn', 5.5, 'title'),) if L.get('learn') else ()) + ((('recap', 6.5, 'outro'),) if L.get('recap') else ()):
+        sh(f"ffmpeg -v error -y -framerate {FPS} -i {G}/{nm}/%04d.png -i {snd}/{wav}.wav -af loudnorm=I=-18:TP=-2,apad {VENC} {AENC} -t {d} {T}/{nm}.mp4")
     # body
     cos = [c for c in L.get('callouts', []) if keep[0][0] <= c['t'] < keep[-1][1]]
     ins = f'-ss {t0:.3f} -to {t1:.3f} -i {P["src"]} -loop 1 -framerate {FPS} -i {G}/topbar/0000.png'
@@ -132,7 +141,7 @@ def build_lesson(P, L, W, total_lessons, sil, preview=None):
     fcf = f'{T}/fc.txt'; open(fcf, 'w').write(fc)
     sh(f"ffmpeg -v error -y {ins} -filter_complex_script {fcf} -map [{last}] -map [aout] {VENC} {AENC} -t {body:.3f} {T}/body.mp4")
     lst = f'{T}/list.txt'
-    open(lst, 'w').write('\n'.join(f"file '{p}'" for p in (os.path.abspath(f'{BRAND}/intro_sting.mp4'), f'{T}/title.mp4', f'{T}/body.mp4', f'{T}/outro.mp4')))
+    open(lst, 'w').write('\n'.join(f"file '{p}'" for p in [os.path.abspath(f'{BRAND}/intro_sting.mp4'), f'{T}/title.mp4'] + ([f'{T}/learn.mp4'] if L.get('learn') else []) + [f'{T}/body.mp4'] + ([f'{T}/recap.mp4'] if L.get('recap') else []) + [f'{T}/outro.mp4']))
     name = f"L{L['n']:02d}_{slug(L['title'])}{'_preview' if preview else ''}.mp4"
     sh(f'ffmpeg -v error -y -f concat -safe 0 -i {lst} -c copy -movflags +faststart {O}/{name}')
     sh(f"ffmpeg -v error -y -i {G}/title/0060.png -vf scale=1280:720 {O}/L{L['n']:02d}_thumb.jpg")
